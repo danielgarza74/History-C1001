@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turning Points of the Civil War · Viewing Guide 8</title><style>
+:root{--p:#162A45;--bg:#F1F4F8;--a:#355C7D;--g:#9B2C2C;--hi:#D9A0A0;--t:#0C1726;--card:#fff;--line:#DADDE1;--mut:#122237}
+@media (prefers-color-scheme: dark){:root{--bg:#09111C;--card:#0D1929;--t:#F1F4F8;--line:#32445B;--mut:#A4ADB9;--hi:#574040}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px 40px}
+.hero{background:#162A45;color:#F1F4F8;padding:30px 16px 24px;border-bottom:6px solid #9B2C2C}
+.hero .in{max-width:860px;margin:0 auto}
+.eyebrow{font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.18em;color:#D9A0A0}
+.hero h1{margin:.35em 0 .2em;font-size:clamp(28px,5vw,40px);line-height:1.15}
+.hero .sub{font-style:italic;color:#D9A0A0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.cq{border-left:6px solid var(--a)}
+.lab{font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+h2{font-size:24px;margin:2px 0 6px;color:var(--p)}
+h2.part{margin:30px 0 6px}
+@media (prefers-color-scheme: dark){h2,.lab{color:var(--t)}}
+h3{margin:.2em 0 .3em;font-size:21px}
+label{font:600 15px/1.45 Arial,Helvetica,sans-serif;display:block;margin:14px 0 5px}
+input[type=text],textarea,select{width:100%;font:16px/1.5 Arial,Helvetica,sans-serif;padding:9px 10px;border:1.5px solid var(--line);border-radius:7px;background:#fffdf9;color:#222}
+textarea{min-height:64px;resize:vertical}
+.bad{border-color:#c0392b!important;background:#fdeceb!important}
+.names{display:grid;grid-template-columns:1fr 1fr 110px 150px;gap:10px}
+@media(max-width:620px){.names{grid-template-columns:1fr 1fr}}
+.how ol{margin:.4em 0;padding-left:1.3em}
+.vbox{background:#000;border-radius:10px;overflow:hidden;position:relative}
+.vbox .ratio{position:relative;padding-top:56.25%}
+.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:10px;font:14px Arial,sans-serif}
+.vbar a{color:var(--a);font-weight:700}
+@media (prefers-color-scheme: dark){.vbar a{color:var(--hi)}}
+#vwrap.pinned{position:fixed;right:14px;bottom:14px;width:min(380px,calc(100vw - 28px));z-index:20;box-shadow:0 8px 28px rgba(0,0,0,.45);border:3px solid var(--g)}
+.meter{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--a);transition:width .3s}
+.mtext{font:600 14px Arial,sans-serif;margin-bottom:6px}
+.seg{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--p);border-radius:10px;padding:16px 18px;margin:24px 0}
+@media (prefers-color-scheme: dark){.seg{border-top-color:var(--a)}}
+.seghead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.cnum{font:700 13px Arial,sans-serif;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.terms{font:14px/1.9 Arial,sans-serif;margin:6px 0 4px}
+.term{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:0 10px;margin:0 2px}
+.qn{color:var(--g);font-weight:700}
+@media (prefers-color-scheme: dark){.qn{color:var(--hi)}}
+button.ts{font:700 12.5px Arial,sans-serif;background:var(--a);color:#fff;border:0;border-radius:14px;padding:3px 10px;cursor:pointer;white-space:nowrap;vertical-align:1px}
+button.ts:hover{background:var(--p)}
+.note{font:14.5px/1.55 Arial,sans-serif;background:rgba(217,160,160,.22);border-left:5px solid var(--g);padding:10px 12px;border-radius:0 8px 8px 0;margin:14px 0}
+.tp{background:var(--bg);border:2px solid var(--line);border-left:8px solid var(--line);border-radius:10px;padding:14px 16px;margin:18px 0}
+.tp.done{border-color:var(--g);border-left-color:var(--g)}
+.tphead{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{display:inline-block;background:var(--g);color:#fff;font:700 13px Arial,sans-serif;padding:3px 10px;border-radius:20px}
+.intro{margin:.2em 0 .4em}
+.ask{font:700 15px Arial,sans-serif;margin:12px 0 6px}
+.hint{font-weight:400;color:var(--mut)}
+.tags{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(max-width:620px){.tags{grid-template-columns:1fr 1fr}}
+.tag{font:700 14.5px Arial,sans-serif;padding:9px;border-radius:8px;border:2px solid var(--a);background:#fff;color:var(--a);cursor:pointer}
+.tag[aria-pressed=true]{background:var(--a);color:#fff}
+.rank{display:grid;grid-template-columns:1fr;gap:6px}
+.checks label{font-weight:400;display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.checks input{flex:none;width:20px;height:20px;margin-top:2px}
+.wc{font:600 14px Arial,sans-serif;color:var(--mut);margin-top:4px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px}
+button.b{font:700 15px Arial,sans-serif;padding:12px 16px;border-radius:8px;border:0;cursor:pointer;background:var(--p);color:#fff}
+button.b.alt{background:#fff;color:var(--p);border:2px solid var(--p)}
+button.b.fin{background:var(--a)}
+button.b.sm{padding:7px 12px;font-size:13.5px}
+button.b:disabled{background:#6f6f6f;color:#fff;cursor:not-allowed}
+#status{font:600 15px Arial,sans-serif;margin:8px 0} #status.err{color:#b03a2e} #status.ok{color:#2E6B3E}
+@media (prefers-color-scheme: dark){#status.ok{color:#8fd19e}#status.err{color:#f19a8f}}
+#todo{font:14px Arial,sans-serif;color:var(--mut)}
+footer{margin-top:36px;padding:16px;background:#162A45;color:#D9A0A0;font:700 12.5px Arial,sans-serif;letter-spacing:.08em;text-align:center}
+@media print{.meter,.btns,#vwrap,.vbar,button.ts{display:none!important}.seg,.tp{break-inside:avoid}}
+</style></head><body>
+<header class="hero"><div class="in">
+<div class="eyebrow">VIEWING GUIDE 8 · 1861–1865</div>
+<h1>Turning Points of the Civil War</h1>
+<div class="sub">Civil War and Emancipation · A year-by-year video history of the war, from Fort Sumter to Appomattox</div>
+</div></header>
+<main class="wrap">
+<div class="box cq"><div class="lab">Central Question:</div><p style="margin:.3em 0;font-size:19px"><b>What were the military turning points that ultimately led to the Confederacy’s defeat, and how did the war turn into a fight for freedom?</b></p>
+<p style="margin:.3em 0">Your job: watch the video (about 26 minutes), log eight major turning points as they happen, answer the questions for each segment, then decide which turning point mattered most.</p></div>
+
+<div class="box how"><div class="lab">How to use this guide</div><ol>
+<li><b>Before viewing:</b> write your prediction.</li>
+<li><b>While viewing:</b> work through the seven segments in order. Every question has a <b>▶ time</b> button that plays the video from the right moment. Tap <b>Pin video</b> to keep the video in the corner while you scroll.</li>
+<li>When a red <b>Turning Point</b> card comes up, tap every kind of change it caused, then fill in <b>Before → After</b>:<ul>
+<li><b>⚔ Military</b>: changed who was winning on the battlefield.</li>
+<li><b>🏛 Political</b>: changed leaders, elections, or public support for the war.</li>
+<li><b>🌍 Diplomatic</b>: changed how other countries treated the Union or the Confederacy.</li>
+<li><b>⛓ Freedom</b>: changed the future of slavery and of enslaved people.</li></ul></li>
+<li><b>After viewing:</b> rank your top three turning points and write your verdict paragraph.</li>
+<li>Use <b>Save Progress</b> any time. When everything is done, <b>Finished</b> turns on.</li></ol></div>
+
+<div class="box"><div class="names">
+<div><label for="first">First name</label><input type="text" id="first" data-id="first" autocomplete="given-name"></div>
+<div><label for="last">Last name</label><input type="text" id="last" data-id="last" autocomplete="family-name"></div>
+<div><label for="period">Period</label><input type="text" id="period" data-id="period"></div>
+<div><label for="date">Date</label><input type="text" id="date" readonly placeholder="fills in at Finished"></div>
+</div></div>
+
+<h2 class="part">Part 1 · Before Viewing</h2>
+<div class="box"><label for="pred" style="margin-top:0">Predict: In 1861, both sides expected a short war that would be easy to win. What do you think turned the war, and why do you think so?</label>
+<textarea id="pred" data-id="pred" rows="2" placeholder="I think the war turned when … because …"></textarea></div>
+
+<h2 class="part">Part 2 · While Viewing</h2>
+<div id="vwrap" class="vbox"><div class="ratio"><iframe id="vid" src="https://www.youtube-nocookie.com/embed/AqXhHjGhHTs?rel=0" title="Civil War overview video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+<div class="vbar"><button type="button" class="b alt sm" id="pin" aria-pressed="false">📌 Pin video</button><a id="ytlink" href="https://www.youtube.com/watch?v=AqXhHjGhHTs" target="_blank" rel="noopener">Video won’t play here? Open it on YouTube ↗</a></div>
+<div class="meter"><div class="mtext" id="mtext">0 of 8 turning points logged · 0 of 27 questions answered</div><div class="bar"><i id="mbar"></i></div></div>
+<section class="seg" id="seg1"><div class="seghead"><div><div class="cnum">Segment 1 of 7 · 0:00–1:40</div><h2>Prologue: The Last Reunion</h2></div><button type="button" class="ts" data-t="28" aria-label="Play the video from 0:28">▶ 0:28</button></div>
+<div class="q"><label for="q1"><span class="qn">1.</span> In 1938, who gathered at Gettysburg, Pennsylvania? How many years had passed since the battle? <button type="button" class="ts" data-t="28" aria-label="Play the video from 0:28">▶ 0:28</button></label>
+<textarea id="q1" data-id="q1" data-q="1" rows="2" placeholder="Who came, and how many years later"></textarea></div><div class="q"><label for="q2"><span class="qn">2.</span> The narrator says the veterans forged “a new nation … a new birth of freedom.” What three things did the veterans want future Americans to do? <button type="button" class="ts" data-t="64" aria-label="Play the video from 1:04">▶ 1:04</button></label>
+<textarea id="q2" data-id="q2" data-q="1" rows="2" placeholder="They wanted their …"></textarea></div></section>
+<section class="seg" id="seg2"><div class="seghead"><div><div class="cnum">Segment 2 of 7 · 1:41–6:17</div><h2>1861: The Gathering Storm</h2></div><button type="button" class="ts" data-t="101" aria-label="Play the video from 1:41">▶ 1:41</button></div>
+<div class="terms"><span class="lab">Listen for:</span> <span class="term">Fort Sumter</span> <span class="term">secession</span> <span class="term">border states</span> <span class="term">First Bull Run</span> <span class="term">blockade (Anaconda Plan)</span></div><div class="q"><label for="q3"><span class="qn">3.</span> Name <b>two</b> events from the 1850s that the video says caused compromise to fail. <button type="button" class="ts" data-t="127" aria-label="Play the video from 2:07">▶ 2:07</button></label>
+<textarea id="q3" data-id="q3" data-q="1" rows="2" placeholder="1) … 2) …"></textarea></div><div class="q"><label for="q4"><span class="qn">4.</span> What happened after Lincoln won the election of 1860? Who became president of the Confederacy? <button type="button" class="ts" data-t="209" aria-label="Play the video from 3:29">▶ 3:29</button></label>
+<textarea id="q4" data-id="q4" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q5"><span class="qn">5.</span> What happened at Fort Sumter in April 1861, and what two things did Lincoln do in response? <button type="button" class="ts" data-t="245" aria-label="Play the video from 4:05">▶ 4:05</button></label>
+<textarea id="q5" data-id="q5" data-q="1" rows="2" placeholder="At Fort Sumter … Lincoln responded by …"></textarea></div><div class="note"><b>Historian’s note:</b> The video says Southerners suspected Lincoln would “abolish or limit” slavery. Lincoln and the Republicans ran on stopping slavery’s <i>spread</i> into the western territories, not on ending it where it already existed. Many white Southerners believed that blocking expansion would doom slavery in the long run.</div><section class="tp" id="tp1" data-i="1"><div class="tphead"><span class="chip">July 1861</span><span class="cnum">Turning point 1 of 8</span> <button type="button" class="ts" data-t="301" aria-label="Play the video from 5:01">▶ 5:01</button></div>
+<h3>The First Battle of Bull Run</h3>
+<p class="intro">Both sides marched off believing the war would be short and easy. Watch what happens near a stream called Bull Run, 30 miles from Washington.</p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 1"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb1">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb1" data-id="tpb1" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section><div class="q"><label for="q6"><span class="qn">6.</span> Strategy check: How did the North plan to “strangle” the South (the Anaconda Plan)? What did the South need to do to win its “second war of independence”? <button type="button" class="ts" data-t="347" aria-label="Play the video from 5:47">▶ 5:47</button></label>
+<textarea id="q6" data-id="q6" data-q="1" rows="3" placeholder="North: … South: …"></textarea></div></section>
+<section class="seg" id="seg3"><div class="seghead"><div><div class="cnum">Segment 3 of 7 · 6:18–11:04</div><h2>1862: The Long Road Ahead</h2></div><button type="button" class="ts" data-t="378" aria-label="Play the video from 6:18">▶ 6:18</button></div>
+<div class="terms"><span class="lab">Listen for:</span> <span class="term">Fort Donelson</span> <span class="term">Shiloh</span> <span class="term">USS Monitor and CSS Virginia</span> <span class="term">Robert E. Lee</span> <span class="term">Battle of Antietam</span> <span class="term">Emancipation Proclamation</span></div><div class="q"><label for="q7"><span class="qn">7.</span> What nickname did Ulysses S. Grant earn at Fort Donelson, and why? <button type="button" class="ts" data-t="393" aria-label="Play the video from 6:33">▶ 6:33</button></label>
+<textarea id="q7" data-id="q7" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q8"><span class="qn">8.</span> How many men fell at Shiloh in two days? What does that number suggest about the kind of war this would be? <button type="button" class="ts" data-t="408" aria-label="Play the video from 6:48">▶ 6:48</button></label>
+<textarea id="q8" data-id="q8" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q9"><span class="qn">9.</span> Who took command of the Confederate army defending Richmond, and what kind of leader was he? <button type="button" class="ts" data-t="497" aria-label="Play the video from 8:17">▶ 8:17</button></label>
+<textarea id="q9" data-id="q9" data-q="1" rows="2" placeholder=""></textarea></div><section class="tp" id="tp2" data-i="2"><div class="tphead"><span class="chip">September 1862</span><span class="cnum">Turning point 2 of 8</span> <button type="button" class="ts" data-t="535" aria-label="Play the video from 8:55">▶ 8:55</button></div>
+<h3>Antietam and the Emancipation Proclamation</h3>
+<p class="intro">Lee invades the North, but a copy of his marching orders falls into Union hands. Watch the battle near Sharpsburg, Maryland, and what Lincoln does next.</p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 2"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb2">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb2" data-id="tpb2" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section><div class="q"><label for="q10"><span class="qn">10.</span> On what date was the Battle of Antietam fought? How many American casualties were there, and what record does it still hold? <button type="button" class="ts" data-t="559" aria-label="Play the video from 9:19">▶ 9:19</button></label>
+<textarea id="q10" data-id="q10" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q11"><span class="qn">11.</span> According to the video, why did British and French support for the Confederacy “evaporate” after the Emancipation Proclamation? <button type="button" class="ts" data-t="594" aria-label="Play the video from 9:54">▶ 9:54</button></label>
+<textarea id="q11" data-id="q11" data-q="1" rows="3" placeholder=""></textarea></div><div class="note"><b>Historian’s note:</b> Lincoln announced the preliminary Emancipation Proclamation on September 22, 1862, five days after Antietam. When it took effect on January 1, 1863, it applied only to areas still in rebellion. It did not free enslaved people in the loyal border states, but it turned the Union army into an army of liberation wherever it marched.</div></section>
+<section class="seg" id="seg4"><div class="seghead"><div><div class="cnum">Segment 4 of 7 · 11:05–16:42</div><h2>1863: Shifting Tides</h2></div><button type="button" class="ts" data-t="665" aria-label="Play the video from 11:05">▶ 11:05</button></div>
+<div class="terms"><span class="lab">Listen for:</span> <span class="term">Emancipation Proclamation</span> <span class="term">Chancellorsville</span> <span class="term">Battle of Vicksburg</span> <span class="term">Battle of Gettysburg</span> <span class="term">Pickett’s Charge</span> <span class="term">Fort Wagner</span> <span class="term">Gettysburg Address</span> <span class="term">Chattanooga</span></div><div class="q"><label for="q12"><span class="qn">12.</span> What new opportunity did the Emancipation Proclamation open to Black men? Why did Black recruits see military victory as “the only assurance of freedom”? <button type="button" class="ts" data-t="665" aria-label="Play the video from 11:05">▶ 11:05</button></label>
+<textarea id="q12" data-id="q12" data-q="1" rows="3" placeholder=""></textarea></div><div class="q"><label for="q13"><span class="qn">13.</span> Why did Lincoln call Vicksburg “the key”? <button type="button" class="ts" data-t="688" aria-label="Play the video from 11:28">▶ 11:28</button></label>
+<textarea id="q13" data-id="q13" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q14"><span class="qn">14.</span> Chancellorsville was Lee’s greatest victory. What did it cost him? <button type="button" class="ts" data-t="727" aria-label="Play the video from 12:07">▶ 12:07</button></label>
+<textarea id="q14" data-id="q14" data-q="1" rows="2" placeholder=""></textarea></div><section class="tp" id="tp3" data-i="3"><div class="tphead"><span class="chip">July 4, 1863</span><span class="cnum">Turning point 3 of 8</span> <button type="button" class="ts" data-t="767" aria-label="Play the video from 12:47">▶ 12:47</button></div>
+<h3>The Fall of Vicksburg</h3>
+<p class="intro">Grant wins five battles in 17 days, then lays siege to the river fortress. The siege ends at <button type="button" class="ts" data-t="842" aria-label="Play the video from 14:02">▶ 14:02</button></p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 3"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb3">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb3" data-id="tpb3" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section><section class="tp" id="tp4" data-i="4"><div class="tphead"><span class="chip">July 1–3, 1863</span><span class="cnum">Turning point 4 of 8</span> <button type="button" class="ts" data-t="784" aria-label="Play the video from 13:04">▶ 13:04</button></div>
+<h3>Gettysburg</h3>
+<p class="intro">Lee invades the North a second time, hoping to win on Northern soil. Watch the three days of fighting, ending with Pickett’s Charge.</p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 4"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb4">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb4" data-id="tpb4" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section><div class="q"><label for="q15"><span class="qn">15.</span> What did the U.S. Colored Troops prove at the Battle of Fort Wagner near Charleston? <button type="button" class="ts" data-t="860" aria-label="Play the video from 14:20">▶ 14:20</button></label>
+<textarea id="q15" data-id="q15" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q16"><span class="qn">16.</span> Copy one phrase from the Gettysburg Address. In your own words, what did Lincoln say the war was now being fought for? <button type="button" class="ts" data-t="904" aria-label="Play the video from 15:04">▶ 15:04</button></label>
+<textarea id="q16" data-id="q16" data-q="1" rows="3" placeholder="Phrase: “…” It means …"></textarea></div><div class="q"><label for="q17"><span class="qn">17.</span> By the end of 1863 the Confederacy had lost men and territory. Why did Confederates still believe they could win? <button type="button" class="ts" data-t="966" aria-label="Play the video from 16:06">▶ 16:06</button></label>
+<textarea id="q17" data-id="q17" data-q="1" rows="3" placeholder=""></textarea></div></section>
+<section class="seg" id="seg5"><div class="seghead"><div><div class="cnum">Segment 5 of 7 · 16:43–22:25</div><h2>1864: Year of Decision</h2></div><button type="button" class="ts" data-t="1003" aria-label="Play the video from 16:43">▶ 16:43</button></div>
+<div class="terms"><span class="lab">Listen for:</span> <span class="term">general-in-chief</span> <span class="term">Wilderness</span> <span class="term">Spotsylvania</span> <span class="term">Cold Harbor</span> <span class="term">Petersburg</span> <span class="term">Atlanta</span> <span class="term">election of 1864</span> <span class="term">Sherman’s March to the Sea</span></div><section class="tp" id="tp5" data-i="5"><div class="tphead"><span class="chip">March 1864</span><span class="cnum">Turning point 5 of 8</span> <button type="button" class="ts" data-t="1003" aria-label="Play the video from 16:43">▶ 16:43</button></div>
+<h3>Grant Takes Command of All Union Armies</h3>
+<p class="intro">Lincoln puts one general in charge of more than a million soldiers. Watch for Grant’s plan to attack on five fronts at once.</p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 5"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb5">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb5" data-id="tpb5" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section><div class="q"><label for="q18"><span class="qn">18.</span> After the Wilderness, Spotsylvania, and Cold Harbor, what did Grant keep doing that earlier Union generals had not done? What did it cost? <button type="button" class="ts" data-t="1046" aria-label="Play the video from 17:26">▶ 17:26</button></label>
+<textarea id="q18" data-id="q18" data-q="1" rows="3" placeholder=""></textarea></div><div class="q"><label for="q19"><span class="qn">19.</span> Why did Grant need to capture Petersburg in order to take Richmond? <button type="button" class="ts" data-t="1169" aria-label="Play the video from 19:29">▶ 19:29</button></label>
+<textarea id="q19" data-id="q19" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q20"><span class="qn">20.</span> In the summer of 1864, what did Lincoln expect would happen in the election, and why? <button type="button" class="ts" data-t="1233" aria-label="Play the video from 20:33">▶ 20:33</button></label>
+<textarea id="q20" data-id="q20" data-q="1" rows="2" placeholder=""></textarea></div><section class="tp" id="tp6" data-i="6"><div class="tphead"><span class="chip">September–November 1864</span><span class="cnum">Turning point 6 of 8</span> <button type="button" class="ts" data-t="1240" aria-label="Play the video from 20:40">▶ 20:40</button></div>
+<h3>Atlanta Falls and Lincoln Is Reelected</h3>
+<p class="intro">Just when Lincoln expects to lose, news arrives from Mobile Bay, Atlanta, and the Shenandoah Valley.</p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 6"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb6">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb6" data-id="tpb6" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section><section class="tp" id="tp7" data-i="7"><div class="tphead"><span class="chip">November–December 1864</span><span class="cnum">Turning point 7 of 8</span> <button type="button" class="ts" data-t="1282" aria-label="Play the video from 21:22">▶ 21:22</button></div>
+<h3>Sherman’s March to the Sea</h3>
+<p class="intro">With Atlanta secure, Sherman cuts loose from his supply lines and marches across Georgia toward Savannah.</p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 7"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb7">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb7" data-id="tpb7" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section><div class="q"><label for="q21"><span class="qn">21.</span> At the end of 1864, what three things showed that “the end is in sight” for the Confederacy? <button type="button" class="ts" data-t="1321" aria-label="Play the video from 22:01">▶ 22:01</button></label>
+<textarea id="q21" data-id="q21" data-q="1" rows="3" placeholder=""></textarea></div></section>
+<section class="seg" id="seg6"><div class="seghead"><div><div class="cnum">Segment 6 of 7 · 22:26–24:12</div><h2>1865: A New Birth of Freedom</h2></div><button type="button" class="ts" data-t="1346" aria-label="Play the video from 22:26">▶ 22:26</button></div>
+<div class="terms"><span class="lab">Listen for:</span> <span class="term">Five Forks</span> <span class="term">fall of Richmond</span> <span class="term">Appomattox Court House</span> <span class="term">Bennett Place</span></div><div class="q"><label for="q22"><span class="qn">22.</span> What desperate step did the Confederate Congress take in 1865? What does it reveal about the Confederacy at this point? <button type="button" class="ts" data-t="1385" aria-label="Play the video from 23:05">▶ 23:05</button></label>
+<textarea id="q22" data-id="q22" data-q="1" rows="3" placeholder=""></textarea></div><div class="q"><label for="q23"><span class="qn">23.</span> Some of Lee’s officers urged him to keep fighting as guerrillas. What did Lee decide, and why did that decision matter? <button type="button" class="ts" data-t="1411" aria-label="Play the video from 23:31">▶ 23:31</button></label>
+<textarea id="q23" data-id="q23" data-q="1" rows="3" placeholder=""></textarea></div><section class="tp" id="tp8" data-i="8"><div class="tphead"><span class="chip">April 9, 1865</span><span class="cnum">Turning point 8 of 8</span> <button type="button" class="ts" data-t="1426" aria-label="Play the video from 23:46">▶ 23:46</button></div>
+<h3>Surrender at Appomattox</h3>
+<p class="intro">Lee’s army is out of food, surrounded, and outnumbered. Watch how the war ends in Virginia and then across the South.</p>
+<div class="ask">What kind of turning point was it? <span class="hint">(tap every one that fits)</span></div>
+<div class="tags" role="group" aria-label="Kind of turning point 8"><button type="button" class="tag" data-v="M" aria-pressed="false">⚔ Military</button><button type="button" class="tag" data-v="P" aria-pressed="false">🏛 Political</button><button type="button" class="tag" data-v="D" aria-pressed="false">🌍 Diplomatic</button><button type="button" class="tag" data-v="F" aria-pressed="false">⛓ Freedom</button></div>
+<label for="tpb8">Before → After: What was true <i>before</i> this event, and what changed <i>after</i> it?</label>
+<textarea id="tpb8" data-id="tpb8" rows="3" placeholder="Before this, … After this, …"></textarea>
+</section></section>
+<section class="seg" id="seg7"><div class="seghead"><div><div class="cnum">Segment 7 of 7 · 24:13–26:00</div><h2>Reconstruction and Memory</h2></div><button type="button" class="ts" data-t="1453" aria-label="Play the video from 24:13">▶ 24:13</button></div>
+<div class="terms"><span class="lab">Listen for:</span> <span class="term">Lincoln’s assassination</span> <span class="term">Grand Review</span> <span class="term">Thirteenth Amendment</span> <span class="term">Fourteenth Amendment</span> <span class="term">Fifteenth Amendment</span></div><div class="q"><label for="q24"><span class="qn">24.</span> Who killed President Lincoln? What did the nation lose with his death? <button type="button" class="ts" data-t="1453" aria-label="Play the video from 24:13">▶ 24:13</button></label>
+<textarea id="q24" data-id="q24" data-q="1" rows="2" placeholder=""></textarea></div><div class="q"><label for="q25"><span class="qn">25.</span> How many Americans died in the war? What would the same share of the population (2%) equal today? <button type="button" class="ts" data-t="1480" aria-label="Play the video from 24:40">▶ 24:40</button></label>
+<textarea id="q25" data-id="q25" data-q="1" rows="2" placeholder=""></textarea></div><div class="note"><b>Historian’s note:</b> The figure of 620,000 deaths is the traditional count. In 2011, demographer J. David Hacker used census records to estimate that about 750,000 soldiers died, and some estimates run higher.</div><div class="q"><label for="q26"><span class="qn">26.</span> Name the three amendments and what they did. What warning does the narrator give about these new rights? <button type="button" class="ts" data-t="1520" aria-label="Play the video from 25:20">▶ 25:20</button></label>
+<textarea id="q26" data-id="q26" data-q="1" rows="3" placeholder="13th: … 14th: … 15th: … Warning: …"></textarea></div><div class="q"><label for="q27"><span class="qn">27.</span> How did veterans choose to remember the war? Look back at the Prologue, where “old bitterness became myth.” What might a myth about the war leave out? <button type="button" class="ts" data-t="1544" aria-label="Play the video from 25:44">▶ 25:44</button></label>
+<textarea id="q27" data-id="q27" data-q="1" rows="3" placeholder=""></textarea></div></section>
+
+<h2 class="part">Part 3 · After Viewing: Your Verdict</h2>
+<div class="box cq"><div class="lab">Central Question:</div><p style="margin:.3em 0"><b>What were the military turning points that ultimately led to the Confederacy’s defeat, and how did the war turn into a fight for freedom?</b></p></div>
+<div class="box"><p style="margin-top:0"><b>Rank the three turning points that mattered most.</b> Choose three different ones.</p>
+<div class="rank">
+<label for="r1">#1 Most important</label><select id="r1" data-id="r1"><option value="">Choose a turning point</option><option value="1">1. The First Battle of Bull Run</option><option value="2">2. Antietam and the Emancipation Proclamation</option><option value="3">3. The Fall of Vicksburg</option><option value="4">4. Gettysburg</option><option value="5">5. Grant Takes Command of All Union Armies</option><option value="6">6. Atlanta Falls and Lincoln Is Reelected</option><option value="7">7. Sherman’s March to the Sea</option><option value="8">8. Surrender at Appomattox</option></select>
+<label for="r2">#2</label><select id="r2" data-id="r2"><option value="">Choose a turning point</option><option value="1">1. The First Battle of Bull Run</option><option value="2">2. Antietam and the Emancipation Proclamation</option><option value="3">3. The Fall of Vicksburg</option><option value="4">4. Gettysburg</option><option value="5">5. Grant Takes Command of All Union Armies</option><option value="6">6. Atlanta Falls and Lincoln Is Reelected</option><option value="7">7. Sherman’s March to the Sea</option><option value="8">8. Surrender at Appomattox</option></select>
+<label for="r3">#3</label><select id="r3" data-id="r3"><option value="">Choose a turning point</option><option value="1">1. The First Battle of Bull Run</option><option value="2">2. Antietam and the Emancipation Proclamation</option><option value="3">3. The Fall of Vicksburg</option><option value="4">4. Gettysburg</option><option value="5">5. Grant Takes Command of All Union Armies</option><option value="6">6. Atlanta Falls and Lincoln Is Reelected</option><option value="7">7. Sherman’s March to the Sea</option><option value="8">8. Surrender at Appomattox</option></select>
+</div>
+<p><b>Your verdict paragraph:</b> Explain why your #1 choice was <i>the</i> turning point of the Civil War. Write about 150 to 250 words (at least 100 to finish). Use this order:</p>
+<ol><li><b>Claim:</b> name your #1 turning point and say what it changed.</li>
+<li><b>Evidence:</b> two specific facts from the video (names, dates, numbers, or quotes), with timestamps.</li>
+<li><b>Counter-Argument:</b> name a different turning point someone else might choose, then explain why yours mattered more.</li>
+<li><b>Connection:</b> explain how your turning point affected the fight for freedom or the end of slavery.</li></ol>
+<label for="essay">Your verdict</label>
+<textarea id="essay" data-id="essay" rows="12" style="min-height:260px"></textarea>
+<div class="wc" id="wc">0 words</div>
+<div class="checks" style="margin-top:12px">
+<label><input type="checkbox" id="chk1" data-id="chk1"> My paragraph opens with a clear claim about one turning point.</label>
+<label><input type="checkbox" id="chk2" data-id="chk2"> I used two specific facts from the video, with timestamps.</label>
+<label><input type="checkbox" id="chk3" data-id="chk3"> I stated a Counter-Argument and answered it.</label>
+<label><input type="checkbox" id="chk4" data-id="chk4"> I connected my turning point to the fight for freedom.</label>
+</div></div>
+<div class="btns">
+<button type="button" class="b" id="save">Save Progress</button>
+<button type="button" class="b alt" id="loadBtn">Load Progress</button>
+<input type="file" id="loadFile" accept=".json,application/json" hidden>
+<button type="button" class="b fin" id="finish" disabled>Finished — Download File to Submit</button>
+</div>
+<div id="status" role="status" aria-live="polite"></div>
+<div id="todo"></div>
+</main>
+<footer>UNIT 3 · A HOUSE DIVIDED AND REBUILT | HIST C1001 | DANIEL GARZA, M.A.</footer>
+<script>
+(function(){
+var PACKET="L8_Viewing_Guide_Turning_Points", STORE="c1001_l8_viewing_guide_turning_points", COURSE="HIST C1001", NT=8, NQ=27, VID="AqXhHjGhHTs", MINW=100;
+var $=function(id){return document.getElementById(id)};
+var tags={};
+function fields(){return Array.prototype.slice.call(document.querySelectorAll('[data-id]'))}
+function words(t){t=(t||'').trim();return t?t.split(/\s+/).length:0}
+function val(id){var e=$(id);return e?(e.value||'').trim():''}
+function logged(i){return !!(tags[i]&&tags[i].length)&&!!val('tpb'+i)}
+function answered(){var n=0;for(var i=1;i<=NQ;i++){if(val('q'+i))n++}return n}
+function missing(){
+  var m=[];
+  if(!val('first')||!val('last')||!val('period'))m.push('first name, last name, and period');
+  if(!val('pred'))m.push('Before Viewing prediction');
+  var q=[];for(var i=1;i<=NQ;i++){if(!val('q'+i))q.push(i)}
+  if(q.length)m.push('question'+(q.length>1?'s ':' ')+q.join(', '));
+  var t=[];for(var j=1;j<=NT;j++){if(!logged(j))t.push(j)}
+  if(t.length)m.push('turning point'+(t.length>1?'s ':' ')+t.join(', ')+' (kind of change and Before → After)');
+  var r=[val('r1'),val('r2'),val('r3')];
+  if(r.indexOf('')>=0||r[0]===r[1]||r[0]===r[2]||r[1]===r[2])m.push('three different turning points in your ranking');
+  if(words(val('essay'))<MINW)m.push('verdict paragraph (at least '+MINW+' words)');
+  var k=[];for(var c=1;c<=4;c++){if(!$('chk'+c).checked)k.push(c)}
+  if(k.length)m.push('checklist box'+(k.length>1?'es ':' ')+k.join(', '));
+  return m;
+}
+function render(){
+  var n=0;
+  for(var i=1;i<=NT;i++){
+    var card=$('tp'+i);if(logged(i))n++;
+    card.classList.toggle('done',logged(i));
+    card.querySelectorAll('.tag').forEach(function(b){b.setAttribute('aria-pressed',(tags[i]||[]).indexOf(b.dataset.v)>=0?'true':'false')});
+  }
+  var a=answered();
+  $('mtext').textContent=n+' of '+NT+' turning points logged · '+a+' of '+NQ+' questions answered';
+  $('mbar').style.width=((n+a)*100/(NT+NQ))+'%';
+  var w=words(val('essay'));$('wc').textContent=w+' word'+(w===1?'':'s')+(w<MINW?' ('+MINW+' needed to finish)':'');
+  var m=missing();$('finish').disabled=m.length>0;
+  $('todo').textContent=m.length?('Still to do: '+m.join('; ')):'Everything is done. Click Finished to download your file.';
+}
+function collect(done){
+  var a={},ch={};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')ch[id]=e.checked;else if(['first','last','period'].indexOf(id)<0)a[id]=e.value});
+  return {packet:PACKET,course:COURSE,version:1,saved:new Date().toISOString(),completed:!!done,
+    student:{first:val('first'),last:val('last'),period:val('period'),date:$('date').value||''},
+    turningPoints:JSON.parse(JSON.stringify(tags)),answers:a,checks:ch,ranking:[val('r1'),val('r2'),val('r3')]};
+}
+function apply(d){
+  tags={};var tp=d.turningPoints||{};Object.keys(tp).forEach(function(k){tags[k]=(tp[k]||[]).slice()});
+  var s=d.student||{};$('first').value=s.first||'';$('last').value=s.last||'';$('period').value=s.period||'';$('date').value=s.date||'';
+  var a=d.answers||{},ch=d.checks||{};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')e.checked=!!ch[id];else if(id in a)e.value=a[id]});
+  render();
+}
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(collect(false)))}catch(e){}}
+function fname(){return (val('last')+'_'+val('first')).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9_\-]+/g,'_')}
+function download(name,obj){
+  var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});var u=URL.createObjectURL(blob);
+  var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(u);a.remove()},1500);
+}
+function msg(t,cls){var s=$('status');s.textContent=t;s.className=cls||''}
+function needNames(){
+  var bad=false;['first','last','period'].forEach(function(id){var e=$(id);var b=!e.value.trim();e.classList.toggle('bad',b);if(b)bad=true});
+  return bad;
+}
+/* video controls */
+var pinned=false;
+function setPin(p){pinned=p;$('vwrap').classList.toggle('pinned',p);$('pin').setAttribute('aria-pressed',p?'true':'false');$('pin').textContent=p?'📌 Unpin video':'📌 Pin video'}
+$('pin').addEventListener('click',function(){setPin(!pinned)});
+document.querySelectorAll('button.ts').forEach(function(b){b.addEventListener('click',function(e){
+  e.preventDefault();var t=+b.dataset.t;
+  $('vid').src='https://www.youtube-nocookie.com/embed/'+VID+'?rel=0&autoplay=1&start='+t;
+  $('ytlink').href='https://www.youtube.com/watch?v='+VID+'&t='+t+'s';
+  if(!pinned)setPin(true);
+})});
+/* turning point tags */
+document.querySelectorAll('.tp').forEach(function(card){
+  var i=card.dataset.i;
+  card.querySelectorAll('.tag').forEach(function(b){b.addEventListener('click',function(){
+    var l=tags[i]||(tags[i]=[]);var k=l.indexOf(b.dataset.v);if(k>=0)l.splice(k,1);else l.push(b.dataset.v);
+    render();persist();
+  })});
+});
+fields().forEach(function(e){e.addEventListener(e.type==='checkbox'||e.tagName==='SELECT'?'change':'input',function(){if(e.classList.contains('bad')&&e.value.trim())e.classList.remove('bad');render();persist()})});
+$('save').addEventListener('click',function(){
+  if(needNames()){msg('Type your first name, last name, and period before you save.','err');return}
+  var f=fname()+'-'+PACKET+'-PROGRESS.json';download(f,collect(false));
+  msg('Saved '+f+'. Keep that file. Use Load Progress later. Do not upload it to Canvas until you are finished.','ok');
+});
+$('loadBtn').addEventListener('click',function(){$('loadFile').value='';$('loadFile').click()});
+$('loadFile').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);if(!d||d.packet!==PACKET)throw 0;apply(d);persist();msg('Progress loaded. Pick up where you left off.','ok')}
+    catch(e){msg('That file is not a saved file from this assignment. Choose the file that ends in -'+PACKET+'-PROGRESS.json.','err')}};
+  r.readAsText(f);
+});
+$('finish').addEventListener('click',function(){
+  if(missing().length){msg('Not finished yet. Read the line below to see what is missing.','err');render();return}
+  var d=new Date();$('date').value=(d.getMonth()+1)+'/'+d.getDate()+'/'+d.getFullYear();
+  var f=fname()+'-'+PACKET+'.json';download(f,collect(true));persist();
+  msg('Finished! Your file '+f+' downloaded. Upload that file to Canvas.','ok');
+});
+try{var raw=localStorage.getItem(STORE);if(raw){var d=JSON.parse(raw);if(d&&d.packet===PACKET)apply(d)}}catch(e){}
+render();
+})();
+</script></body></html>
