@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Escape Room 6 - Slavery and Reform in an Expanding Republic</title><style>table.g{display:block;overflow-x:auto;max-width:100%}
+:root{--p:#5E2830;--bg:#FAF0EB;--a:#A64B3C;--g:#D29A4A;--hi:#E9C487;--s:#976E35;--v:#2E6B3E;--t:#5E2830;--card:#fff;--line:#e6d6c2;--mut:#5d4a45;--bad:#b03a2e;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.hero{background:#5E2830;color:#FAF0EB;padding:30px 16px 24px;border-bottom:6px solid #D29A4A}
+.hero .in{max-width:880px;margin:0 auto}
+.eyebrow{font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.18em;color:#E9C487}
+.hero h1{margin:.35em 0 .2em;font-size:clamp(28px,5vw,40px);line-height:1.15}
+.hero .sub{font-style:italic;color:#E9C487}
+.flag{display:inline-block;margin-top:12px;background:#A64B3C;color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.08em;padding:6px 10px;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.cq{border-left:6px solid var(--a)}
+.lab{font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+h2{font-size:24px;margin:28px 0 6px;color:var(--p)}
+h3{margin:.2em 0 .4em;font-size:21px}
+.how ol,.how ul{margin:.4em 0;padding-left:1.3em}
+label{font:600 14px Arial,Helvetica,sans-serif;display:block;margin:12px 0 4px}
+input[type=text],input[type=number],textarea,select{width:100%;font:16px/1.5 Arial,Helvetica,sans-serif;padding:9px 10px;border:1.5px solid var(--line);border-radius:7px;background:#fffdf9;color:#222}
+textarea{min-height:80px;resize:vertical}
+input[readonly]{background:#efe9da}
+.bad{border-color:var(--bad)!important;background:#fdeceb!important}
+.names{display:grid;grid-template-columns:1fr 1fr 110px 150px;gap:10px}
+@media(max-width:620px){.names{grid-template-columns:1fr 1fr}}
+.meter{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--a);transition:width .3s}
+.mtext{font:600 14px Arial,sans-serif;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--line);border-radius:10px;padding:16px 18px;margin:22px 0}
+.card.done{border-left-color:var(--p)}
+.chip{display:inline-block;background:var(--p);color:#fff;font:700 13px Arial,sans-serif;padding:3px 10px;border-radius:20px;margin-right:8px}
+.cnum{font:700 13px Arial,sans-serif;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.src{font:13px/1.45 Arial,sans-serif;color:var(--mut)}
+.help{font:14.5px/1.5 Arial,sans-serif;background:#E9C48755;padding:8px 12px;border-radius:6px;margin:8px 0}
+.note{font:14px/1.5 Arial,sans-serif;color:var(--mut)}
+blockquote{margin:12px 0;padding:12px 16px;background:#F5F1E6;color:#2b1616;border-left:5px solid var(--g);border-radius:0 8px 8px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin:9px 0;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;font:17px/1.5 Georgia,serif;color:var(--t);cursor:pointer}
+.opt .L{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--p);color:#fff;font:800 16px Arial,sans-serif;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.opt:hover:not(:disabled){border-color:var(--a)}
+.opt[aria-pressed=true]{border-color:var(--g);background:#FBF3DE}
+.opt.ruled{opacity:.55;text-decoration:line-through;border-style:dashed}
+.opt.lie{border-color:var(--s);background:#FBF3DE}
+.opt:disabled{cursor:default}
+.msg{font:600 15px Arial,sans-serif;margin:8px 0;padding:8px 12px;border-radius:7px;display:none}
+.msg.show{display:block}.msg.ok{background:#E7F2E6;color:#1f4f28}.msg.err{background:#FDECEA;color:#8c1d18}.msg.info{background:#E8EEF4;color:#0B2239}
+.step{margin:14px 0 0;padding:14px 16px;border-radius:12px;background:#E9C48730;border:1px solid #D29A4A70}
+.step b.n{display:block;font:800 12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--s);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:620px){.two{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px;align-items:center}
+button.b{font:700 15px Arial,sans-serif;padding:12px 16px;border-radius:8px;border:0;cursor:pointer;background:var(--p);color:#fff}
+button.b.alt{background:#fff;color:var(--p);border:2px solid var(--p)}
+button.b.fin{background:var(--a)}
+button.b:disabled{background:#b9aaa5;color:#eee;cursor:not-allowed}
+button.b:focus-visible,.opt:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #A64B3C88;outline-offset:2px}
+#status{font:600 15px Arial,sans-serif;margin:8px 0}#status.err{color:var(--bad)}#status.ok{color:var(--v)}
+#todo{font:14px Arial,sans-serif;color:var(--mut)}
+.wc{font:600 13.5px Arial,sans-serif;color:var(--mut);margin-top:3px}
+.checks label{font-weight:400;display:flex;gap:10px;align-items:flex-start;font-size:15.5px;margin:8px 0}
+.checks input{width:20px;height:20px;margin-top:2px;flex:0 0 auto}
+.key{background:#E9C48755;border:1px solid var(--g);border-radius:8px;padding:10px 12px;margin-top:10px;font:15.5px/1.5 Arial,sans-serif}
+.key p{margin:.4em 0}
+.badge{display:inline-block;font:700 12.5px Arial,sans-serif;color:#fff;padding:3px 9px;border-radius:5px;margin-right:6px;vertical-align:middle}
+.badge.t{background:var(--v)}.badge.l{background:var(--s)}.badge.i{background:var(--a)}
+table.g{border-collapse:collapse;width:100%;font:14.5px/1.45 Arial,sans-serif;margin:8px 0}
+table.g th,table.g td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+table.g th{background:var(--p);color:#fff}
+footer{margin-top:36px;padding:16px;background:#5E2830;color:#E9C487;font:700 12.5px Arial,sans-serif;letter-spacing:.08em;text-align:center}
+@media print{.meter,.btns{display:none}body{background:#fff}.card{break-inside:avoid}}
+</style></head><body><header class="hero"><div class="in"><div class="eyebrow">1790-1860</div><h1>Escape Room, Slavery and Reform in an Expanding Republic</h1><div class="sub">Slavery and Reform in an Expanding Republic · Chapters 11 and 12</div><div><span class="flag">COLLEGE-LEVEL ACTIVITY</span></div></div></header><style>.row{display:grid;grid-template-columns:1fr 210px;gap:10px;align-items:center;margin:10px 0;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:8px;font:16px/1.45 Georgia,serif}
+.row .pg{display:block;font:12.5px Arial,sans-serif;color:var(--mut)}@media(max-width:620px){.row{grid-template-columns:1fr}}
+.locked{opacity:.55}.lockbar{font:700 14px Arial,sans-serif;color:var(--mut)}.digit{display:inline-block;min-width:44px;text-align:center;background:var(--p);color:var(--hi);font:800 28px Arial,sans-serif;padding:6px 12px;border-radius:8px;margin:4px 6px 4px 0}
+.code{font:800 24px Arial,sans-serif;letter-spacing:.3em;text-align:center}</style><main class="wrap"><div class="box cq"><div class="lab">Central Question:</div><p style="margin:.3em 0;font-size:19px"><b>How did a cotton economy built on slavery shape Southern society and provoke resistance, and how did the reform movements of the early republic, above all the anti-slavery and women&#x27;s rights movements, challenge a nation that claimed to be founded on liberty and equality?</b></p></div><div class="box how"><div class="lab">The story</div><p>You are a clerk in a Boston printing office in 1850, locked in after the last press run of the night. The only way out is five locks, each guarded by what you know about slavery and reform in the early republic. Each lock gives you one digit. Together they make the exit code.</p>
+<ol><li>Read Norton Chapters 11 and 12 first.</li><li>Locks open in order. Hints are free but counted, so use them when you are truly stuck.</li><li>After each lock, write an evidence log that cites Norton. The log is how you earn the credit.</li><li>Enter the five-digit exit code, write your escape report, then press Finished.</li></ol><p class="note">Lesson Info 6 · Norton Chapters 11 and 12, Slavery and Reform in an Expanding Republic (pp. 460–542)</p></div><div class="box"><div class="names"><div><label for="first">First name</label><input type="text" id="first" data-id="first" autocomplete="given-name"></div><div><label for="last">Last name</label><input type="text" id="last" data-id="last" autocomplete="family-name"></div><div><label for="period">Period</label><input type="text" id="period" data-id="period"></div><div><label for="date">Date</label><input type="text" id="date" readonly placeholder="fills in at Finished"></div></div></div><div class="meter"><div class="mtext" id="mt"></div><div class="bar"><i id="mb"></i></div></div><section class="card" id="card-1"><div class="cnum">Lock 1 of 5 · Norton pp. 462–476</div><h3>Who Stood Where in the Cotton South?</h3>
+<div id="lockmsg-1" class="lockbar" hidden>Locked. Open Lock 0 first.</div>
+<div id="body-1"><p>The first lock holds six clues about Southern society. For each, decide: a planter, a plain White farmer, or an enslaved person.</p><div class="row"><div>Owned twenty or more laborers, which only about 1 in 30 White Southerners did.<span class="pg">Norton pp. 472</span></div><div><select id="l1a" data-id="l1a"><option value="">Choose…</option><option value="pl">Planter</option><option value="pw">Plain White farmer</option><option value="en">Enslaved person</option></select></div></div><div class="row"><div>Lived in a two-room cabin and raised hogs, corn, and some cotton.<span class="pg">Norton pp. 475</span></div><div><select id="l1b" data-id="l1b"><option value="">Choose…</option><option value="pl">Planter</option><option value="pw">Plain White farmer</option><option value="en">Enslaved person</option></select></div></div><div class="row"><div>Created the wealth but was treated as property who could be sold away from family.<span class="pg">Norton pp. 462, 484</span></div><div><select id="l1c" data-id="l1c"><option value="">Choose…</option><option value="pl">Planter</option><option value="pw">Plain White farmer</option><option value="en">Enslaved person</option></select></div></div><div class="row"><div>Supported slavery partly because freed people might compete for land and jobs.<span class="pg">Norton pp. 476</span></div><div><select id="l1d" data-id="l1d"><option value="">Choose…</option><option value="pl">Planter</option><option value="pw">Plain White farmer</option><option value="en">Enslaved person</option></select></div></div><div class="row"><div>Worked sunrise to sunset, six days a week, in gangs.<span class="pg">Norton pp. 474–476</span></div><div><select id="l1e" data-id="l1e"><option value="">Choose…</option><option value="pl">Planter</option><option value="pw">Plain White farmer</option><option value="en">Enslaved person</option></select></div></div><div class="row"><div>Controlled the political, economic, and social life of the South.<span class="pg">Norton pp. 471–472</span></div><div><select id="l1f" data-id="l1f"><option value="">Choose…</option><option value="pl">Planter</option><option value="pw">Plain White farmer</option><option value="en">Enslaved person</option></select></div></div>
+<div class="msg" id="m-1"></div>
+<div class="btns"><button type="button" class="b" data-try="1">Try the lock</button><button type="button" class="b alt" data-hint="1">Take a hint (free, but counted)</button></div>
+<div class="help" id="h-1" hidden>Twenty or more laborers defines a planter (p. 472). Two-room cabins belong to plain White folk (p. 475). Property sold away from family describes the enslaved (p. 484).</div>
+<div id="open-1" hidden><div class="msg show ok">Lock 1 opens! Your code digit is <span class="digit" id="dg-1"></span></div>
+<div class="step"><b class="n">Evidence log</b><label for="lg1">What in Norton proves your answers? Write 3 sentences or more (25+ words).</label><textarea id="lg1" data-id="lg1"></textarea><div class="wc" id="wl-1"></div>
+<label for="lp1">One Norton page you used</label><input type="number" min="460" max="542" id="lp1" data-id="lp1"></div></div></div></section><section class="card" id="card-2"><div class="cnum">Lock 2 of 5 · Norton pp. 491–495</div><h3>Resistance</h3>
+<div id="lockmsg-2" class="lockbar" hidden>Locked. Open Lock 1 first.</div>
+<div id="body-2"><p>Put the five events in order (1 = earliest), then answer the question.</p><div class="row"><div>Gabriel&#x27;s Rebellion is betrayed before it begins.<span class="pg">Norton pp. 492</span></div><div><select id="l2a" data-id="l2a"><option value="">Choose…</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></div></div><div class="row"><div>The German Coast Uprising is crushed.<span class="pg">Norton pp. 492</span></div><div><select id="l2b" data-id="l2b"><option value="">Choose…</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></div></div><div class="row"><div>The Denmark Vesey plot is discovered.<span class="pg">Norton pp. 493</span></div><div><select id="l2c" data-id="l2c"><option value="">Choose…</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></div></div><div class="row"><div>Nat Turner leads a rebellion in Southampton County, Virginia.<span class="pg">Norton pp. 494</span></div><div><select id="l2d" data-id="l2d"><option value="">Choose…</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></div></div><div class="row"><div>Frederick Douglass escapes successfully.<span class="pg">Norton pp. 494</span></div><div><select id="l2e" data-id="l2e"><option value="">Choose…</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></div></div><div class="row"><div><b>How did Virginia respond after Turner&#x27;s rebellion?</b></div><div><select id="l2q" data-id="l2q"><option value="">Choose…</option><option value="a">A. It abolished slavery.</option><option value="b">B. It defeated an abolition debate and added limits on learning to read and religious meetings.</option><option value="c">C. It paid the rebels&#x27; families.</option><option value="d">D. It ended the slave patrols.</option></select></div></div>
+<div class="msg" id="m-2"></div>
+<div class="btns"><button type="button" class="b" data-try="2">Try the lock</button><button type="button" class="b alt" data-hint="2">Take a hint (free, but counted)</button></div>
+<div class="help" id="h-2" hidden>Gabriel is 1800, the German Coast is 1811, Vesey is 1822, Turner is 1831, and Douglass escaped in 1838. See pp. 492–494.</div>
+<div id="open-2" hidden><div class="msg show ok">Lock 2 opens! Your code digit is <span class="digit" id="dg-2"></span></div>
+<div class="step"><b class="n">Evidence log</b><label for="lg2">What in Norton proves your answers? Write 3 sentences or more (25+ words).</label><textarea id="lg2" data-id="lg2"></textarea><div class="wc" id="wl-2"></div>
+<label for="lp2">One Norton page you used</label><input type="number" min="460" max="542" id="lp2" data-id="lp2"></div></div></div></section><section class="card" id="card-3"><div class="cnum">Lock 3 of 5 · Norton pp. 462–513</div><h3>Name the Idea</h3>
+<div id="lockmsg-3" class="lockbar" hidden>Locked. Open Lock 2 first.</div>
+<div id="body-3"><p>Match each term to the description that fits it best. Each description is used once.</p><div class="row"><div>spirituals<span class="pg">Norton pp. 491</span></div><div><select id="l3a" data-id="l3a"><option value="">Choose…</option><option value="p1">Sacred folk songs of enslaved people that expressed longing for deliverance</option><option value="p2">Enslavers who owned at least twenty laborers</option><option value="p3">A wave of revivals beginning around 1800 teaching that salvation is open to anyone who repents</option><option value="p4">A New England movement promoting radical individualism and personal spirituality</option><option value="p5">The cotton-producing region built on slave labor, stretching from the Carolinas to Texas</option></select></div></div><div class="row"><div>planters<span class="pg">Norton pp. 472</span></div><div><select id="l3b" data-id="l3b"><option value="">Choose…</option><option value="p1">Sacred folk songs of enslaved people that expressed longing for deliverance</option><option value="p2">Enslavers who owned at least twenty laborers</option><option value="p3">A wave of revivals beginning around 1800 teaching that salvation is open to anyone who repents</option><option value="p4">A New England movement promoting radical individualism and personal spirituality</option><option value="p5">The cotton-producing region built on slave labor, stretching from the Carolinas to Texas</option></select></div></div><div class="row"><div>Second Great Awakening<span class="pg">Norton pp. 500–501</span></div><div><select id="l3c" data-id="l3c"><option value="">Choose…</option><option value="p1">Sacred folk songs of enslaved people that expressed longing for deliverance</option><option value="p2">Enslavers who owned at least twenty laborers</option><option value="p3">A wave of revivals beginning around 1800 teaching that salvation is open to anyone who repents</option><option value="p4">A New England movement promoting radical individualism and personal spirituality</option><option value="p5">The cotton-producing region built on slave labor, stretching from the Carolinas to Texas</option></select></div></div><div class="row"><div>transcendentalism<span class="pg">Norton pp. 509–513</span></div><div><select id="l3d" data-id="l3d"><option value="">Choose…</option><option value="p1">Sacred folk songs of enslaved people that expressed longing for deliverance</option><option value="p2">Enslavers who owned at least twenty laborers</option><option value="p3">A wave of revivals beginning around 1800 teaching that salvation is open to anyone who repents</option><option value="p4">A New England movement promoting radical individualism and personal spirituality</option><option value="p5">The cotton-producing region built on slave labor, stretching from the Carolinas to Texas</option></select></div></div><div class="row"><div>cotton kingdom<span class="pg">Norton pp. 462–464</span></div><div><select id="l3e" data-id="l3e"><option value="">Choose…</option><option value="p1">Sacred folk songs of enslaved people that expressed longing for deliverance</option><option value="p2">Enslavers who owned at least twenty laborers</option><option value="p3">A wave of revivals beginning around 1800 teaching that salvation is open to anyone who repents</option><option value="p4">A New England movement promoting radical individualism and personal spirituality</option><option value="p5">The cotton-producing region built on slave labor, stretching from the Carolinas to Texas</option></select></div></div>
+<div class="msg" id="m-3"></div>
+<div class="btns"><button type="button" class="b" data-try="3">Try the lock</button><button type="button" class="b alt" data-hint="3">Take a hint (free, but counted)</button></div>
+<div class="help" id="h-3" hidden>Spirituals are songs, such as &quot;Go Down, Moses&quot; (p. 491). Planters are defined by the number of laborers (p. 472). Transcendentalists include Emerson and Thoreau (pp. 509–513).</div>
+<div id="open-3" hidden><div class="msg show ok">Lock 3 opens! Your code digit is <span class="digit" id="dg-3"></span></div>
+<div class="step"><b class="n">Evidence log</b><label for="lg3">What in Norton proves your answers? Write 3 sentences or more (25+ words).</label><textarea id="lg3" data-id="lg3"></textarea><div class="wc" id="wl-3"></div>
+<label for="lp3">One Norton page you used</label><input type="number" min="460" max="542" id="lp3" data-id="lp3"></div></div></div></section><section class="card" id="card-4"><div class="cnum">Lock 4 of 5 · Norton pp. 519–527</div><h3>The Reform Impulse</h3>
+<div id="lockmsg-4" class="lockbar" hidden>Locked. Open Lock 3 first.</div>
+<div id="body-4"><p>For each clue, decide which reform it describes: temperance, public schools, or utopian communities.</p><div class="row"><div>Pledges of total abstinence gave the language the word teetotaler.</div><div><select id="l4a" data-id="l4a"><option value="">Choose…</option><option value="tem">Temperance</option><option value="sch">Public schools</option><option value="ut">Utopian communities</option></select></div></div><div class="row"><div>Horace Mann called them &quot;the great equalizer.&quot;</div><div><select id="l4b" data-id="l4b"><option value="">Choose…</option><option value="tem">Temperance</option><option value="sch">Public schools</option><option value="ut">Utopian communities</option></select></div></div><div class="row"><div>More than 100 were founded and few survived.</div><div><select id="l4c" data-id="l4c"><option value="">Choose…</option><option value="tem">Temperance</option><option value="sch">Public schools</option><option value="ut">Utopian communities</option></select></div></div><div class="row"><div>Included the Shakers, Oneida, Nashoba, and New Harmony.</div><div><select id="l4d" data-id="l4d"><option value="">Choose…</option><option value="tem">Temperance</option><option value="sch">Public schools</option><option value="ut">Utopian communities</option></select></div></div><div class="row"><div>Most Northern and Midwestern states joined by the 1840s, but the South waited until after the Civil War.</div><div><select id="l4e" data-id="l4e"><option value="">Choose…</option><option value="tem">Temperance</option><option value="sch">Public schools</option><option value="ut">Utopian communities</option></select></div></div><div class="row"><div>Blamed alcohol for social problems.</div><div><select id="l4f" data-id="l4f"><option value="">Choose…</option><option value="tem">Temperance</option><option value="sch">Public schools</option><option value="ut">Utopian communities</option></select></div></div>
+<div class="msg" id="m-4"></div>
+<div class="btns"><button type="button" class="b" data-try="4">Try the lock</button><button type="button" class="b alt" data-hint="4">Take a hint (free, but counted)</button></div>
+<div class="help" id="h-4" hidden>Teetotaler comes from temperance pledges (pp. 519–520). Mann was an education reformer (p. 522). The Shakers and Oneida were communities (pp. 523–527).</div>
+<div id="open-4" hidden><div class="msg show ok">Lock 4 opens! Your code digit is <span class="digit" id="dg-4"></span></div>
+<div class="step"><b class="n">Evidence log</b><label for="lg4">What in Norton proves your answers? Write 3 sentences or more (25+ words).</label><textarea id="lg4" data-id="lg4"></textarea><div class="wc" id="wl-4"></div>
+<label for="lp4">One Norton page you used</label><input type="number" min="460" max="542" id="lp4" data-id="lp4"></div></div></div></section><section class="card" id="card-5"><div class="cnum">Lock 5 of 5 · Norton pp. 527–537</div><h3>Anti-Slavery and Women&#x27;s Rights</h3>
+<div id="lockmsg-5" class="lockbar" hidden>Locked. Open Lock 4 first.</div>
+<div id="body-5"><p>Match each clue to the term it describes. Each term is used once.</p><div class="row"><div>Founded Liberia in 1820 but resettled only about 15,000 people.<span class="pg">Norton pp. 528</span></div><div><select id="l5a" data-id="l5a"><option value="">Choose…</option><option value="acs">American Colonization Society</option><option value="ugr">Underground Railroad</option><option value="sen">Seneca Falls Convention</option><option value="abo">Abolitionism</option><option value="dom">Cult of domesticity</option></select></div></div><div class="row"><div>A network of safe houses run by conductors such as William Still and Harriet Tubman.<span class="pg">Norton pp. 527–528</span></div><div><select id="l5b" data-id="l5b"><option value="">Choose…</option><option value="acs">American Colonization Society</option><option value="ugr">Underground Railroad</option><option value="sen">Seneca Falls Convention</option><option value="abo">Abolitionism</option><option value="dom">Cult of domesticity</option></select></div></div><div class="row"><div>The 1848 convention that said &quot;all men and women are created equal.&quot;<span class="pg">Norton pp. 535</span></div><div><select id="l5c" data-id="l5c"><option value="">Choose…</option><option value="acs">American Colonization Society</option><option value="ugr">Underground Railroad</option><option value="sen">Seneca Falls Convention</option><option value="abo">Abolitionism</option><option value="dom">Cult of domesticity</option></select></div></div><div class="row"><div>The movement demanding immediate emancipation, led by Garrison and the American Anti-Slavery Society.<span class="pg">Norton pp. 529–530</span></div><div><select id="l5d" data-id="l5d"><option value="">Choose…</option><option value="acs">American Colonization Society</option><option value="ugr">Underground Railroad</option><option value="sen">Seneca Falls Convention</option><option value="abo">Abolitionism</option><option value="dom">Cult of domesticity</option></select></div></div><div class="row"><div>Catharine Beecher&#x27;s idea that women should manage the household in a separate sphere.<span class="pg">Norton pp. 534–535</span></div><div><select id="l5e" data-id="l5e"><option value="">Choose…</option><option value="acs">American Colonization Society</option><option value="ugr">Underground Railroad</option><option value="sen">Seneca Falls Convention</option><option value="abo">Abolitionism</option><option value="dom">Cult of domesticity</option></select></div></div>
+<div class="msg" id="m-5"></div>
+<div class="btns"><button type="button" class="b" data-try="5">Try the lock</button><button type="button" class="b alt" data-hint="5">Take a hint (free, but counted)</button></div>
+<div class="help" id="h-5" hidden>Liberia belongs to the Colonization Society (p. 528). Safe houses are the Underground Railroad (pp. 527–528). The 1848 convention is Seneca Falls (p. 535).</div>
+<div id="open-5" hidden><div class="msg show ok">Lock 5 opens! Your code digit is <span class="digit" id="dg-5"></span></div>
+<div class="step"><b class="n">Evidence log</b><label for="lg5">What in Norton proves your answers? Write 3 sentences or more (25+ words).</label><textarea id="lg5" data-id="lg5"></textarea><div class="wc" id="wl-5"></div>
+<label for="lp5">One Norton page you used</label><input type="number" min="460" max="542" id="lp5" data-id="lp5"></div></div></div></section><section class="card" id="card-x"><div class="cnum">The exit door</div><h3>Enter the code</h3>
+<div id="xlock" class="lockbar">Open all five locks to see the door.</div>
+<div id="xbody" hidden><div class="help">Type your five digits in order. Numbers in any script are fine.</div>
+<input type="text" inputmode="numeric" class="code" id="code" data-id="code" maxlength="12" autocomplete="off"><div class="msg" id="m-x"></div>
+<div class="btns"><button type="button" class="b" id="tryx">Open the door</button></div>
+<div id="xopen" hidden><div class="msg show ok">The door swings open. You are out.</div>
+<label for="rep">Escape report (40+ words): which lock was hardest, what did Norton teach you that you did not know, and what is one Counter-Argument to something you matched?</label><textarea id="rep" data-id="rep" style="min-height:130px"></textarea><div class="wc" id="w-rep"></div></div></div></section><div class="btns"><button type="button" class="b" id="save">Save Progress</button><button type="button" class="b alt" id="loadBtn">Load Progress</button><input type="file" id="loadFile" accept=".json,application/json" hidden><button type="button" class="b fin" id="finish" disabled>Finished — Download File to Submit</button></div><div id="status" role="status" aria-live="polite"></div><div id="todo"></div></main><footer>UNIT 2 · AN EXPANDING NATION | HIST C1001 | DANIEL GARZA, M.A.</footer><script>
+(function(){
+var PACKET="C1001_L6_Escape_Room_Ch11-12", STORE="c1001_l6_esc_ch11_12", COURSE="HIST C1001";
+var $=function(id){return document.getElementById(id)};
+var ST={};
+function fields(){return Array.prototype.slice.call(document.querySelectorAll('[data-id]'))}
+function words(t){t=(t||'').trim();return t?t.split(/\s+/).length:0}
+function val(id){var e=$(id);return e?(e.value||'').trim():''}
+function N(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function H(s){var h1=0xdeadbeef,h2=0x41c6ce57;for(var i=0,ch;i<s.length;i++){ch=s.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}
+ h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+ h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+ return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+function pageOK(id){var v=parseInt(val(id),10);return !isNaN(v)&&v>=460&&v<=542}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function msg(t,cls){var s=$('status');s.textContent=t;s.className=cls||''}
+
+var HASH={"l1a": "a96226wcg6", "l1b": "56tfd6pfyb", "l1c": "1m3jll9v04l", "l1d": "1ljddukqorc", "l1e": "1cdukxngfc5", "l1f": "2f5s0hlt8o9", "l2a": "v9q4mlk92y", "l2b": "1rfgu4i4khm", "l2c": "re0nd1qrvk", "l2d": "216kxt1my93", "l2e": "bj8v6twh4l", "l2q": "27rbh8s0go5", "l3a": "16fcexqex5b", "l3b": "km8ghfs09l", "l3c": "5znlwaoikw", "l3d": "hxdyabvyxz", "l3e": "g25ebfict6", "l4a": "14vcw01gs5q", "l4b": "k5v6m9n28q", "l4c": "4vd8mwmulp", "l4d": "2870uggmton", "l4e": "md0h8kd7ty", "l4f": "12l4ooh47ob", "l5a": "vep3qtshgi", "l5b": "28ii2jcqjg0", "l5c": "fbve8n3w51", "l5d": "w2mcfsc6ud", "l5e": "1zgidw9a747"},ITEMS={"1": ["l1a", "l1b", "l1c", "l1d", "l1e", "l1f"], "2": ["l2a", "l2b", "l2c", "l2d", "l2e", "l2q"], "3": ["l3a", "l3b", "l3c", "l3d", "l3e"], "4": ["l4a", "l4b", "l4c", "l4d", "l4e", "l4f"], "5": ["l5a", "l5b", "l5c", "l5d", "l5e"]},DIG=["8", "3", "1", "6", "4"],CH="vzn6ic95ln";
+function lk(n){if(!ST.o)ST.o={};if(!ST.h)ST.h={};if(!ST.t)ST.t={};return ST}
+function isOpen(n){lk();return !!ST.o[n]}
+function dnorm(s){return String(s).replace(/[\u0660-\u0669]/g,function(c){return c.charCodeAt(0)-0x660}).replace(/[\u06F0-\u06F9]/g,function(c){return c.charCodeAt(0)-0x6F0}).replace(/[^0-9]/g,'')}
+function logOK(n){return words(val('lg'+n))>=25&&pageOK('lp'+n)}
+function missing(){var m=[];for(var n=1;n<=5;n++){if(!isOpen(n))m.push('open lock '+n);else if(!logOK(n))m.push('lock '+n+' evidence log (25+ words and a page)')}
+ if(!ST.x)m.push('the exit code');else if(words(val('rep'))<40)m.push('escape report (40+ words)');return m}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('button');if(!t)return;lk();
+ if(t.dataset.hint){var n=t.dataset.hint;ST.h[n]=(ST.h[n]||0)+1;$('h-'+n).hidden=false;persist();return}
+ if(t.dataset.try){var n=+t.dataset.try;if(!ST.o[n-1+''] && n>1)return;var c=0,ids=ITEMS[n],box=$('m-'+n);
+  ids.forEach(function(i){if(H(i+':'+val(i))===HASH[i])c++});ST.t[n]=(ST.t[n]||0)+1;
+  if(c===ids.length){ST.o[n]=1;box.className='msg'}else{box.className='msg show err';box.textContent=c+' of '+ids.length+' correct. Check the pages and try again.'}
+  render();persist();return}
+ if(t.id==='tryx'){var ok=H('code:'+dnorm(val('code')))===CH,b=$('m-x');ST.xt=(ST.xt||0)+1;
+  if(ok){ST.x=1;b.className='msg'}else{b.className='msg show err';b.textContent='That code does not open the door. Each digit comes from a lock.'}render();persist()}});
+function render(){lk();var done=0;
+ for(var n=1;n<=5;n++){var open=!!ST.o[n],avail=n===1||!!ST.o[n-1];
+  $('lockmsg-'+n).hidden=avail;$('body-'+n).hidden=!avail;$('card-'+n).classList.toggle('locked',!avail);
+  $('open-'+n).hidden=!open;if(open)$('dg-'+n).textContent=DIG[n-1];
+  ITEMS[n].forEach(function(i){var s=$(i);if(s)s.disabled=open});
+  $('h-'+n).hidden=!(ST.h[n]>0);
+  var wn=words(val('lg'+n));$('wl-'+n).textContent=wn+' words (need 25)';
+  var pg=$('lp'+n);pg.classList.toggle('bad',!!pg.value&&!pageOK('lp'+n));
+  var ok=open&&logOK(n);$('card-'+n).classList.toggle('done',ok);if(ok)done++}
+ var all=true;for(var k=1;k<=5;k++)if(!ST.o[k])all=false;
+ $('xlock').hidden=all;$('xbody').hidden=!all;$('xopen').hidden=!ST.x;$('code').disabled=!!ST.x;
+ var rn=words(val('rep'));$('w-rep').textContent=rn+' words (need 40)';var xo=!!ST.x&&rn>=40;$('card-x').classList.toggle('done',xo);if(xo)done++;
+ $('mt').textContent=done+' of 6 parts complete';$('mb').style.width=(done/6*100)+'%';
+ var m=missing();$('finish').disabled=m.length>0;$('todo').textContent=m.length?'Still to do: '+m.join('; ')+'.':'Everything is done. Press Finished.'}
+function summary(){lk();var r={hints:ST.h,tries:ST.t,codeTries:ST.xt||0,opened:ST.o,escaped:!!ST.x};return r}
+
+function collect(done){
+  var a={},ch={};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')ch[id]=e.checked;else if(['first','last','period'].indexOf(id)<0)a[id]=e.value});
+  return {packet:PACKET,course:COURSE,version:1,saved:new Date().toISOString(),completed:!!done,
+    student:{first:val('first'),last:val('last'),period:val('period'),date:$('date').value||''},
+    state:JSON.parse(JSON.stringify(ST)),answers:a,checks:ch,summary:summary()};
+}
+function apply(d){
+  ST=JSON.parse(JSON.stringify(d.state||{}));
+  if(typeof restore==='function')restore();
+  var s=d.student||{};$('first').value=s.first||'';$('last').value=s.last||'';$('period').value=s.period||'';$('date').value=s.date||'';
+  var a=d.answers||{},ch=d.checks||{};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')e.checked=!!ch[id];else if(id in a)e.value=a[id]});
+  render();
+}
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(collect(false)))}catch(e){}}
+function fname(){return (val('last')+'_'+val('first')).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9_\-]+/g,'_')}
+function download(name,obj){
+  var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});var u=URL.createObjectURL(blob);
+  var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(u);a.remove()},1500);
+}
+function needNames(){
+  var bad=false;['first','last','period'].forEach(function(id){var e=$(id);var b=!e.value.trim();e.classList.toggle('bad',b);if(b)bad=true});
+  return bad;
+}
+window.__refresh=function(){render();persist()};
+document.addEventListener('input',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){if(t.classList.contains('bad')&&t.value.trim())t.classList.remove('bad');render();persist()}});
+document.addEventListener('change',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){render();persist()}});
+$('save').addEventListener('click',function(){
+  if(needNames()){msg('Type your first name, last name, and period before you save.','err');return}
+  var f=fname()+'-'+PACKET+'-PROGRESS.json';download(f,collect(false));
+  msg('Saved '+f+'. Keep that file. Use Load Progress later. Do not upload it to Canvas until you are finished.','ok');
+});
+$('loadBtn').addEventListener('click',function(){$('loadFile').value='';$('loadFile').click()});
+$('loadFile').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);if(!d||d.packet!==PACKET)throw 0;apply(d);persist();msg('Progress loaded. Pick up where you left off.','ok')}
+    catch(e){msg('That file is not a saved file from this assignment. Choose the file that ends in -'+PACKET+'-PROGRESS.json.','err')}};
+  r.readAsText(f);
+});
+$('finish').addEventListener('click',function(){
+  if(missing().length){msg('Not finished yet. Read the line below to see what is missing.','err');render();return}
+  var d=new Date();$('date').value=(d.getMonth()+1)+'/'+d.getDate()+'/'+d.getFullYear();
+  var f=fname()+'-'+PACKET+'.json';download(f,collect(true));persist();
+  msg('Finished! Your file '+f+' downloaded. Upload that file to Canvas.','ok');
+});
+try{var raw=localStorage.getItem(STORE);if(raw){var d0=JSON.parse(raw);if(d0&&d0.packet===PACKET)apply(d0)}}catch(e){}
+if(typeof init==='function')init();
+render();
+})();
+</script></body></html>

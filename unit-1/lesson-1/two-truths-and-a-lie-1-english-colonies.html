@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Two Truths and a Lie 1 - English Colonies</title><style>
+:root{--p:#0B2239;--bg:#F5F1E6;--a:#1E4661;--g:#B58A3C;--hi:#E2C981;--s:#8A6420;--v:#2E6B3E;--t:#0B2239;--card:#fff;--line:#e6d6c2;--mut:#5d4a45;--bad:#b03a2e;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.hero{background:#0B2239;color:#F5F1E6;padding:30px 16px 24px;border-bottom:6px solid #B58A3C}
+.hero .in{max-width:880px;margin:0 auto}
+.eyebrow{font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.18em;color:#E2C981}
+.hero h1{margin:.35em 0 .2em;font-size:clamp(28px,5vw,40px);line-height:1.15}
+.hero .sub{font-style:italic;color:#E2C981}
+.flag{display:inline-block;margin-top:12px;background:#1E4661;color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.08em;padding:6px 10px;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.cq{border-left:6px solid var(--a)}
+.lab{font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+h2{font-size:24px;margin:28px 0 6px;color:var(--p)}
+h3{margin:.2em 0 .4em;font-size:21px}
+.how ol,.how ul{margin:.4em 0;padding-left:1.3em}
+label{font:600 14px Arial,Helvetica,sans-serif;display:block;margin:12px 0 4px}
+input[type=text],input[type=number],textarea,select{width:100%;font:16px/1.5 Arial,Helvetica,sans-serif;padding:9px 10px;border:1.5px solid var(--line);border-radius:7px;background:#fffdf9;color:#222}
+textarea{min-height:80px;resize:vertical}
+input[readonly]{background:#efe9da}
+.bad{border-color:var(--bad)!important;background:#fdeceb!important}
+.names{display:grid;grid-template-columns:1fr 1fr 110px 150px;gap:10px}
+@media(max-width:620px){.names{grid-template-columns:1fr 1fr}}
+.meter{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--a);transition:width .3s}
+.mtext{font:600 14px Arial,sans-serif;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--line);border-radius:10px;padding:16px 18px;margin:22px 0}
+.card.done{border-left-color:var(--p)}
+.chip{display:inline-block;background:var(--p);color:#fff;font:700 13px Arial,sans-serif;padding:3px 10px;border-radius:20px;margin-right:8px}
+.cnum{font:700 13px Arial,sans-serif;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.src{font:13px/1.45 Arial,sans-serif;color:var(--mut)}
+.help{font:14.5px/1.5 Arial,sans-serif;background:rgba(226,201,129,.3);padding:8px 12px;border-radius:6px;margin:8px 0}
+.note{font:14px/1.5 Arial,sans-serif;color:var(--mut)}
+blockquote{margin:12px 0;padding:12px 16px;background:#F5F1E6;color:#2b1616;border-left:5px solid var(--g);border-radius:0 8px 8px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin:9px 0;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;font:17px/1.5 Georgia,serif;color:var(--t);cursor:pointer}
+.opt .L{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--p);color:#fff;font:800 16px Arial,sans-serif;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.opt:hover:not(:disabled){border-color:var(--a)}
+.opt[aria-pressed=true]{border-color:var(--g);background:#FBF3DE}
+.opt.ruled{opacity:.55;text-decoration:line-through;border-style:dashed}
+.opt.lie{border-color:var(--s);background:#FBF3DE}
+.opt:disabled{cursor:default}
+.msg{font:600 15px Arial,sans-serif;margin:8px 0;padding:8px 12px;border-radius:7px;display:none}
+.msg.show{display:block}.msg.ok{background:#E7F2E6;color:#1f4f28}.msg.err{background:#FDECEA;color:#8c1d18}.msg.info{background:#E8EEF4;color:#0B2239}
+.step{margin:14px 0 0;padding:14px 16px;border-radius:12px;background:rgba(226,201,129,.18);border:1px solid rgba(181,138,60,.45)}
+.step b.n{display:block;font:800 12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--s);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:620px){.two{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px;align-items:center}
+button.b{font:700 15px Arial,sans-serif;padding:12px 16px;border-radius:8px;border:0;cursor:pointer;background:var(--p);color:#fff}
+button.b.alt{background:#fff;color:var(--p);border:2px solid var(--p)}
+button.b.fin{background:var(--a)}
+button.b:disabled{background:#b9aaa5;color:#eee;cursor:not-allowed}
+button.b:focus-visible,.opt:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid rgba(30,70,97,.55);outline-offset:2px}
+#status{font:600 15px Arial,sans-serif;margin:8px 0}#status.err{color:var(--bad)}#status.ok{color:var(--v)}
+#todo{font:14px Arial,sans-serif;color:var(--mut)}
+.wc{font:600 13.5px Arial,sans-serif;color:var(--mut);margin-top:3px}
+.checks label{font-weight:400;display:flex;gap:10px;align-items:flex-start;font-size:15.5px;margin:8px 0}
+.checks input{width:20px;height:20px;margin-top:2px;flex:0 0 auto}
+.key{background:rgba(226,201,129,.3);border:1px solid var(--g);border-radius:8px;padding:10px 12px;margin-top:10px;font:15.5px/1.5 Arial,sans-serif}
+.key p{margin:.4em 0}
+.badge{display:inline-block;font:700 12.5px Arial,sans-serif;color:#fff;padding:3px 9px;border-radius:5px;margin-right:6px;vertical-align:middle}
+.badge.t{background:var(--v)}.badge.l{background:var(--s)}.badge.i{background:var(--a)}
+table.g{border-collapse:collapse;width:100%;font:14.5px/1.45 Arial,sans-serif;margin:8px 0}
+table.g th,table.g td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+table.g th{background:var(--p);color:#fff}
+footer{margin-top:36px;padding:16px;background:#0B2239;color:#E2C981;font:700 12.5px Arial,sans-serif;letter-spacing:.08em;text-align:center}
+@media print{.meter,.btns{display:none}body{background:#fff}.card{break-inside:avoid}}
+</style></head><body><header class="hero"><div class="in"><div class="eyebrow">1603-1776</div><h1>Two Truths and a Lie, Founding the English Colonies</h1><div class="sub">Colonial America and the Imperial Crisis · Chapter 2</div><div><span class="flag">COLLEGE-LEVEL ACTIVITY</span></div></div></header><main class="wrap"><div class="box cq"><div class="lab">Central Question:</div><p style="margin:.3em 0;font-size:19px"><b>What motivated English monarchs, investors, and religious dissenters to found colonies in North America, and how did their choices shape each region&#x27;s economy, government, and relations with Indigenous peoples?</b></p></div><div class="box how"><div class="lab">How this works</div><ol><li>Read Norton Chapter 2 first. This activity checks the reading, it does not replace it.</li><li>On each card, find the lie. These lies are about <b>cause, meaning, and who did what</b>, so a quick skim will not catch them.</li><li>Name the type of mistake, rewrite the lie so it is true, and cite the Norton page and a key phrase.</li><li>Finish with the reflection. Use Save Progress any time and Finished when everything is done.</li></ol><p class="note">Lesson Info 1 · Focus Questions 1 and 2 · Norton Chapter 2, England and Its American Colonies (pp. 60–107)</p></div><div class="box"><div class="names"><div><label for="first">First name</label><input type="text" id="first" data-id="first" autocomplete="given-name"></div><div><label for="last">Last name</label><input type="text" id="last" data-id="last" autocomplete="family-name"></div><div><label for="period">Period</label><input type="text" id="period" data-id="period"></div><div><label for="date">Date</label><input type="text" id="date" readonly placeholder="fills in at Finished"></div></div></div><div class="meter"><div class="mtext" id="mt">0 of 11 parts complete</div><div class="bar"><i id="mb"></i></div></div><section class="card" id="card-c1">
+<div class="cnum">Card 1 of 10</div><h3>Why England Went Abroad</h3>
+<div class="src">Norton Chapter 2, pp. 60–62. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c1" data-l="A" aria-pressed="false"><span class="L">A</span><span>Joint-stock companies let many investors pool their money, so each shared both the risk and the possible profit of a colony.</span></button><button type="button" class="opt" data-card="c1" data-l="B" aria-pressed="false"><span class="L">B</span><span>Promoters sold colonization mainly as a way to attract more workers to England, which they feared had too few people.</span></button><button type="button" class="opt" data-card="c1" data-l="C" aria-pressed="false"><span class="L">C</span><span>Promoters argued that colonies would supply raw materials England otherwise had to buy from rival nations.</span></button>
+<div class="msg" id="m-c1"></div>
+<div class="step" id="s-c1" hidden>
+<b class="n">Now fix it</b>
+<label for="c1_err">What kind of mistake is the lie?</label>
+<select id="c1_err" data-id="c1_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c1_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c1_fix" data-id="c1_fix"></textarea><div class="wc" id="w-c1"></div>
+<div class="two"><div><label for="c1_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c1_pg" data-id="c1_pg"></div>
+<div><label for="c1_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c1_ev" data-id="c1_ev"></div></div>
+</div></section><section class="card" id="card-c2">
+<div class="cnum">Card 2 of 10</div><h3>Law, Crown, and Conscience</h3>
+<div class="src">Norton Chapter 2, pp. 62–64. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c2" data-l="A" aria-pressed="false"><span class="L">A</span><span>English political tradition, including Magna Carta, held that even the king was supposed to be bound by law.</span></button><button type="button" class="opt" data-card="c2" data-l="B" aria-pressed="false"><span class="L">B</span><span>James I, who took the throne in 1603, claimed that kings ruled by divine right, and he clashed with Puritans.</span></button><button type="button" class="opt" data-card="c2" data-l="C" aria-pressed="false"><span class="L">C</span><span>The Glorious Revolution of 1688 ended the English monarchy and left Parliament with no role in choosing rulers.</span></button>
+<div class="msg" id="m-c2"></div>
+<div class="step" id="s-c2" hidden>
+<b class="n">Now fix it</b>
+<label for="c2_err">What kind of mistake is the lie?</label>
+<select id="c2_err" data-id="c2_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c2_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c2_fix" data-id="c2_fix"></textarea><div class="wc" id="w-c2"></div>
+<div class="two"><div><label for="c2_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c2_pg" data-id="c2_pg"></div>
+<div><label for="c2_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c2_ev" data-id="c2_ev"></div></div>
+</div></section><section class="card" id="card-c3">
+<div class="cnum">Card 3 of 10</div><h3>Tobacco and the Royal Takeover</h3>
+<div class="src">Norton Chapter 2, pp. 69–71. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c3" data-l="A" aria-pressed="false"><span class="L">A</span><span>Tobacco profits made the Virginia Company a financial success, so the Crown took over in 1624 to share in the wealth.</span></button><button type="button" class="opt" data-card="c3" data-l="B" aria-pressed="false"><span class="L">B</span><span>The headright system of 1618 offered land to those who paid the passage of settlers, including themselves.</span></button><button type="button" class="opt" data-card="c3" data-l="C" aria-pressed="false"><span class="L">C</span><span>Virginia&#x27;s House of Burgesses first met in 1619, giving planters a voice in local government.</span></button>
+<div class="msg" id="m-c3"></div>
+<div class="step" id="s-c3" hidden>
+<b class="n">Now fix it</b>
+<label for="c3_err">What kind of mistake is the lie?</label>
+<select id="c3_err" data-id="c3_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c3_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c3_fix" data-id="c3_fix"></textarea><div class="wc" id="w-c3"></div>
+<div class="two"><div><label for="c3_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c3_pg" data-id="c3_pg"></div>
+<div><label for="c3_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c3_ev" data-id="c3_ev"></div></div>
+</div></section><section class="card" id="card-c4">
+<div class="cnum">Card 4 of 10</div><h3>Maryland&#x27;s Toleration</h3>
+<div class="src">Norton Chapter 2, pp. 71–73. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c4" data-l="A" aria-pressed="false"><span class="L">A</span><span>Maryland was founded as a proprietary colony where Catholics could live and hold office alongside Protestants.</span></button><button type="button" class="opt" data-card="c4" data-l="B" aria-pressed="false"><span class="L">B</span><span>After a Puritan revolt in 1650, Puritans who gained control later rescinded the Toleration Act.</span></button><button type="button" class="opt" data-card="c4" data-l="C" aria-pressed="false"><span class="L">C</span><span>The Toleration Act of 1649 guaranteed religious freedom to everyone in Maryland, and no later government ever weakened it.</span></button>
+<div class="msg" id="m-c4"></div>
+<div class="step" id="s-c4" hidden>
+<b class="n">Now fix it</b>
+<label for="c4_err">What kind of mistake is the lie?</label>
+<select id="c4_err" data-id="c4_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c4_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c4_fix" data-id="c4_fix"></textarea><div class="wc" id="w-c4"></div>
+<div class="two"><div><label for="c4_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c4_pg" data-id="c4_pg"></div>
+<div><label for="c4_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c4_ev" data-id="c4_ev"></div></div>
+</div></section><section class="card" id="card-c5">
+<div class="cnum">Card 5 of 10</div><h3>Plymouth and Massachusetts Bay</h3>
+<div class="src">Norton Chapter 2, pp. 75–78. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c5" data-l="A" aria-pressed="false"><span class="L">A</span><span>The Mayflower Compact (1620) bound its signers to obey laws made for the colony&#x27;s general good.</span></button><button type="button" class="opt" data-card="c5" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Mayflower Compact gave every colonist, women and servants included, an equal vote in governing Plymouth.</span></button><button type="button" class="opt" data-card="c5" data-l="C" aria-pressed="false"><span class="L">C</span><span>John Winthrop carried the Massachusetts Bay charter to America, so the company governed from the colony itself.</span></button>
+<div class="msg" id="m-c5"></div>
+<div class="step" id="s-c5" hidden>
+<b class="n">Now fix it</b>
+<label for="c5_err">What kind of mistake is the lie?</label>
+<select id="c5_err" data-id="c5_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c5_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c5_fix" data-id="c5_fix"></textarea><div class="wc" id="w-c5"></div>
+<div class="two"><div><label for="c5_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c5_pg" data-id="c5_pg"></div>
+<div><label for="c5_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c5_ev" data-id="c5_ev"></div></div>
+</div></section><section class="card" id="card-c6">
+<div class="cnum">Card 6 of 10</div><h3>Dissent in New England</h3>
+<div class="src">Norton Chapter 2, pp. 78–83. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c6" data-l="A" aria-pressed="false"><span class="L">A</span><span>Massachusetts Bay&#x27;s leaders welcomed religious dissent as long as dissenters were sincere in their faith.</span></button><button type="button" class="opt" data-card="c6" data-l="B" aria-pressed="false"><span class="L">B</span><span>Roger Williams founded Providence after Massachusetts authorities pushed him out for challenging their rule.</span></button><button type="button" class="opt" data-card="c6" data-l="C" aria-pressed="false"><span class="L">C</span><span>The Salem witchcraft crisis of 1692 ended with nineteen people hanged.</span></button>
+<div class="msg" id="m-c6"></div>
+<div class="step" id="s-c6" hidden>
+<b class="n">Now fix it</b>
+<label for="c6_err">What kind of mistake is the lie?</label>
+<select id="c6_err" data-id="c6_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c6_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c6_fix" data-id="c6_fix"></textarea><div class="wc" id="w-c6"></div>
+<div class="two"><div><label for="c6_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c6_pg" data-id="c6_pg"></div>
+<div><label for="c6_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c6_ev" data-id="c6_ev"></div></div>
+</div></section><section class="card" id="card-c7">
+<div class="cnum">Card 7 of 10</div><h3>Quakers and Pennsylvania</h3>
+<div class="src">Norton Chapter 2, pp. 92–96. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c7" data-l="A" aria-pressed="false"><span class="L">A</span><span>Early Carolina&#x27;s economy and slave system were shaped heavily by planters who came from Barbados.</span></button><button type="button" class="opt" data-card="c7" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Quaker Mary Dyer was hanged in Massachusetts Bay in 1660.</span></button><button type="button" class="opt" data-card="c7" data-l="C" aria-pressed="false"><span class="L">C</span><span>William Penn&#x27;s Pennsylvania limited settlement to Quakers and turned away other faiths and nationalities.</span></button>
+<div class="msg" id="m-c7"></div>
+<div class="step" id="s-c7" hidden>
+<b class="n">Now fix it</b>
+<label for="c7_err">What kind of mistake is the lie?</label>
+<select id="c7_err" data-id="c7_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c7_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c7_fix" data-id="c7_fix"></textarea><div class="wc" id="w-c7"></div>
+<div class="two"><div><label for="c7_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c7_pg" data-id="c7_pg"></div>
+<div><label for="c7_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c7_ev" data-id="c7_ev"></div></div>
+</div></section><section class="card" id="card-c8">
+<div class="cnum">Card 8 of 10</div><h3>New Netherland</h3>
+<div class="src">Norton Chapter 2, pp. 88–92. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c8" data-l="A" aria-pressed="false"><span class="L">A</span><span>New Netherland&#x27;s population was so varied that about eighteen languages were spoken there.</span></button><button type="button" class="opt" data-card="c8" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Dutch patroon system filled New Netherland with settlers, making it more populous than any English colony.</span></button><button type="button" class="opt" data-card="c8" data-l="C" aria-pressed="false"><span class="L">C</span><span>New Netherland surrendered to an English fleet in 1664, and the colony became New York.</span></button>
+<div class="msg" id="m-c8"></div>
+<div class="step" id="s-c8" hidden>
+<b class="n">Now fix it</b>
+<label for="c8_err">What kind of mistake is the lie?</label>
+<select id="c8_err" data-id="c8_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c8_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c8_fix" data-id="c8_fix"></textarea><div class="wc" id="w-c8"></div>
+<div class="two"><div><label for="c8_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c8_pg" data-id="c8_pg"></div>
+<div><label for="c8_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c8_ev" data-id="c8_ev"></div></div>
+</div></section><section class="card" id="card-c9">
+<div class="cnum">Card 9 of 10</div><h3>Bacon&#x27;s Rebellion</h3>
+<div class="src">Norton Chapter 2, pp. 99–100. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c9" data-l="A" aria-pressed="false"><span class="L">A</span><span>Nathaniel Bacon&#x27;s followers rose up to defend Governor Berkeley and were rewarded with land for their loyalty.</span></button><button type="button" class="opt" data-card="c9" data-l="B" aria-pressed="false"><span class="L">B</span><span>By 1676 about one-fourth of Virginia&#x27;s free White men owned no land, which fed unrest.</span></button><button type="button" class="opt" data-card="c9" data-l="C" aria-pressed="false"><span class="L">C</span><span>Berkeley had twenty-three rebels hanged, and Charles II denounced him and recalled him.</span></button>
+<div class="msg" id="m-c9"></div>
+<div class="step" id="s-c9" hidden>
+<b class="n">Now fix it</b>
+<label for="c9_err">What kind of mistake is the lie?</label>
+<select id="c9_err" data-id="c9_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c9_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c9_fix" data-id="c9_fix"></textarea><div class="wc" id="w-c9"></div>
+<div class="two"><div><label for="c9_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c9_pg" data-id="c9_pg"></div>
+<div><label for="c9_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c9_ev" data-id="c9_ev"></div></div>
+</div></section><section class="card" id="card-c10">
+<div class="cnum">Card 10 of 10</div><h3>Wars and the Iroquois</h3>
+<div class="src">Norton Chapter 2, pp. 100–106. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c10" data-l="A" aria-pressed="false"><span class="L">A</span><span>The Pequot War ended in 1638 with the Treaty of Hartford, and captives were sold to Caribbean islands.</span></button><button type="button" class="opt" data-card="c10" data-l="B" aria-pressed="false"><span class="L">B</span><span>In 1701 the Iroquois League made peace with the French and adopted a policy of neutrality.</span></button><button type="button" class="opt" data-card="c10" data-l="C" aria-pressed="false"><span class="L">C</span><span>King Philip&#x27;s War ended in a Wampanoag victory that pushed English settlers back toward the coast.</span></button>
+<div class="msg" id="m-c10"></div>
+<div class="step" id="s-c10" hidden>
+<b class="n">Now fix it</b>
+<label for="c10_err">What kind of mistake is the lie?</label>
+<select id="c10_err" data-id="c10_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c10_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c10_fix" data-id="c10_fix"></textarea><div class="wc" id="w-c10"></div>
+<div class="two"><div><label for="c10_pg">Norton page that proves it</label><input type="number" min="60" max="108" id="c10_pg" data-id="c10_pg"></div>
+<div><label for="c10_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c10_ev" data-id="c10_ev"></div></div>
+</div></section><section class="card" id="card-refl"><div class="cnum">Final reflection</div><h3>What did the lies teach you?</h3>
+<div class="help">In at least 40 words: which lie was hardest to catch and why? Then give one <b>Counter-Argument</b> to a statement you marked true, using a Norton fact.</div>
+<textarea id="refl" data-id="refl" style="min-height:140px"></textarea><div class="wc" id="w-refl"></div></section><div class="btns"><button type="button" class="b" id="save">Save Progress</button><button type="button" class="b alt" id="loadBtn">Load Progress</button><input type="file" id="loadFile" accept=".json,application/json" hidden><button type="button" class="b fin" id="finish" disabled>Finished — Download File to Submit</button></div><div id="status" role="status" aria-live="polite"></div><div id="todo"></div></main><footer>UNIT 1 · COLONIES REVOLUTION AND REPUBLIC | HIST C1001 | DANIEL GARZA, M.A.</footer><script>
+(function(){
+var PACKET="C1001_L1_Two_Truths_Ch2", STORE="c1001_l1_tt_ch2", COURSE="HIST C1001";
+var $=function(id){return document.getElementById(id)};
+var ST={};
+function fields(){return Array.prototype.slice.call(document.querySelectorAll('[data-id]'))}
+function words(t){t=(t||'').trim();return t?t.split(/\s+/).length:0}
+function val(id){var e=$(id);return e?(e.value||'').trim():''}
+function N(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function H(s){var h1=0xdeadbeef,h2=0x41c6ce57;for(var i=0,ch;i<s.length;i++){ch=s.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}
+ h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+ h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+ return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+function pageOK(id){var v=parseInt(val(id),10);return !isNaN(v)&&v>=60&&v<=108}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function msg(t,cls){var s=$('status');s.textContent=t;s.className=cls||''}
+
+var HASH={"c1": "yw7ctnx66c", "c2": "1qxkyso6i2g", "c3": "239mfxp70fj", "c4": "16t6zq7jkhr", "c5": "2getjupnces", "c6": "25x8zo7pleq", "c7": "11deb26qi3d", "c8": "1lo0az99kgf", "c9": "1ie5qqsog7a", "c10": "1zh4e9ut0vq"}, IDS=["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10"];
+function lieOf(c){var L=['A','B','C'];for(var i=0;i<3;i++)if(H(c+':'+L[i])===HASH[c])return L[i];return ''}
+function cs(c){if(!ST[c])ST[c]={r:[],s:0,v:0};return ST[c]}
+function cardDone(c){var s=cs(c);if(!(s.s||s.v))return false;
+  return val(c+'_err')&&words(val(c+'_fix'))>=8&&pageOK(c+'_pg')&&N(val(c+'_ev')).length>=3}
+function missing(){var m=[];IDS.forEach(function(c,i){var s=cs(c);
+  if(!(s.s||s.v))m.push('card '+(i+1)+': pick the lie');
+  else if(!cardDone(c))m.push('card '+(i+1)+': finish the fix, page, and phrase')});
+  if(words(val('refl'))<40)m.push('the final reflection (40+ words)');return m}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.opt');if(!b)return;
+  var c=b.dataset.card,L=b.dataset.l,s=cs(c);if(s.s||s.v||s.r.indexOf(L)>=0)return;
+  if(H(c+':'+L)===HASH[c]){s.s=1}else{s.r.push(L);if(s.r.length>=2)s.v=1}
+  render();persist()});
+function render(){var done=0;
+  IDS.forEach(function(c){var s=cs(c),lie=(s.s||s.v)?lieOf(c):'',card=$('card-'+c);
+    document.querySelectorAll('#card-'+c+' .opt').forEach(function(b){var L=b.dataset.l;
+      b.classList.toggle('ruled',s.r.indexOf(L)>=0&&!(s.v&&L===lie));b.classList.toggle('lie',(s.s||s.v)&&L===lie);
+      b.setAttribute('aria-pressed',(s.s||s.v)&&L===lie?'true':'false');b.disabled=!!(s.s||s.v)});
+    var m=$('m-'+c);m.className='msg show';
+    if(s.s){m.classList.add('ok');m.textContent='Yes! Statement '+lie+' is the lie'+(s.r.length?' (found on try '+(s.r.length+1)+').':' (first try).')}
+    else if(s.v){m.classList.add('info');m.textContent='Statement '+lie+' is the lie. Use Norton to see why, then fix it below.'}
+    else if(s.r.length){m.classList.add('err');m.textContent='Not that one ('+s.r.join(', ')+' is true). One try left.'}
+    else{m.className='msg'}
+    $('s-'+c).hidden=!(s.s||s.v);
+    var n=words(val(c+'_fix')),w=$('w-'+c);if(w)w.textContent=n+' word'+(n===1?'':'s')+' (need 8)';
+    var ok=cardDone(c);card.classList.toggle('done',ok);if(ok)done++;
+    var pg=$(c+'_pg');if(pg)pg.classList.toggle('bad',!!pg.value&&!pageOK(c+'_pg'))});
+  var rn=words(val('refl')),rw=$('w-refl');rw.textContent=rn+' words (need 40)';
+  var rok=rn>=40;$('card-refl').classList.toggle('done',rok);if(rok)done++;
+  $('mt').textContent=done+' of 11 parts complete';$('mb').style.width=(done/11*100)+'%';
+  var m=missing();$('finish').disabled=m.length>0;$('todo').textContent=m.length?'Still to do: '+m.join('; ')+'.':'Everything is done. Press Finished.';
+}
+function summary(){var r={};IDS.forEach(function(c){var s=cs(c);r[c]={tries:s.s?s.r.length+1:s.r.length,revealed:!!s.v,solved:!!s.s}});return r}
+
+function collect(done){
+  var a={},ch={};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')ch[id]=e.checked;else if(['first','last','period'].indexOf(id)<0)a[id]=e.value});
+  return {packet:PACKET,course:COURSE,version:1,saved:new Date().toISOString(),completed:!!done,
+    student:{first:val('first'),last:val('last'),period:val('period'),date:$('date').value||''},
+    state:JSON.parse(JSON.stringify(ST)),answers:a,checks:ch,summary:summary()};
+}
+function apply(d){
+  ST=JSON.parse(JSON.stringify(d.state||{}));
+  if(typeof restore==='function')restore();
+  var s=d.student||{};$('first').value=s.first||'';$('last').value=s.last||'';$('period').value=s.period||'';$('date').value=s.date||'';
+  var a=d.answers||{},ch=d.checks||{};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')e.checked=!!ch[id];else if(id in a)e.value=a[id]});
+  render();
+}
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(collect(false)))}catch(e){}}
+function fname(){return (val('last')+'_'+val('first')).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9_\-]+/g,'_')}
+function download(name,obj){
+  var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});var u=URL.createObjectURL(blob);
+  var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(u);a.remove()},1500);
+}
+function needNames(){
+  var bad=false;['first','last','period'].forEach(function(id){var e=$(id);var b=!e.value.trim();e.classList.toggle('bad',b);if(b)bad=true});
+  return bad;
+}
+window.__refresh=function(){render();persist()};
+document.addEventListener('input',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){if(t.classList.contains('bad')&&t.value.trim())t.classList.remove('bad');render();persist()}});
+document.addEventListener('change',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){render();persist()}});
+$('save').addEventListener('click',function(){
+  if(needNames()){msg('Type your first name, last name, and period before you save.','err');return}
+  var f=fname()+'-'+PACKET+'-PROGRESS.json';download(f,collect(false));
+  msg('Saved '+f+'. Keep that file. Use Load Progress later. Do not upload it to Canvas until you are finished.','ok');
+});
+$('loadBtn').addEventListener('click',function(){$('loadFile').value='';$('loadFile').click()});
+$('loadFile').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);if(!d||d.packet!==PACKET)throw 0;apply(d);persist();msg('Progress loaded. Pick up where you left off.','ok')}
+    catch(e){msg('That file is not a saved file from this assignment. Choose the file that ends in -'+PACKET+'-PROGRESS.json.','err')}};
+  r.readAsText(f);
+});
+$('finish').addEventListener('click',function(){
+  if(missing().length){msg('Not finished yet. Read the line below to see what is missing.','err');render();return}
+  var d=new Date();$('date').value=(d.getMonth()+1)+'/'+d.getDate()+'/'+d.getFullYear();
+  var f=fname()+'-'+PACKET+'.json';download(f,collect(true));persist();
+  msg('Finished! Your file '+f+' downloaded. Upload that file to Canvas.','ok');
+});
+try{var raw=localStorage.getItem(STORE);if(raw){var d0=JSON.parse(raw);if(d0&&d0.packet===PACKET)apply(d0)}}catch(e){}
+if(typeof init==='function')init();
+render();
+})();
+</script></body></html>

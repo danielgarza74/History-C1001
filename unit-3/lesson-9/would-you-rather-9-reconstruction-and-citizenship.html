@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Would You Rather 9 - Reconstruction and Contested Citizenship</title><style>table.g{display:block;overflow-x:auto;max-width:100%}
+:root{--p:#283747;--bg:#F4F6F7;--a:#3E6E8E;--g:#B56A3A;--hi:#E3B98E;--s:#824C29;--v:#2E6B3E;--t:#283747;--card:#fff;--line:#e6d6c2;--mut:#5d4a45;--bad:#b03a2e;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.hero{background:#283747;color:#F4F6F7;padding:30px 16px 24px;border-bottom:6px solid #B56A3A}
+.hero .in{max-width:880px;margin:0 auto}
+.eyebrow{font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.18em;color:#E3B98E}
+.hero h1{margin:.35em 0 .2em;font-size:clamp(28px,5vw,40px);line-height:1.15}
+.hero .sub{font-style:italic;color:#E3B98E}
+.flag{display:inline-block;margin-top:12px;background:#3E6E8E;color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.08em;padding:6px 10px;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.cq{border-left:6px solid var(--a)}
+.lab{font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+h2{font-size:24px;margin:28px 0 6px;color:var(--p)}
+h3{margin:.2em 0 .4em;font-size:21px}
+.how ol,.how ul{margin:.4em 0;padding-left:1.3em}
+label{font:600 14px Arial,Helvetica,sans-serif;display:block;margin:12px 0 4px}
+input[type=text],input[type=number],textarea,select{width:100%;font:16px/1.5 Arial,Helvetica,sans-serif;padding:9px 10px;border:1.5px solid var(--line);border-radius:7px;background:#fffdf9;color:#222}
+textarea{min-height:80px;resize:vertical}
+input[readonly]{background:#efe9da}
+.bad{border-color:var(--bad)!important;background:#fdeceb!important}
+.names{display:grid;grid-template-columns:1fr 1fr 110px 150px;gap:10px}
+@media(max-width:620px){.names{grid-template-columns:1fr 1fr}}
+.meter{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--a);transition:width .3s}
+.mtext{font:600 14px Arial,sans-serif;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--line);border-radius:10px;padding:16px 18px;margin:22px 0}
+.card.done{border-left-color:var(--p)}
+.chip{display:inline-block;background:var(--p);color:#fff;font:700 13px Arial,sans-serif;padding:3px 10px;border-radius:20px;margin-right:8px}
+.cnum{font:700 13px Arial,sans-serif;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.src{font:13px/1.45 Arial,sans-serif;color:var(--mut)}
+.help{font:14.5px/1.5 Arial,sans-serif;background:#E3B98E55;padding:8px 12px;border-radius:6px;margin:8px 0}
+.note{font:14px/1.5 Arial,sans-serif;color:var(--mut)}
+blockquote{margin:12px 0;padding:12px 16px;background:#F5F1E6;color:#2b1616;border-left:5px solid var(--g);border-radius:0 8px 8px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin:9px 0;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;font:17px/1.5 Georgia,serif;color:var(--t);cursor:pointer}
+.opt .L{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--p);color:#fff;font:800 16px Arial,sans-serif;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.opt:hover:not(:disabled){border-color:var(--a)}
+.opt[aria-pressed=true]{border-color:var(--g);background:#FBF3DE}
+.opt.ruled{opacity:.55;text-decoration:line-through;border-style:dashed}
+.opt.lie{border-color:var(--s);background:#FBF3DE}
+.opt:disabled{cursor:default}
+.msg{font:600 15px Arial,sans-serif;margin:8px 0;padding:8px 12px;border-radius:7px;display:none}
+.msg.show{display:block}.msg.ok{background:#E7F2E6;color:#1f4f28}.msg.err{background:#FDECEA;color:#8c1d18}.msg.info{background:#E8EEF4;color:#0B2239}
+.step{margin:14px 0 0;padding:14px 16px;border-radius:12px;background:#E3B98E30;border:1px solid #B56A3A70}
+.step b.n{display:block;font:800 12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--s);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:620px){.two{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px;align-items:center}
+button.b{font:700 15px Arial,sans-serif;padding:12px 16px;border-radius:8px;border:0;cursor:pointer;background:var(--p);color:#fff}
+button.b.alt{background:#fff;color:var(--p);border:2px solid var(--p)}
+button.b.fin{background:var(--a)}
+button.b:disabled{background:#b9aaa5;color:#eee;cursor:not-allowed}
+button.b:focus-visible,.opt:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #3E6E8E88;outline-offset:2px}
+#status{font:600 15px Arial,sans-serif;margin:8px 0}#status.err{color:var(--bad)}#status.ok{color:var(--v)}
+#todo{font:14px Arial,sans-serif;color:var(--mut)}
+.wc{font:600 13.5px Arial,sans-serif;color:var(--mut);margin-top:3px}
+.checks label{font-weight:400;display:flex;gap:10px;align-items:flex-start;font-size:15.5px;margin:8px 0}
+.checks input{width:20px;height:20px;margin-top:2px;flex:0 0 auto}
+.key{background:#E3B98E55;border:1px solid var(--g);border-radius:8px;padding:10px 12px;margin-top:10px;font:15.5px/1.5 Arial,sans-serif}
+.key p{margin:.4em 0}
+.badge{display:inline-block;font:700 12.5px Arial,sans-serif;color:#fff;padding:3px 9px;border-radius:5px;margin-right:6px;vertical-align:middle}
+.badge.t{background:var(--v)}.badge.l{background:var(--s)}.badge.i{background:var(--a)}
+table.g{border-collapse:collapse;width:100%;font:14.5px/1.45 Arial,sans-serif;margin:8px 0}
+table.g th,table.g td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+table.g th{background:var(--p);color:#fff}
+footer{margin-top:36px;padding:16px;background:#283747;color:#E3B98E;font:700 12.5px Arial,sans-serif;letter-spacing:.08em;text-align:center}
+@media print{.meter,.btns{display:none}body{background:#fff}.card{break-inside:avoid}}
+</style></head><body><header class="hero"><div class="in"><div class="eyebrow">1865-1877</div><h1>Would You Rather, Reconstruction and Contested Citizenship</h1><div class="sub">Reconstruction and Contested Citizenship · Chapter 15</div><div><span class="flag">COLLEGE-LEVEL ACTIVITY</span></div></div></header><main class="wrap"><div class="box cq"><div class="lab">Central Question:</div><p style="margin:.3em 0;font-size:19px"><b>How did the federal government, Black Southerners, and White Southerners contest the meaning of freedom and citizenship between 1865 and 1877, and why did Reconstruction end in 1877 while leaving behind lasting constitutional change?</b></p></div><div class="box how"><div class="lab">How this works</div><ol>
+<li>Read Norton Chapter 15 first.</li>
+<li>Each dilemma puts you in a real decision. You only know what people knew then.</li>
+<li>Choose, pick evidence, and write your reasoning, including a Counter-Argument.</li>
+<li>Press <b>Lock in</b> to see what really happened. Your choice and evidence then freeze, so decide first.</li>
+<li>Do not role-play enslavers or attackers. You are always an advisor, settler, or council member.</li></ol>
+<p class="note">Lesson Info 9 · Norton Chapter 15, Reconstruction and Contested Citizenship (pp. 680–728)</p></div><div class="box"><div class="names"><div><label for="first">First name</label><input type="text" id="first" data-id="first" autocomplete="given-name"></div><div><label for="last">Last name</label><input type="text" id="last" data-id="last" autocomplete="family-name"></div><div><label for="period">Period</label><input type="text" id="period" data-id="period"></div><div><label for="date">Date</label><input type="text" id="date" readonly placeholder="fills in at Finished"></div></div></div><div class="meter"><div class="mtext" id="mt"></div><div class="bar"><i id="mb"></i></div></div><section class="card" id="card-d1"><div class="cnum">Dilemma 1 of 5 · 1866</div><h3>Land or a Contract, 1866</h3>
+<p>You are a freedperson in the Deep South in 1866. You have worked the land for years, and you are offered a labor contract.</p><div class="help">This dilemma is about economic choices after emancipation. It does not ask you to defend the system that followed. Weigh each choice by what it cost the people who faced it.</div>
+<button type="button" class="opt" data-d="d1" data-ch="A" aria-pressed="false"><span class="L">A</span><span>Sign a labor or sharecropping contract</span></button>
+<button type="button" class="opt" data-d="d1" data-ch="B" aria-pressed="false"><span class="L">B</span><span>Hold out for land of your own</span></button>
+<div class="step"><b class="n">Evidence bank (choose at least 2 that support your choice)</b><div class="checks"><label><input type="checkbox" id="d1_e1" data-id="d1_e1"><span>Freedpeople believed the land was theirs because they had worked it. (p. 708)</span></label><label><input type="checkbox" id="d1_e2" data-id="d1_e2"><span>Johnson reversed wartime land transfers, and thousands were evicted. (p. 708)</span></label><label><input type="checkbox" id="d1_e3" data-id="d1_e3"><span>Banks rarely lent to Black buyers, and few Whites would sell to them. (p. 708)</span></label><label><input type="checkbox" id="d1_e4" data-id="d1_e4"><span>Sharecroppers could not leave without the owner&#x27;s permission, and debts grew. (p. 709)</span></label><label><input type="checkbox" id="d1_e5" data-id="d1_e5"><span>Sojourner Truth&#x27;s 1870–1871 petition for western land went nowhere. (p. 708)</span></label></div></div>
+<label for="d1_claim">Your claim in one sentence (8+ words)</label><input type="text" id="d1_claim" data-id="d1_claim">
+<label for="d1_exp">Explain how your chosen facts support your choice (40+ words)</label><textarea id="d1_exp" data-id="d1_exp"></textarea><div class="wc" id="we-d1"></div>
+<label for="d1_ctr">Counter-Argument: the strongest fact for the other choice, and why you still decided as you did (20+ words)</label><textarea id="d1_ctr" data-id="d1_ctr"></textarea><div class="wc" id="wc-d1"></div>
+<div class="msg" id="m-d1"></div>
+<div class="btns"><button type="button" class="b" data-lock="d1" id="lk-d1">Lock in my decision</button></div>
+<div class="step" id="r-d1" hidden><b class="n">What really happened</b><p>With few choices, many freedpeople signed labor contracts or entered sharecropping, renting land and paying with a share of the crop, with supplies bought on credit at high interest. Debts grew, and the system felt much like slavery (pp. 708–709).</p>
+<label for="d1_aft">After reading this, what would you tell someone facing the same choice? (15+ words)</label>
+<textarea id="d1_aft" data-id="d1_aft" style="min-height:70px"></textarea></div></section><section class="card" id="card-d2"><div class="cnum">Dilemma 2 of 5 · 1866</div><h3>Reconstruction Policy, 1866</h3>
+<p>You are a Republican member of Congress in 1866, after Southern states have passed Black codes and Johnson has vetoed the Civil Rights Act.</p><div class="help">This dilemma is about the powers of Congress. It does not ask you to defend the Black codes.</div>
+<button type="button" class="opt" data-d="d2" data-ch="A" aria-pressed="false"><span class="L">A</span><span>Pass the Fourteenth Amendment</span></button>
+<button type="button" class="opt" data-d="d2" data-ch="B" aria-pressed="false"><span class="L">B</span><span>Wait for Johnson&#x27;s cooperation</span></button>
+<div class="step"><b class="n">Evidence bank (choose at least 2 that support your choice)</b><div class="checks"><label><input type="checkbox" id="d2_e1" data-id="d2_e1"><span>Southern legislatures passed Black codes restricting labor and mobility. (pp. 696–697)</span></label><label><input type="checkbox" id="d2_e2" data-id="d2_e2"><span>White mobs killed forty-six African Americans in Memphis. (pp. 696–697)</span></label><label><input type="checkbox" id="d2_e3" data-id="d2_e3"><span>Johnson argued that states, not Congress, controlled citizenship. (p. 698)</span></label><label><input type="checkbox" id="d2_e4" data-id="d2_e4"><span>The Civil Rights Act was passed over Johnson&#x27;s veto. (p. 698)</span></label><label><input type="checkbox" id="d2_e5" data-id="d2_e5"><span>The Fourteenth Amendment defined national citizenship and equal protection. (pp. 698–699)</span></label></div></div>
+<label for="d2_claim">Your claim in one sentence (8+ words)</label><input type="text" id="d2_claim" data-id="d2_claim">
+<label for="d2_exp">Explain how your chosen facts support your choice (40+ words)</label><textarea id="d2_exp" data-id="d2_exp"></textarea><div class="wc" id="we-d2"></div>
+<label for="d2_ctr">Counter-Argument: the strongest fact for the other choice, and why you still decided as you did (20+ words)</label><textarea id="d2_ctr" data-id="d2_ctr"></textarea><div class="wc" id="wc-d2"></div>
+<div class="msg" id="m-d2"></div>
+<div class="btns"><button type="button" class="b" data-lock="d2" id="lk-d2">Lock in my decision</button></div>
+<div class="step" id="r-d2" hidden><b class="n">What really happened</b><p>Congress passed the Fourteenth Amendment in June 1866, and Johnson&#x27;s speaking tour backfired, giving Republicans a two-thirds majority in the 1866 elections (pp. 698–699).</p>
+<label for="d2_aft">After reading this, what would you tell someone facing the same choice? (15+ words)</label>
+<textarea id="d2_aft" data-id="d2_aft" style="min-height:70px"></textarea></div></section><section class="card" id="card-d3"><div class="cnum">Dilemma 3 of 5 · 1867</div><h3>Voting in 1867</h3>
+<p>You are a formerly enslaved man in the South in 1867. The Union League is helping people register to vote.</p><div class="help">This dilemma is about the risks and hopes of political participation. Keep the focus on the courage of the people who voted.</div>
+<button type="button" class="opt" data-d="d3" data-ch="A" aria-pressed="false"><span class="L">A</span><span>Register and vote</span></button>
+<button type="button" class="opt" data-d="d3" data-ch="B" aria-pressed="false"><span class="L">B</span><span>Stay out of politics to avoid reprisals</span></button>
+<div class="step"><b class="n">Evidence bank (choose at least 2 that support your choice)</b><div class="checks"><label><input type="checkbox" id="d3_e1" data-id="d3_e1"><span>Union Leagues helped about 90 percent of Southern freedmen register. (pp. 705–706)</span></label><label><input type="checkbox" id="d3_e2" data-id="d3_e2"><span>Angry Whites persecuted, evicted, or fired Black workers who voted. (p. 706)</span></label><label><input type="checkbox" id="d3_e3" data-id="d3_e3"><span>Democrats brandished weapons at polling places. (p. 706)</span></label><label><input type="checkbox" id="d3_e4" data-id="d3_e4"><span>New Black voters helped elect nearly 800 Black state legislators. (p. 706)</span></label><label><input type="checkbox" id="d3_e5" data-id="d3_e5"><span>Black churches and schools became centers of community life. (pp. 704–705)</span></label></div></div>
+<label for="d3_claim">Your claim in one sentence (8+ words)</label><input type="text" id="d3_claim" data-id="d3_claim">
+<label for="d3_exp">Explain how your chosen facts support your choice (40+ words)</label><textarea id="d3_exp" data-id="d3_exp"></textarea><div class="wc" id="we-d3"></div>
+<label for="d3_ctr">Counter-Argument: the strongest fact for the other choice, and why you still decided as you did (20+ words)</label><textarea id="d3_ctr" data-id="d3_ctr"></textarea><div class="wc" id="wc-d3"></div>
+<div class="msg" id="m-d3"></div>
+<div class="btns"><button type="button" class="b" data-lock="d3" id="lk-d3">Lock in my decision</button></div>
+<div class="step" id="r-d3" hidden><b class="n">What really happened</b><p>Black men registered and voted in record numbers, almost all as Republicans. They faced persecution and violence, but Republican governments created public schools and protected voting rights in new constitutions (pp. 705–711).</p>
+<label for="d3_aft">After reading this, what would you tell someone facing the same choice? (15+ words)</label>
+<textarea id="d3_aft" data-id="d3_aft" style="min-height:70px"></textarea></div></section><section class="card" id="card-d4"><div class="cnum">Dilemma 4 of 5 · 1871</div><h3>Enforcement, 1871</h3>
+<p>You are a member of Congress in 1871, with the Ku Klux Klan terrorizing Black and White Republicans in the South.</p><div class="help">This dilemma is about federal power. It does not ask you to defend the Klan.</div>
+<button type="button" class="opt" data-d="d4" data-ch="A" aria-pressed="false"><span class="L">A</span><span>Pass the Ku Klux Klan Act</span></button>
+<button type="button" class="opt" data-d="d4" data-ch="B" aria-pressed="false"><span class="L">B</span><span>Leave enforcement to the states</span></button>
+<div class="step"><b class="n">Evidence bank (choose at least 2 that support your choice)</b><div class="checks"><label><input type="checkbox" id="d4_e1" data-id="d4_e1"><span>The Klan burned schools and churches and attacked Republicans. (p. 711)</span></label><label><input type="checkbox" id="d4_e2" data-id="d4_e2"><span>Grant urged Congress to pass the Enforcement Acts. (p. 721)</span></label><label><input type="checkbox" id="d4_e3" data-id="d4_e3"><span>States had traditionally protected citizens&#x27; rights. (p. 728)</span></label><label><input type="checkbox" id="d4_e4" data-id="d4_e4"><span>In South Carolina 1,143 Klansmen were convicted. (p. 721)</span></label><label><input type="checkbox" id="d4_e5" data-id="d4_e5"><span>The acts were not consistently enforced. (p. 721)</span></label></div></div>
+<label for="d4_claim">Your claim in one sentence (8+ words)</label><input type="text" id="d4_claim" data-id="d4_claim">
+<label for="d4_exp">Explain how your chosen facts support your choice (40+ words)</label><textarea id="d4_exp" data-id="d4_exp"></textarea><div class="wc" id="we-d4"></div>
+<label for="d4_ctr">Counter-Argument: the strongest fact for the other choice, and why you still decided as you did (20+ words)</label><textarea id="d4_ctr" data-id="d4_ctr"></textarea><div class="wc" id="wc-d4"></div>
+<div class="msg" id="m-d4"></div>
+<div class="btns"><button type="button" class="b" data-lock="d4" id="lk-d4">Lock in my decision</button></div>
+<div class="step" id="r-d4" hidden><b class="n">What really happened</b><p>Congress passed the Enforcement Acts, and by 1872 the Klan was effectively broken, but after the Colfax Massacre in 1873 only three men were convicted, and of conspiracy, not murder. The Supreme Court later weakened the acts (pp. 721–724).</p>
+<label for="d4_aft">After reading this, what would you tell someone facing the same choice? (15+ words)</label>
+<textarea id="d4_aft" data-id="d4_aft" style="min-height:70px"></textarea></div></section><section class="card" id="card-d5"><div class="cnum">Dilemma 5 of 5 · 1877</div><h3>The Election of 1876</h3>
+<p>You are an Ohio Republican leader in February 1877, with the presidential election still disputed.</p><div class="help">This dilemma is about how the dispute was settled. It does not ask you to defend the end of federal protection.</div>
+<button type="button" class="opt" data-d="d5" data-ch="A" aria-pressed="false"><span class="L">A</span><span>Bargain to withdraw federal troops</span></button>
+<button type="button" class="opt" data-d="d5" data-ch="B" aria-pressed="false"><span class="L">B</span><span>Insist on keeping troops in the South</span></button>
+<div class="step"><b class="n">Evidence bank (choose at least 2 that support your choice)</b><div class="checks"><label><input type="checkbox" id="d5_e1" data-id="d5_e1"><span>Tilden led by almost 300,000 votes and needed one more electoral vote. (p. 726)</span></label><label><input type="checkbox" id="d5_e2" data-id="d5_e2"><span>Nineteen electoral votes from Florida, Louisiana, and South Carolina were disputed. (p. 726)</span></label><label><input type="checkbox" id="d5_e3" data-id="d5_e3"><span>A commission voted 8 to 7 for Hayes. (p. 726)</span></label><label><input type="checkbox" id="d5_e4" data-id="d5_e4"><span>Northern support for Reconstruction had declined after the Panic of 1873. (pp. 727–728)</span></label><label><input type="checkbox" id="d5_e5" data-id="d5_e5"><span>Federal troops still protected Republican governments in the South. (p. 727)</span></label></div></div>
+<label for="d5_claim">Your claim in one sentence (8+ words)</label><input type="text" id="d5_claim" data-id="d5_claim">
+<label for="d5_exp">Explain how your chosen facts support your choice (40+ words)</label><textarea id="d5_exp" data-id="d5_exp"></textarea><div class="wc" id="we-d5"></div>
+<label for="d5_ctr">Counter-Argument: the strongest fact for the other choice, and why you still decided as you did (20+ words)</label><textarea id="d5_ctr" data-id="d5_ctr"></textarea><div class="wc" id="wc-d5"></div>
+<div class="msg" id="m-d5"></div>
+<div class="btns"><button type="button" class="b" data-lock="d5" id="lk-d5">Lock in my decision</button></div>
+<div class="step" id="r-d5" hidden><b class="n">What really happened</b><p>Republicans and Southern Democrats struck a private bargain at Wormley&#x27;s Hotel on February 26, 1877. Hayes became president, and the last federal troops left the South. White Democratic governments then restricted Black rights (pp. 726–728).</p>
+<label for="d5_aft">After reading this, what would you tell someone facing the same choice? (15+ words)</label>
+<textarea id="d5_aft" data-id="d5_aft" style="min-height:70px"></textarea></div></section><section class="card" id="card-fin"><div class="cnum">Across all five</div><h3>Looking back</h3>
+<div class="help">In 50+ words: which choice turned out worst for the people who made it, and what does that show about how much anyone could know at the time? Name two dilemmas and cite Norton pages.</div>
+<textarea id="fin" data-id="fin" style="min-height:140px"></textarea><div class="wc" id="w-fin"></div></section><div class="btns"><button type="button" class="b" id="save">Save Progress</button><button type="button" class="b alt" id="loadBtn">Load Progress</button><input type="file" id="loadFile" accept=".json,application/json" hidden><button type="button" class="b fin" id="finish" disabled>Finished — Download File to Submit</button></div><div id="status" role="status" aria-live="polite"></div><div id="todo"></div></main><footer>UNIT 3 · A HOUSE DIVIDED AND REBUILT | HIST C1001 | DANIEL GARZA, M.A.</footer><script>
+(function(){
+var PACKET="C1001_L9_Would_You_Rather_Ch15", STORE="c1001_l9_wyr_ch15", COURSE="HIST C1001";
+var $=function(id){return document.getElementById(id)};
+var ST={};
+function fields(){return Array.prototype.slice.call(document.querySelectorAll('[data-id]'))}
+function words(t){t=(t||'').trim();return t?t.split(/\s+/).length:0}
+function val(id){var e=$(id);return e?(e.value||'').trim():''}
+function N(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function H(s){var h1=0xdeadbeef,h2=0x41c6ce57;for(var i=0,ch;i<s.length;i++){ch=s.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}
+ h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+ h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+ return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+function pageOK(id){var v=parseInt(val(id),10);return !isNaN(v)&&v>=680&&v<=732}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function msg(t,cls){var s=$('status');s.textContent=t;s.className=cls||''}
+
+var IDS=["d1", "d2", "d3", "d4", "d5"],NEV={"d1": 5, "d2": 5, "d3": 5, "d4": 5, "d5": 5};
+function ds(d){if(!ST[d])ST[d]={ch:'',lock:0};return ST[d]}
+function nEv(d){var n=0;for(var k=1;k<=NEV[d];k++){var e=$(d+'_e'+k);if(e&&e.checked)n++}return n}
+function lockMissing(d){var m=[];if(!ds(d).ch)m.push('a choice');if(nEv(d)<2)m.push('at least 2 evidence facts');
+ if(words(val(d+'_claim'))<8)m.push('a claim (8+ words)');if(words(val(d+'_exp'))<40)m.push('an explanation (40+ words)');
+ if(words(val(d+'_ctr'))<20)m.push('a Counter-Argument (20+ words)');return m}
+function missing(){var m=[];IDS.forEach(function(d,i){var s=ds(d);if(!s.lock)m.push('dilemma '+(i+1)+': lock in');else if(words(val(d+'_aft'))<15)m.push('dilemma '+(i+1)+': after-reading answer (15+ words)')});
+ if(words(val('fin'))<50)m.push('Looking back (50+ words)');return m}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('button');if(!t)return;
+ if(t.dataset.ch){var s=ds(t.dataset.d);if(s.lock)return;s.ch=t.dataset.ch;render();persist();return}
+ if(t.dataset.lock){var d=t.dataset.lock,m=lockMissing(d),box=$('m-'+d);
+  if(m.length){box.className='msg show err';box.textContent='Before you lock in, you need: '+m.join(', ')+'.';return}
+  ds(d).lock=1;box.className='msg';render();persist()}});
+function render(){var done=0;
+ IDS.forEach(function(d){var s=ds(d);
+  document.querySelectorAll('#card-'+d+' .opt').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.ch===s.ch?'true':'false');b.disabled=!!s.lock});
+  for(var k=1;k<=NEV[d];k++){var c=$(d+'_e'+k);if(c)c.disabled=!!s.lock}
+  ['claim','exp','ctr'].forEach(function(f){var e=$(d+'_'+f);if(e)e.readOnly=!!s.lock});
+  $('r-'+d).hidden=!s.lock;$('lk-'+d).style.display=s.lock?'none':'';
+  var ne=words(val(d+'_exp')),nc=words(val(d+'_ctr'));$('we-'+d).textContent=ne+' words (need 40)';$('wc-'+d).textContent=nc+' words (need 20)';
+  var ok=s.lock&&words(val(d+'_aft'))>=15;$('card-'+d).classList.toggle('done',!!ok);if(ok)done++});
+ var fn=words(val('fin'));$('w-fin').textContent=fn+' words (need 50)';var fo=fn>=50;$('card-fin').classList.toggle('done',fo);if(fo)done++;
+ $('mt').textContent=done+' of 6 parts complete';$('mb').style.width=(done/6*100)+'%';
+ var m=missing();$('finish').disabled=m.length>0;$('todo').textContent=m.length?'Still to do: '+m.join('; ')+'.':'Everything is done. Press Finished.'}
+function summary(){var r={};IDS.forEach(function(d){var s=ds(d);r[d]={choice:s.ch,locked:!!s.lock,evidence:nEv(d)}});return r}
+
+function collect(done){
+  var a={},ch={};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')ch[id]=e.checked;else if(['first','last','period'].indexOf(id)<0)a[id]=e.value});
+  return {packet:PACKET,course:COURSE,version:1,saved:new Date().toISOString(),completed:!!done,
+    student:{first:val('first'),last:val('last'),period:val('period'),date:$('date').value||''},
+    state:JSON.parse(JSON.stringify(ST)),answers:a,checks:ch,summary:summary()};
+}
+function apply(d){
+  ST=JSON.parse(JSON.stringify(d.state||{}));
+  if(typeof restore==='function')restore();
+  var s=d.student||{};$('first').value=s.first||'';$('last').value=s.last||'';$('period').value=s.period||'';$('date').value=s.date||'';
+  var a=d.answers||{},ch=d.checks||{};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')e.checked=!!ch[id];else if(id in a)e.value=a[id]});
+  render();
+}
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(collect(false)))}catch(e){}}
+function fname(){return (val('last')+'_'+val('first')).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9_\-]+/g,'_')}
+function download(name,obj){
+  var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});var u=URL.createObjectURL(blob);
+  var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(u);a.remove()},1500);
+}
+function needNames(){
+  var bad=false;['first','last','period'].forEach(function(id){var e=$(id);var b=!e.value.trim();e.classList.toggle('bad',b);if(b)bad=true});
+  return bad;
+}
+window.__refresh=function(){render();persist()};
+document.addEventListener('input',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){if(t.classList.contains('bad')&&t.value.trim())t.classList.remove('bad');render();persist()}});
+document.addEventListener('change',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){render();persist()}});
+$('save').addEventListener('click',function(){
+  if(needNames()){msg('Type your first name, last name, and period before you save.','err');return}
+  var f=fname()+'-'+PACKET+'-PROGRESS.json';download(f,collect(false));
+  msg('Saved '+f+'. Keep that file. Use Load Progress later. Do not upload it to Canvas until you are finished.','ok');
+});
+$('loadBtn').addEventListener('click',function(){$('loadFile').value='';$('loadFile').click()});
+$('loadFile').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);if(!d||d.packet!==PACKET)throw 0;apply(d);persist();msg('Progress loaded. Pick up where you left off.','ok')}
+    catch(e){msg('That file is not a saved file from this assignment. Choose the file that ends in -'+PACKET+'-PROGRESS.json.','err')}};
+  r.readAsText(f);
+});
+$('finish').addEventListener('click',function(){
+  if(missing().length){msg('Not finished yet. Read the line below to see what is missing.','err');render();return}
+  var d=new Date();$('date').value=(d.getMonth()+1)+'/'+d.getDate()+'/'+d.getFullYear();
+  var f=fname()+'-'+PACKET+'.json';download(f,collect(true));persist();
+  msg('Finished! Your file '+f+' downloaded. Upload that file to Canvas.','ok');
+});
+try{var raw=localStorage.getItem(STORE);if(raw){var d0=JSON.parse(raw);if(d0&&d0.packet===PACKET)apply(d0)}}catch(e){}
+if(typeof init==='function')init();
+render();
+})();
+</script></body></html>

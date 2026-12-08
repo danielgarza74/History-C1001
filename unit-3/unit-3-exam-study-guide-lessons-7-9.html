@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit Exam Study Guide 3 · A House Divided and Rebuilt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<style>
+:root{
+  --bg:#EDF2F7; --paper:#FAFBFD; --maroon:#427595; --ink:#1D3557; --brown:#A33A3A;
+  --keybg:#FCF3F3; --keyline:#E8A6A6; --rule:#D0D8E1; --line:#AAB6C4; --ok:#3F6B3A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Verdana,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
+header.hero{padding:34px 0 14px;border-bottom:3px solid #E8A6A6}
+.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:700;color:#8B6464}
+h1{margin:.15em 0 .05em;font-size:34px;line-height:1.15;color:var(--maroon)}
+.sub{margin:0;font-weight:600;color:var(--brown)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.meta label{flex:1 1 180px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--brown)}
+.meta input[readonly]{background:#DEE5EC;color:var(--brown);cursor:not-allowed}
+.meta input{display:block;width:100%;margin-top:3px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit}
+.bigq,.howto{background:var(--paper);border:1px solid var(--line);border-left:6px solid #E8A6A6;border-radius:6px;padding:12px 16px;margin:18px 0}
+.bigq p,.howto p{margin:.3em 0}
+.bigq .how{font-size:14px;color:var(--brown)}
+.howto{font-size:14.5px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--rule)}
+.bar .row{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;color:var(--brown)}
+.track{flex:1;height:10px;border-radius:6px;background:#D4DBE4;overflow:hidden}
+.fill{height:100%;width:0;background:#E8A6A6;transition:width .3s}
+.btn{border:1px solid var(--maroon);background:var(--paper);color:var(--maroon);padding:5px 12px;border-radius:6px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--maroon);color:#fff}
+h2.part{margin:38px 0 10px;font-size:21px;color:var(--maroon);border-bottom:1px solid var(--rule);padding-bottom:4px}
+.obj{background:#F8F0F2;border-radius:6px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.obj p{margin:.35em 0}
+.obj .im{color:var(--maroon)}
+.reading,.source,.visual{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:16px 0}
+.rtitle{font-weight:800;letter-spacing:.04em;color:var(--maroon);font-size:15px;margin-bottom:6px}
+.rtitle span{color:var(--line);margin:0 4px}
+.reading p{margin:.55em 0}
+.sub{font-size:13px;color:var(--brown);margin:8px 0 3px}
+.note{font-size:14px;color:var(--brown);font-style:italic;align-self:center}
+.tintro{margin:18px 0 -6px;font-size:15px}
+.help{font-size:13.5px;color:var(--brown);background:var(--keybg);border-radius:5px;padding:6px 10px}
+.cite{font-size:12.5px;color:var(--brown);font-style:normal;margin:.5em 0 0}
+.intro{font-style:italic;font-size:14.5px}
+blockquote{margin:10px 0;padding:8px 16px;border-left:4px solid var(--maroon);background:#F9F4F6;font-size:16.5px}
+figure{margin:12px 0;text-align:center}
+figure img{max-width:min(100%,600px);height:auto;border:1px solid var(--line);border-radius:4px;cursor:zoom-in}
+figure.zoom img{max-width:100%;cursor:zoom-out}
+figcaption{text-align:left;margin-top:8px}
+.tbl{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:16px 0;background:var(--paper)}
+.thead{background:var(--maroon);color:#fff;font-weight:700;padding:8px 14px;font-size:14px}
+.trow{display:grid;grid-template-columns:minmax(150px,32%) 1fr;gap:14px;padding:12px 14px;border-top:1px solid var(--rule)}
+.tl .qp{font-size:13.5px;color:var(--brown);margin-top:2px}
+.ask,.cer{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:16px 0}
+.cer{display:grid;grid-template-columns:minmax(120px,22%) 1fr;gap:14px;margin:10px 0}
+.cl b{display:block;color:var(--maroon)}
+.cl span{font-size:13px;color:var(--brown)}
+textarea{width:100%;min-height:74px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font:inherit;resize:vertical;line-height:1.5}
+textarea:focus,input:focus{outline:2px solid var(--maroon);outline-offset:1px}
+textarea[hidden]{display:none}
+.mcq{margin:10px 0;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--paper)}
+.mcq .stem{font-weight:bold;margin:0 0 6px}
+.mcq label.opt{display:flex;gap:8px;align-items:flex-start;padding:4px 6px;border-radius:4px;cursor:pointer;line-height:1.4}
+.mcq label.opt:hover{background:var(--keybg)}
+.mcq input[type=radio]{margin-top:4px;accent-color:var(--maroon)}
+.mcq.done{border-color:var(--ok)}
+textarea.done{border-color:var(--ok);background:#FBFFF8}
+.key{background:var(--keybg);border-left:4px solid var(--keyline);border-radius:4px;padding:8px 12px;margin-top:8px;font-size:14.5px;color:#8B6464}
+.checks{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:16px 0;display:grid;gap:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.chk input{margin-top:6px;accent-color:var(--maroon)}
+.finish{text-align:center;margin:26px 0}
+.status{font-size:14px;font-weight:600;color:var(--brown);margin-bottom:10px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn.primary{background:var(--maroon);color:#fff}
+.btn.primary:disabled{background:#AFB9C7;border-color:#AFB9C7;color:#fff;cursor:not-allowed}
+.btn.primary:disabled:hover{background:#AFB9C7}
+.link{background:none;border:0;color:var(--brown);text-decoration:underline;cursor:pointer;font:inherit;font-size:13px;margin-top:14px}
+input.bad{border-color:#B3261E;background:#FFF1EF}
+.msg{display:none;margin:12px auto;padding:10px 14px;border-radius:6px;background:#EDF5E8;border:1px solid var(--ok);color:var(--ok);font-weight:600;max-width:600px}
+.msg.err{background:#FFF1EF;border-color:#B3261E;color:#8C1D18}
+footer{margin-top:34px;padding-top:10px;border-top:1px solid var(--rule);font-size:12px;letter-spacing:.04em;color:var(--maroon);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media (max-width:620px){.trow,.cer{grid-template-columns:1fr;gap:6px}h1{font-size:27px}}
+@media print{
+  body{background:#fff;font-size:12.5px}.bar,.finish,.btn,.msg{display:none!important}
+  .reading,.source,.visual,.tbl,.ask,.cer,.obj,.checks{break-inside:avoid}
+  textarea{border:1px solid #bbb;min-height:60px}
+}
+
+/* ---- paged layout ---- */
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1200px;margin:0 auto}
+.layout .wrap{max-width:900px;width:100%;padding:0 30px 60px}
+.side{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:26px 16px 30px 18px;background:#F4E4D6;border-right:1px solid var(--rule)}
+.side-head{padding-bottom:12px;margin-bottom:12px;border-bottom:3px solid #0F6B66}
+.side-title{font-size:18px;line-height:1.25;font-weight:800;color:var(--maroon);margin-top:2px}
+.toc,.toc ul{list-style:none;margin:0;padding:0}
+.toc>li{margin:0 0 10px}
+.toc-part{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:9px 10px;border-radius:7px;border:1px solid transparent;color:var(--ink);text-decoration:none}
+.toc-part:hover{background:var(--paper);border-color:var(--rule)}
+.toc-part .pn{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
+.toc-part .pt{grid-column:1/2;font-size:14.5px;font-weight:600;line-height:1.3}
+.toc-part .cnt{grid-row:1/3;grid-column:2;align-self:center;font-size:12px;font-weight:700;color:var(--brown);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:1px 8px;white-space:nowrap}
+.toc li.complete .cnt{background:var(--ok);border-color:var(--ok);color:#fff}
+.toc li.active>.toc-part{background:var(--maroon);border-color:var(--maroon)}
+.toc li.active>.toc-part .pn,.toc li.active>.toc-part .pt{color:#fff}
+.toc-sub{margin:4px 0 0 12px!important;border-left:2px solid var(--rule)}
+.toc-sub a{display:block;padding:4px 8px 4px 12px;font-size:13px;line-height:1.3;color:var(--brown);text-decoration:none;border-radius:0 5px 5px 0}
+.toc-sub a b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon)}
+.toc-sub a:hover{background:var(--paper)}
+.toc li.active .toc-sub{border-left-color:var(--maroon)}
+section.page{display:none;scroll-margin-top:200px}
+section.page.active{display:block}
+section.page>h2.part:first-child{margin-top:26px}
+.reading,.source,.visual{scroll-margin-top:64px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:34px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.pager a{flex:0 1 48%;display:block;padding:10px 14px;border:1px solid var(--maroon);border-radius:7px;background:var(--paper);color:var(--maroon);text-decoration:none;font-size:14px;font-weight:600;line-height:1.3}
+.pager a small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brown)}
+.pager a:hover{background:var(--maroon);color:#fff}
+.pager a:hover small{color:#fff}
+.pager a.next{margin-left:auto;text-align:right}
+@media (max-width:900px){
+  .layout{display:block}
+  .layout .wrap{padding:0 18px 60px}
+  .side{position:static;height:auto;overflow:visible;padding:14px 18px 10px;border-right:0;border-bottom:1px solid var(--rule)}
+  .side-head{display:none}
+  .toc{display:flex;flex-wrap:wrap;gap:8px}
+  .toc>li{margin:0;flex:1 1 150px}
+  .toc-part{height:100%;background:var(--paper);border-color:var(--rule)}
+  .toc-sub{display:none}
+}
+@media print{
+  .side,.pager{display:none!important}
+  .layout{display:block}
+  section.page{display:block!important}
+}
+/* ---- Interactive Reading design layer ----
+   Layout: sidebar of Parts + one Part per page; readings set like a book (serif),
+   student work set like a workbook (sans, tinted "Your turn" zones). */
+:root{
+  --accent2:#E8A6A6;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;
+  --sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --accent-ink:color-mix(in srgb,var(--accent2) 62%,var(--ink));
+  --tint:color-mix(in srgb,var(--accent2) 7%,var(--paper));
+  --tint-line:color-mix(in srgb,var(--accent2) 28%,var(--rule));
+  --soft:color-mix(in srgb,var(--maroon) 5%,var(--bg));
+  --shadow:0 1px 2px color-mix(in srgb,var(--ink) 6%,transparent),0 8px 24px -12px color-mix(in srgb,var(--ink) 22%,transparent);
+}
+body{font:17px/1.6 var(--sans);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+.cnt,#pct{font-variant-numeric:lining-nums tabular-nums}
+h1,h2,.side-title,.toc-part .pt,.pager a{font-family:var(--serif)}
+h1,h2{text-wrap:balance}
+
+/* hero */
+header.hero{padding:28px 0 0;border:0}
+.hero-band{position:relative;overflow:hidden;border-radius:16px;padding:34px 34px 30px;color:#fff;
+  background-color:var(--maroon);
+  background-image:linear-gradient(100deg,color-mix(in srgb,var(--maroon) 97%,transparent) 35%,color-mix(in srgb,var(--maroon) 72%,transparent)),var(--hero-img,none);
+  background-size:cover;background-position:center}
+.hero-band .eyebrow{color:color-mix(in srgb,#fff 82%,var(--maroon));font-size:13px;letter-spacing:.18em}
+.hero-band h1{color:#fff;font-size:clamp(32px,5vw,48px);font-weight:700;line-height:1.08;margin:.2em 0 .25em;max-width:15em}
+.hero-band .sub{color:color-mix(in srgb,#fff 88%,var(--maroon));font-size:16px;font-weight:500;margin:0;max-width:40em}
+.hero-num{position:absolute;right:22px;bottom:-34px;font:700 190px/1 var(--serif);color:#fff;opacity:.16;pointer-events:none;user-select:none}
+.meta{gap:14px;margin:18px 0 0;padding:18px 20px;background:var(--paper);border:1px solid var(--rule);border-radius:12px}
+.meta label{font-size:12px;letter-spacing:.1em}
+.meta input{border-radius:8px;padding:9px 11px;margin-top:5px}
+
+/* sticky progress bar */
+.bar{top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:10px 0}
+.track{height:8px;background:color-mix(in srgb,var(--rule) 55%,var(--paper))}
+.fill{background:var(--accent2)}
+.btn{border-radius:8px;font-family:var(--sans);font-size:14px}
+
+/* big question + how to work */
+.bigq{border:0;border-radius:14px;background:var(--tint);padding:20px 24px;margin:22px 0 14px}
+.bigq .eyebrow{color:var(--accent-ink)}
+.bigq>p:not(.how){font:500 22px/1.4 var(--serif);color:var(--ink);margin:.35em 0}
+.bigq .how{font-size:15px}
+.howto{border:1px dashed var(--line);border-radius:12px;background:transparent;font-size:15px;color:var(--brown);padding:12px 18px}
+
+/* part opener */
+.parthead{margin:30px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+section.page>.parthead:first-child{margin-top:26px}
+.pkicker{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink)}
+.pkicker span{color:var(--brown);opacity:.65;font-weight:700}
+h2.part{margin:.1em 0 0;padding:0;border:0;font-size:clamp(28px,4vw,36px);line-height:1.15;color:var(--maroon)}
+.obj{background:var(--soft);border:1px solid var(--rule);border-radius:12px;padding:14px 20px;font-size:15.5px}
+.eyebrow{font-size:12px}
+
+/* readings, sources, visuals: the "book" */
+.reading,.source,.visual{border:1px solid var(--rule);border-radius:14px;padding:24px 30px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.rtitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:12px;letter-spacing:0}
+.rtitle .rlabel{margin:0;font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--maroon);padding:6px 10px 5px;border-radius:999px;transform:translateY(-3px)}
+.source .rtitle .rlabel{background:var(--accent-ink)}
+.visual .rtitle .rlabel{background:transparent;color:var(--maroon);box-shadow:inset 0 0 0 1.5px var(--maroon)}
+.rtitle .rname{margin:0;font:700 24px/1.2 var(--serif);color:var(--ink)}
+.reading p{font:19px/1.68 var(--serif);max-width:68ch}
+.reading p.help{font:14.5px/1.5 var(--sans)}
+.reading p.cite{font:13px/1.5 var(--sans)}
+.reading p,.rname,blockquote,.intro,h1,h2,.bigq>p{font-variant-numeric:lining-nums}
+.intro{font:italic 17px/1.55 var(--serif);color:var(--brown)}
+blockquote{position:relative;margin:16px 0;padding:6px 6px 6px 50px;border:0;background:transparent;font:italic 21px/1.55 var(--serif);color:var(--ink)}
+blockquote::before{content:"\201C";position:absolute;left:0;top:-14px;font:700 76px/1 var(--serif);color:var(--accent2);opacity:.85}
+.help{border-radius:8px;font-size:14.5px;padding:8px 12px}
+.cite{font-size:13px;color:var(--line);color:color-mix(in srgb,var(--brown) 80%,var(--paper))}
+figure img{max-width:100%;border-radius:8px;box-shadow:var(--shadow);border-color:var(--rule)}
+
+/* student work: the "workbook" */
+.tintro{margin:28px 0 -8px;font-size:16px}
+.tintro::before,.ask::before{content:"Your turn";display:block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px}
+.tbl{border:1px solid var(--tint-line);border-radius:14px;background:var(--tint);box-shadow:none}
+.thead{background:transparent;color:var(--ink);border-bottom:1px solid var(--tint-line);font-size:15px;padding:12px 18px}
+.trow{padding:14px 18px;border-top:0}
+.trow+.trow{border-top:1px solid color-mix(in srgb,var(--tint-line) 60%,transparent)}
+.tl b{font-size:16px}
+.ask{background:var(--tint);border:1px solid var(--tint-line);border-radius:14px;padding:16px 20px}
+.ask>p{margin:0 0 10px}
+.cer{background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:14px 18px}
+.cl b{font:700 19px/1.2 var(--serif)}
+textarea{border-radius:10px;border-color:color-mix(in srgb,var(--line) 70%,var(--paper));background:#fff;font-size:16.5px;padding:10px 12px;transition:border-color .15s,box-shadow .15s}
+textarea:focus,input:focus{outline:none;border-color:var(--accent2);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent2) 22%,transparent)}
+textarea.done{border-color:color-mix(in srgb,var(--ok) 60%,var(--paper));background:#fff;box-shadow:inset 3px 0 0 var(--ok)}
+.checks{background:var(--tint);border:1px solid var(--tint-line);border-radius:14px;padding:16px 20px}
+.finish{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:22px 20px;box-shadow:var(--shadow)}
+.btn.primary{padding:8px 16px}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid color-mix(in srgb,var(--accent2) 55%,transparent);outline-offset:2px}
+
+/* sidebar polish */
+.side{background:var(--soft)}
+.side-head{border-bottom-color:var(--accent2)}
+.side-title{font-size:21px}
+.toc-part .pt{font-size:16px;font-weight:700}
+.pager a{font-size:16px}
+.pager a small{font-family:var(--sans)}
+
+@media (max-width:620px){
+  .hero-band{padding:24px 20px 22px;border-radius:12px}
+  .hero-num{font-size:130px;bottom:-22px;right:10px}
+  .reading,.source,.visual{padding:18px 18px 14px;border-radius:12px}
+  .reading p{font-size:18px}
+  .rtitle .rname{font-size:21px}
+  blockquote{padding-left:36px;font-size:19px}
+  blockquote::before{font-size:60px;top:-10px}
+}
+@media (prefers-reduced-motion:reduce){textarea{transition:none}html{scroll-behavior:auto}}
+@media print{
+  .hero-band{background:none!important;color:var(--ink);padding:0}
+  .hero-band h1,.hero-band .eyebrow,.hero-band .sub{color:var(--ink)}
+  .hero-num{display:none}
+  .reading,.source,.visual,.finish{box-shadow:none}
+}
+
+/* ---- glass + depth layer ----
+   A fixed wash of the chapter's colors sits behind everything; panels are frosted
+   glass over it. Reading text stays on a near-solid surface for legibility. */
+:root{
+  --glass:color-mix(in srgb,var(--paper) 62%,transparent);
+  --glass-strong:color-mix(in srgb,var(--paper) 86%,transparent);
+  --glass-tint:color-mix(in srgb,var(--tint) 66%,transparent);
+  --glass-edge:color-mix(in srgb,#fff 70%,transparent);
+  --glass-hi:inset 0 1px 0 color-mix(in srgb,#fff 85%,transparent),inset 0 -1px 0 color-mix(in srgb,var(--ink) 5%,transparent);
+  --depth:0 1px 1px color-mix(in srgb,var(--ink) 5%,transparent),0 3px 6px -2px color-mix(in srgb,var(--ink) 8%,transparent),0 18px 40px -16px color-mix(in srgb,var(--ink) 30%,transparent);
+  --depth-up:0 2px 2px color-mix(in srgb,var(--ink) 6%,transparent),0 8px 14px -4px color-mix(in srgb,var(--ink) 12%,transparent),0 28px 56px -18px color-mix(in srgb,var(--ink) 38%,transparent);
+}
+body{background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(42vmax 42vmax at 8% 6%,color-mix(in srgb,var(--maroon) 30%,transparent),transparent 70%),
+    radial-gradient(38vmax 38vmax at 96% 22%,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 70%),
+    radial-gradient(46vmax 40vmax at 70% 104%,color-mix(in srgb,var(--maroon) 20%,transparent),transparent 70%),
+    radial-gradient(30vmax 30vmax at 20% 88%,color-mix(in srgb,var(--accent2) 16%,transparent),transparent 70%)}
+.glassy,.side,.bar,.meta,.reading,.source,.visual,.obj,.howto,.tbl,.ask,.cer,.checks,.finish,.pager a,.bigq{
+  border:1px solid var(--glass-edge)!important}
+.side{background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-width:0 1px 0 0!important;box-shadow:var(--glass-hi)}
+.bar{background:color-mix(in srgb,var(--bg) 55%,transparent);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-width:0 0 1px!important;border-radius:0 0 14px 14px;padding-inline:14px;margin-inline:-14px}
+.meta,.obj,.howto,.checks,.finish{background:var(--glass);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.howto{border-style:solid!important}
+.bigq{background:var(--glass-tint);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.reading,.source,.visual{background:var(--glass-strong);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);box-shadow:var(--glass-hi),var(--depth)}
+.tbl,.ask,.cer{background:var(--glass-tint);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.thead{border-bottom-color:var(--glass-edge)}
+.trow+.trow{border-top-color:var(--glass-edge)}
+/* answer boxes sit "pressed into" the glass */
+textarea,.meta input{background:color-mix(in srgb,#fff 82%,transparent);border-color:color-mix(in srgb,var(--line) 45%,transparent);box-shadow:inset 0 2px 4px color-mix(in srgb,var(--ink) 10%,transparent),inset 0 0 0 1px color-mix(in srgb,#fff 50%,transparent)}
+.meta input[readonly]{background:color-mix(in srgb,var(--rule) 45%,transparent)}
+textarea:focus,.meta input:focus{background:#fff;box-shadow:inset 0 2px 4px color-mix(in srgb,var(--ink) 8%,transparent),0 0 0 3px color-mix(in srgb,var(--accent2) 25%,transparent)}
+textarea.done{background:color-mix(in srgb,#fff 90%,transparent);box-shadow:inset 3px 0 0 var(--ok),inset 0 2px 4px color-mix(in srgb,var(--ink) 8%,transparent)}
+/* raised, tactile controls */
+.toc-part,.pager a,.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.toc-part:hover{background:var(--glass-strong);border-color:var(--glass-edge);box-shadow:var(--glass-hi),var(--depth);transform:translateY(-1px)}
+.toc li.active>.toc-part{background:linear-gradient(180deg,color-mix(in srgb,var(--maroon) 88%,#fff),var(--maroon));box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 10px 22px -10px color-mix(in srgb,var(--maroon) 80%,transparent);transform:translateY(-1px)}
+.toc-part .cnt{background:var(--glass-strong);border-color:var(--glass-edge);box-shadow:var(--glass-hi)}
+.pager a{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--glass-hi),var(--depth)}
+.pager a:hover{transform:translateY(-3px);box-shadow:var(--glass-hi),var(--depth-up)}
+.btn{background:var(--glass-strong);box-shadow:var(--glass-hi),0 2px 6px -2px color-mix(in srgb,var(--ink) 20%,transparent)}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(180deg,color-mix(in srgb,var(--maroon) 85%,#fff),var(--maroon));box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 8px 18px -8px color-mix(in srgb,var(--maroon) 85%,transparent)}
+.btn:active{transform:translateY(1px)}
+.rtitle .rlabel{box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 3px 8px -3px color-mix(in srgb,var(--ink) 45%,transparent)}
+.visual .rtitle .rlabel{box-shadow:inset 0 0 0 1.5px var(--maroon)}
+.fill{background:linear-gradient(90deg,color-mix(in srgb,var(--accent2) 70%,#fff),var(--accent2));box-shadow:0 0 12px color-mix(in srgb,var(--accent2) 55%,transparent)}
+.track{box-shadow:inset 0 1px 2px color-mix(in srgb,var(--ink) 15%,transparent)}
+/* 3D title band: tilts toward the pointer, with a moving sheen */
+.hero-stage{perspective:1100px}
+.hero-band{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 30%,transparent),0 2px 4px color-mix(in srgb,var(--ink) 10%,transparent),0 30px 60px -24px color-mix(in srgb,var(--maroon) 75%,transparent);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.hero-band::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(600px circle at var(--mx,70%) var(--my,0%),color-mix(in srgb,#fff 22%,transparent),transparent 45%)}
+.hero-band>*{transform:translateZ(36px)}
+.hero-band .hero-num{transform:translateZ(14px);opacity:.2;text-shadow:0 1px 0 color-mix(in srgb,#fff 40%,transparent),0 18px 30px color-mix(in srgb,#000 35%,transparent)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  :root{--glass:color-mix(in srgb,var(--paper) 94%,transparent);--glass-tint:var(--tint)}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-band{transform:none!important;transition:none}
+  .toc-part,.pager a,.btn{transition:none}
+  .pager a:hover,.toc-part:hover,.btn:hover{transform:none}
+}
+@media (max-width:900px){.side{border-width:0 0 1px!important}.bar{margin-inline:0;border-radius:0}}
+@media print{
+  body::before{display:none}
+  .side,.bar,.meta,.reading,.source,.visual,.obj,.howto,.tbl,.ask,.cer,.checks,.finish,.bigq{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#fff!important;box-shadow:none!important;border-color:#ccc!important}
+  .hero-band{transform:none!important;box-shadow:none}
+  .hero-band::after{display:none}
+}
+.msg,.status{overflow-wrap:anywhere}
+
+/* ---- teacher answer key ---- */
+.key{border:0;border-left:4px solid var(--keyline);border-radius:8px;background:color-mix(in srgb,var(--keybg) 85%,transparent);color:var(--ink);font:15px/1.5 var(--sans);padding:9px 13px;margin-top:8px}
+.key b{color:var(--accent-ink);letter-spacing:.06em}
+.key-mode .cnt,.key-mode #pct,.key-mode .track{display:none}
+.key-mode .hero-band .eyebrow{color:#fff}
+.cl span{display:block;line-height:1.4;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="side" aria-label="Sections">
+<div class="side-head"><div class="eyebrow">UNIT EXAM STUDY GUIDE 3</div><div class="side-title">A House Divided and Rebuilt</div></div>
+<ol class="toc">
+<li><a class="toc-part" href="#part-1"><span class="pn">Part 1</span><span class="pt">Lesson 7 · Expansion Slavery and the Road to Disunion (1830–1861)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-2"><span class="pn">Part 2</span><span class="pt">Lesson 8 · Civil War and Emancipation (1861–1865)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms-2"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know-2"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-3"><span class="pn">Part 3</span><span class="pt">Lesson 9 · Reconstruction and Contested Citizenship (1865–1877)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms-3"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know-3"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-4"><span class="pn">Part 4</span><span class="pt">Timeline and Historians’ Arguments</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#timeline"><b>Timeline</b>1830–1877</a></li><li><a href="#historians"><b>Historians</b>Arguments to recognize</a></li></ul></li>
+<li><a class="toc-part" href="#part-5"><span class="pn">Part 5</span><span class="pt">Practice Stimulus Sets</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#practice-1-3"><b>Practice 1–3</b>Settlers and California</a></li><li><a href="#practice-4-6"><b>Practice 4–6</b>Sherman&#x27;s Orders</a></li><li><a href="#practice-7-9"><b>Practice 7–9</b>Terror in Tennessee</a></li></ul></li>
+<li><a class="toc-part" href="#part-6"><span class="pn">Part 6</span><span class="pt">Short Essay Prep</span><span class="cnt"></span></a></li>
+</ol>
+</nav>
+<div class="wrap">
+<div class="bar"><div class="row"><span id="pct">0 of 0 answered</span><div class="track"><div class="fill" id="fill"></div></div><button class="btn" onclick="window.print()">Print</button></div></div>
+
+<section class="page" id="part-1" aria-label="Part 1">
+<header class="hero">
+  <div class="hero-stage"><div class="hero-band"><div class="eyebrow">UNIT EXAM STUDY GUIDE 3</div>
+  <h1>A House Divided and Rebuilt</h1>
+  <p class="sub">1830–1877 | Lessons 7–9</p></div></div>
+  <div class="meta">
+    <label>FIRST NAME *<input id="f_first" type="text" autocomplete="given-name"></label>
+    <label>LAST NAME *<input id="f_last" type="text" autocomplete="family-name"></label>
+    <label>PERIOD *<input id="f_period" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 3"></label>
+    <label>DATE (fills in when you finish)<input id="f_date" type="text" readonly tabindex="-1" placeholder="Automatic"></label>
+  </div>
+</header>
+
+<div class="bigq"><div class="eyebrow">GET READY</div><p>Be ready to explain the key terms, sources, and arguments of Lessons 7–9, and to defend a claim with evidence and a Counter-Argument.</p></div>
+<div class="howto"><b>How to work:</b> Study each Lesson Part: read the Big idea, Key Terms, and Sources to Know, then write your Claim, Evidence, and Counter-Argument for every Focus Question. Finish with the timeline, the practice sets, and your essay plans. Your work saves on this device as you type. Use <b>Save Progress</b> at the bottom of the last Part to download a backup file, and <b>Load Progress</b> to continue later. Enter your first name, last name, and period; the date fills in by itself when you finish. The <b>Finished</b> button unlocks only when every box, every practice question, and all three required fields are done.</div>
+
+<header class="parthead"><div class="pkicker">Part 1 <span>of 6</span></div><h2 class="part">Lesson 7 · Expansion Slavery and the Road to Disunion (1830–1861)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> Americans pushed west in the 1830s and 1840s and gained Texas, Oregon, and land taken from Mexico. Each new acquisition raised the question of whether slavery could spread, and compromises (the Wilmot Proviso debate, popular sovereignty, the Compromise of 1850, and the Kansas-Nebraska Act) kept failing. The Republican Party rose by opposing slavery's expansion, and when Abraham Lincoln won in 1860 without a southern state, seven Lower South states seceded.</p></div>
+<section class="reading" id="key-terms"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>manifest destiny</b> — The belief, strong in the 1840s, that the United States was destined to spread across the continent.</p><p><b>Overland Trails</b> — The routes (such as the Oregon and California Trails) that carried settlers across the Plains and mountains to the West.</p><p><b>Comanche</b> — A powerful Indigenous nation that dominated the southern Plains through trade, raiding, and diplomacy.</p><p><b>Oregon Fever</b> — The rush of American families who traveled west to Oregon Country in the 1840s.</p><p><b>Texas Revolution (1835-1836)</b> — The fight by Anglo-American settlers and Tejanos against Mexico; Texas declared independence March 2, 1836, and won at San Jacinto on April 21.</p><p><b>Treaty of Guadalupe Hidalgo (1848)</b> — Ended the Mexican-American War; Mexico gave up California and much of the Southwest for $15 million.</p><p><b>Wilmot Proviso (1846)</b> — A proposal to ban slavery in any land won from Mexico; it passed the House but the Senate balked.</p><p><b>popular sovereignty</b> — The idea that the settlers of a territory would vote on whether to allow slavery there.</p><p><b>Free-Soil Party</b> — A new party focused solely on stopping the spread of slavery into the territories.</p><p><b>California gold rush (1849)</b> — The rush of migrants to California after gold was found, which pushed California toward statehood.</p><p><b>Compromise of 1850</b> — A package of five measures: California as a free state, the Texas–New Mexico Act, the Utah Act, a Fugitive Slave Act, and an end to the slave trade (not slavery) in Washington, D.C.</p><p><b>Fugitive Slave Act (1850)</b> — Required the federal government and northern states to help capture and return people escaping slavery; it denied them a jury trial and the right to testify.</p><p><b>Kansas-Nebraska Act (1854)</b> — Douglas's law that used popular sovereignty to open Kansas and Nebraska, getting around the Missouri Compromise's ban on slavery there.</p><p><b>Bleeding Kansas (1856)</b> — Violent clashes between proslavery and antislavery settlers in Kansas over whether it would be a slave or free state.</p><p><b>Dred Scott v. Sandford (1857)</b> — A 7–2 Supreme Court ruling against Scott; Chief Justice Taney held that descendants of enslaved people were not citizens and that Congress could not bar slavery from the territories.</p><p><b>Lincoln-Douglas debates (1858)</b> — Debates in the Illinois Senate campaign over slavery's expansion that made Lincoln a national figure.</p></section>
+<section class="reading" id="sources-to-know"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Hastings, Emigrants' Guide (1845) · Ch. 13 P27</b> — Promoted settlement in California and described Indigenous labor in a settler's terms.</p><p><b>Polk's War Message (1846) · Ch. 13 P37</b> — Blamed Mexico for 'American blood upon the American soil' and asked Congress to recognize war.</p><p><b>The Other Side (1848) · Ch. 13 P55</b> — Mexican writers blamed 'insatiable ambition' of the United States, while admitting Mexico's weakness.</p><p><b>Fugitive Slave Act (1850) · Ch. 13 P70</b> — Denied alleged fugitives testimony and punished anyone who helped them escape.</p><p><b>Dred Scott v. Sandford (1857) · Ch. 13 P93</b> — Taney's opinion: descendants of enslaved people were not part of 'the people' of the Constitution.</p><p><b>South Carolina Declaration (1860) · Ch. 13 P115</b> — Treated Lincoln's election as the arrival of a party 'hostile to slavery.'</p><p><b>Austin, Mier y Terán, and Lundy</b> — Three views on Texas and slavery: Austin ('Texas must be a slave country'), Terán (warning of settlers' land and slavery aims), and Lundy (a slaveholders' scheme).</p><p><b>Election of 1860 (Map 13.7)</b> — Lincoln 180 electoral votes (1,866,000 popular), Douglas 12, Breckinridge 72, Bell 39.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> Why did Americans want to move west of the Mississippi River during the 1830s and 1840s? Where did they go, and how did they gain control over these western lands? Write a Claim, Evidence, and a Counter-Argument. Think about: land, opportunity, and manifest destiny; the Overland Trails and Oregon Fever; Texas, Oregon, and California: revolution and annexation, a treaty with Britain, and war with Mexico; what happened to Indigenous peoples such as the Comanche.</p><textarea id="q1" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> What caused the Mexican-American War, and what impact did it have on national politics? Write a Claim, Evidence, and a Counter-Argument. Think about: the Nueces-versus-Rio Grande border dispute and Polk's goals; the Treaty of Guadalupe Hidalgo and the Mexican Cession; the Wilmot Proviso and the new question of slavery in the territories.</p><textarea id="q2" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> How did the federal government try to resolve the issue of slavery in the western territories during the 1850s? Write a Claim, Evidence, and a Counter-Argument. Think about: popular sovereignty and the Free-Soil movement; the five parts of the Compromise of 1850, including the Fugitive Slave Act; the Kansas-Nebraska Act and why it reopened the question.</p><textarea id="q3" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> How did the appeal of the Republican Party to northern voters lead to Abraham Lincoln's victory in the 1860 presidential contest? Write a Claim, Evidence, and a Counter-Argument. Think about: Bleeding Kansas, the Dred Scott decision, and the Lincoln-Douglas debates; John Brown's raid and the split of the Democrats in 1860; how Lincoln won 180 electoral votes with less than 40 percent of the popular vote.</p><textarea id="q4" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> Why did seven southern states secede from the Union shortly after Lincoln's election in 1860? Write a Claim, Evidence, and a Counter-Argument. Think about: fear that a Republican president would exclude slavery from the territories; South Carolina's declaration and the states that followed; why compromise efforts and Buchanan's waiting game failed.</p><textarea id="q5" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="next" href="#part-2"><small>Next &rarr;</small>Part 2 · Lesson 8 · Civil War and Emancipation (1861–1865)</a></nav>
+</section>
+<section class="page" id="part-2" aria-label="Part 2">
+<header class="parthead"><div class="pkicker">Part 2 <span>of 6</span></div><h2 class="part">Lesson 8 · Civil War and Emancipation (1861–1865)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> The Union entered the war with more people, factories, and ships, while the Confederacy relied on defense and on the labor of about 3.5 million enslaved people. Antietam convinced Lincoln to make ending slavery a Union war aim, the Emancipation Proclamation opened the army to Black soldiers, and the victories of 1863 and 1864 wore down the Confederacy. The war strengthened the national government and ended slavery in the Thirteenth Amendment.</p></div>
+<section class="reading" id="key-terms-2"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>Anaconda Plan</b> — General Scott's strategy of pressure on Richmond, a naval blockade, and a push down the Mississippi River to squeeze the Confederacy.</p><p><b>contrabands</b> — Enslaved people who escaped to Union lines; Benjamin Butler called them 'contraband of war' rather than returning them.</p><p><b>Battle of Antietam (1862)</b> — Lee's invasion of Maryland was stopped on September 17; it revived Northern morale and ended Confederate hopes of aid from Britain and France.</p><p><b>Emancipation Proclamation (1863)</b> — Lincoln's war measure of January 1, 1863, freeing enslaved people in areas in rebellion and opening the army to Black soldiers.</p><p><b>Militia Act (1862)</b> — Authorized the army to use formerly enslaved people as laborers or soldiers.</p><p><b>Pacific Railway Act (1862)</b> — Backed a transcontinental railroad with government support.</p><p><b>Homestead Act (1862)</b> — Granted 160 acres of public land to settlers who farmed it for five years.</p><p><b>Morrill Land-Grant College Act (1862)</b> — Gave federal land to states to support colleges teaching agriculture and mechanic arts.</p><p><b>National Banking Act (1863)</b> — Created national banks that could issue paper money accepted across the country.</p><p><b>Battle of Vicksburg (1863)</b> — Grant's siege ended with the Confederate surrender on July 4, giving the Union control of the Mississippi River.</p><p><b>Battle of Gettysburg (1863)</b> — Lee's invasion of Pennsylvania was turned back in early July; Pickett's Charge failed.</p><p><b>election of 1864</b> — Lincoln was reelected, which showed that the North would keep fighting.</p><p><b>Sherman's "March to the Sea" (1864)</b> — Sherman led about 60,000 soldiers from Atlanta to Savannah, living off the land and destroying resources.</p><p><b>Appomattox Court House</b> — Where Lee surrendered to Grant in April 1865, effectively ending the war in Virginia.</p><p><b>Women's Loyal National League (1863)</b> — Organized by Elizabeth Cady Stanton and Susan B. Anthony; its petition drive called for an amendment abolishing slavery everywhere.</p><p><b>Thirteenth Amendment (1865)</b> — Abolished slavery throughout the United States, except as punishment for crime; ratified December 6, 1865.</p></section>
+<section class="reading" id="sources-to-know-2"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Butler's 'Contraband' Letter (1861) · Ch. 14 P2</b> — Butler asked what to do with escaping families and treated able-bodied men as a military question.</p><p><b>Emancipation Proclamation (1863) · Ch. 14 P23</b> — A war measure freeing enslaved people in rebel areas and authorizing Black enlistment.</p><p><b>Salisbury Soldiers' Wives (1863) · Ch. 14 P28</b> — Poor women protested hoarding and high prices on the Confederate home front.</p><p><b>Gooding to Lincoln (1863) · Ch. 14 P46</b> — A Black corporal asked, 'Are we Soldiers, or are we LABOURERS,' and demanded equal pay.</p><p><b>Gettysburg Address (1863) · Ch. 14 P48</b> — Called for 'a new birth of freedom' and redefined the war around equality.</p><p><b>Thirteenth Amendment (1865) · Ch. 14 P86</b> — Ended slavery nationwide, with an exception for punishment for crime.</p><p><b>Sherman's Special Field Orders No. 120 (1864) · Ch. 14 P75</b> — Foraging and destruction of property to break the Confederacy's capacity to fight.</p><p><b>Stephens's 'Corner Stone' speech (1861) and Davis's memoir (1881)</b> — Stephens called slavery the 'immediate cause' of the break; Davis later called it 'only an incident.'</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> What were the respective advantages of the North and South as the Civil War began? How did those advantages affect the military strategies of the Union and the Confederacy? Write a Claim, Evidence, and a Counter-Argument. Think about: population, industry, railroads, and a navy versus defense and 'King Cotton'; the Anaconda Plan and the blockade; border states and the first battles.</p><textarea id="q6" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> Why did Abraham Lincoln decide to issue the Emancipation Proclamation? How did it impact the war? Write a Claim, Evidence, and a Counter-Argument. Think about: contrabands, the border states, and Antietam; what the Proclamation did and did not free; Black soldiers and sailors, and reactions in the North and abroad.</p><textarea id="q7" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> In what ways did the war affect social and economic life in the North and South? Write a Claim, Evidence, and a Counter-Argument. Think about: women, medicine, and the home front; Union laws (Homestead, Pacific Railway, Morrill, National Banking) and finances; civil liberties and Confederate politics.</p><textarea id="q8" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> What were the military turning points in 1863 and 1864 that ultimately led to the Confederacy's defeat? Write a Claim, Evidence, and a Counter-Argument. Think about: Vicksburg and Gettysburg in July 1863; Grant's strategy, Sherman's march, and the election of 1864; Appomattox.</p><textarea id="q9" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> How did the Civil War change the nation? Write a Claim, Evidence, and a Counter-Argument. Think about: the Union preserved and the national government strengthened; the first 'modern' war and its costs; freedom and the Thirteenth Amendment.</p><textarea id="q10" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-1"><small>&larr; Previous</small>Part 1 · Lesson 7 · Expansion Slavery and the Road to Disunion (1830–1861)</a><a class="next" href="#part-3"><small>Next &rarr;</small>Part 3 · Lesson 9 · Reconstruction and Contested Citizenship (1865–1877)</a></nav>
+</section>
+<section class="page" id="part-3" aria-label="Part 3">
+<header class="parthead"><div class="pkicker">Part 3 <span>of 6</span></div><h2 class="part">Lesson 9 · Reconstruction and Contested Citizenship (1865–1877)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> After the war, about four million formerly enslaved people were free, and the nation had to decide what freedom and citizenship meant. Presidential Reconstruction under Johnson was lenient and produced the Black codes, so Congress responded with the Fourteenth Amendment and Military Reconstruction, and Black men voted and held office. Violence, sharecropping, the Panic of 1873, court decisions, and the Compromise of 1877 ended federal enforcement, but the Thirteenth, Fourteenth, and Fifteenth Amendments remained.</p></div>
+<section class="reading" id="key-terms-3"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>Radical Republicans</b> — Members of Congress who pushed for stronger protection of freed people and a tougher Reconstruction than Johnson's.</p><p><b>Freedmen's Bureau</b> — A War Department agency created in March 1865, led by General O. O. Howard, to help freed people with food, schools, and labor contracts.</p><p><b>Presidential Reconstruction Plan</b> — President Johnson's lenient plan: pardons for most former Confederates and a quick return of southern state governments.</p><p><b>Black codes</b> — State laws in the South that restricted where freed people could work and live, such as Mississippi's 1865 code.</p><p><b>Fourteenth Amendment (1866)</b> — Defined national citizenship and promised equal protection of the laws; ratified in 1868.</p><p><b>Congressional Reconstruction</b> — Congress's 1867 plan: military districts, new state constitutions, and the requirement to ratify the Fourteenth Amendment.</p><p><b>Fifteenth Amendment (1870)</b> — Barred denying the vote because of race, color, or previous condition of servitude.</p><p><b>sharecropping</b> — A labor system in which families rented land and paid the owner with a share of the crop.</p><p><b>Ku Klux Klan</b> — A white terrorist group that began in Tennessee in 1866 and attacked Black and white Republicans.</p><p><b>greenbacks</b> — Paper money issued by the federal government; after the Panic of 1873 the Treasury printed more.</p><p><b>Panic of 1873</b> — A financial collapse that set off a deep depression and turned Northern attention to economic hardship.</p><p><b>Slaughterhouse Cases (1873)</b> — Supreme Court rulings that read the Fourteenth Amendment narrowly, limiting federal protection of civil rights.</p><p><b>Compromise of 1877</b> — An unwritten bargain that gave Hayes the presidency and led to the end of federal military support for Reconstruction.</p></section>
+<section class="reading" id="sources-to-know-3"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Jourdon Anderson's letter (1865) · Ch. 15 P10</b> — A formerly enslaved man asked for back wages and asked about safety and schools for his children.</p><p><b>Mississippi Black Codes (1865) · Ch. 15 P15</b> — Required proof of employment and let officers return workers who quit.</p><p><b>Fourteenth and Fifteenth Amendments · Ch. 15 P36 and P70</b> — Citizenship and equal protection (1868) and the vote regardless of race (1870).</p><p><b>Gelray on the Klan (1868) · Ch. 15 P66</b> — A Freedmen's Bureau officer described terror and called for 'some show of power.'</p><p><b>Colfax report and Slaughter-House Cases (1873) · Ch. 15 P79 and P80</b> — A massacre of Black Republicans and a narrow reading of the Fourteenth Amendment.</p><p><b>Hayes's Inaugural Address (1877) · Ch. 15 P110</b> — Promised to protect rights while stressing local self-government.</p><p><b>Edisto Island petition (1865)</b> — Freedmen asked to keep land that Johnson ordered returned to former owners.</p><p><b>Charlotte Fowler (1871), Adelbert Ames (1875), and the election of 1876 (Map 15.2)</b> — Klan terror, the Mississippi attack Ames reported, and a 185–184 electoral result.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> What major challenges did the federal government face in reconstructing the South after the Civil War? Write a Claim, Evidence, and a Counter-Argument. Think about: no land, homes, food, or jobs for four million freed people; how to readmit the Southern states; the Freedmen's Bureau's limits.</p><textarea id="q11" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> How and why did the federal government's Reconstruction policies change over time? Write a Claim, Evidence, and a Counter-Argument. Think about: Lincoln's and Johnson's plans versus the Radical Republicans; the Fourteenth Amendment and Military Reconstruction (1867); the impeachment of Johnson and the Fifteenth Amendment.</p><textarea id="q12" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> In what ways did White and Black Southerners react to various Reconstruction programs and requirements? Write a Claim, Evidence, and a Counter-Argument. Think about: Black churches, schools, the Union League, and officeholding; the quest for land and sharecropping; Black codes, 'carpetbaggers' and 'scalawags,' and Klan violence.</p><textarea id="q13" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> What were the political and economic factors that helped end Reconstruction in 1877? Write a Claim, Evidence, and a Counter-Argument. Think about: Grant-era scandals, the money supply, and the Panic of 1873; Redeemers, terrorism, and the Supreme Court; the disputed election of 1876 and the Compromise of 1877.</p><textarea id="q14" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> What was the significance of Reconstruction on the nation's future? Write a Claim, Evidence, and a Counter-Argument. Think about: the Thirteenth, Fourteenth, and Fifteenth Amendments; the gap between constitutional promises and enforcement; what freed people won and what they lost.</p><textarea id="q15" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-2"><small>&larr; Previous</small>Part 2 · Lesson 8 · Civil War and Emancipation (1861–1865)</a><a class="next" href="#part-4"><small>Next &rarr;</small>Part 4 · Timeline and Historians’ Arguments</a></nav>
+</section>
+<section class="page" id="part-4" aria-label="Part 4">
+<header class="parthead"><div class="pkicker">Part 4 <span>of 6</span></div><h2 class="part">Timeline and Historians’ Arguments</h2></header>
+<section class="reading" id="timeline"><div class="rtitle"><span class="rlabel">Timeline</span><span class="rname">1830–1877</span></div><p><b>1835–36</b> — Texas Revolution; independence declared March 2, 1836</p><p><b>1836</b> — The Alamo falls (Mar. 6); Texans win at San Jacinto (Apr. 21)</p><p><b>1845</b> — Congress annexes Texas; Texas statehood follows</p><p><b>1846</b> — Oregon boundary set at the 49th parallel; Polk's war message (May 11); Wilmot Proviso</p><p><b>1848</b> — Treaty of Guadalupe Hidalgo; gold found in California</p><p><b>1850</b> — Compromise of 1850, including the Fugitive Slave Act</p><p><b>1854</b> — Kansas-Nebraska Act</p><p><b>1856</b> — Bleeding Kansas</p><p><b>1857</b> — Dred Scott v. Sandford</p><p><b>1858</b> — Lincoln-Douglas debates</p><p><b>1859</b> — John Brown's raid</p><p><b>Nov. 1860</b> — Lincoln elected president</p><p><b>Dec. 20, 1860</b> — South Carolina secedes</p><p><b>Feb. 1861</b> — Six more Lower South states leave; the Confederacy is formed</p><p><b>Apr. 12, 1861</b> — Confederates fire on Fort Sumter</p><p><b>May 1861</b> — Butler's 'contraband' letter</p><p><b>Sept. 17, 1862</b> — Battle of Antietam</p><p><b>1862</b> — Homestead, Pacific Railway, Morrill, and Militia Acts</p><p><b>Jan. 1, 1863</b> — Emancipation Proclamation takes effect</p><p><b>July 1863</b> — Vicksburg (July 4) and Gettysburg (July 1–3)</p><p><b>Nov. 1863</b> — Gettysburg Address</p><p><b>Nov. 1864</b> — Lincoln reelected; Sherman's march begins</p><p><b>Mar. 1865</b> — Freedmen's Bureau created</p><p><b>Apr. 1865</b> — Lee surrenders at Appomattox</p><p><b>Dec. 1865</b> — Thirteenth Amendment ratified; Black codes passed</p><p><b>1867</b> — Military Reconstruction Act</p><p><b>1868</b> — Fourteenth Amendment ratified; Johnson impeached, then acquitted</p><p><b>1870</b> — Fifteenth Amendment ratified</p><p><b>1873</b> — Panic of 1873; Slaughterhouse Cases</p><p><b>1877</b> — Compromise of 1877; Hayes inaugurated Mar. 5</p></section>
+<section class="reading" id="historians"><div class="rtitle"><span class="rlabel">Historians</span><span class="rname">Arguments to recognize</span></div><p><b>Eugene Barker and T. R. Fehrenbach</b> — Told the Texas Revolution as a heroic defense of liberty against Santa Anna's tyranny.</p><p><b>Gregg Cantrell, Randolph Campbell, and Sam Haynes</b> — Point to several causes (Anglo-American immigration, land and economic interests, and slavery) and note that Tejanos were on different sides.</p><p><b>Charles and Mary Beard and Frank Owsley</b> — Emphasized an economic clash between Northern industry and Southern plantation agriculture and accepted that states' rights mattered.</p><p><b>David Potter, Eric Foner, and James McPherson</b> — Put slavery at the center of the road to war and argued regional differences were rooted in slavery.</p><p><b>Eric Foner (1988)</b> — Reconstruction 'failed' for many reasons, including depression, no land for freed people, Republican factionalism and corruption, violence, and fading Northern resolve.</p><p><b>Kidada E. Williams (2023)</b> — 'Failure' hides what happened: white conservatives waged a paramilitary war that overthrew Reconstruction.</p></section>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-3"><small>&larr; Previous</small>Part 3 · Lesson 9 · Reconstruction and Contested Citizenship (1865–1877)</a><a class="next" href="#part-5"><small>Next &rarr;</small>Part 5 · Practice Stimulus Sets</a></nav>
+</section>
+<section class="page" id="part-5" aria-label="Part 5">
+<header class="parthead"><div class="pkicker">Part 5 <span>of 6</span></div><h2 class="part">Practice Stimulus Sets</h2></header>
+<section class="source" id="practice-1-3"><div class="rtitle"><span class="rlabel">Practice 1–3</span><span class="rname">Settlers and California</span></div><p class="intro">Primary Source. Source the stimulus first (who, when, why), then answer.</p><blockquote>The cause of wages' being so very high, is attributable to the fact, of there being so very few mechanics in the country. . . . Indians are readily employed, and, in any numbers, at the trifling expense of merely furnishing them such clothing, as a coarse tow shirt, and a pair of pantaloons of similar cloth, and with such food as meat alone. . . . Whether slavery will, eventually, be tolerated in this country, in any form, I do not pretend to say, but it is quite certain, that the labor of Indians will, for many years, be as little expensive to the farmers of that country, as slave labor, being procured for a mere nominal consideration.<br><i>— Lansford W. Hastings, <i>The Emigrants' Guide to Oregon and California</i>, 1845</i></blockquote><p class="cite">Source: Lansford W. Hastings, The Emigrants' Guide to Oregon and California (1845) (Ch. 13 P27), excerpt.</p></section>
+<div class="mcq"><p class="stem">1. The guide was most likely written to</p><label class="opt"><input type="radio" name="r_q16" value="A" data-t="warn Americans that California was too poor to attract settlers."> <span><b>A.</b> warn Americans that California was too poor to attract settlers.</span></label><label class="opt"><input type="radio" name="r_q16" value="B" data-t="encourage American settlement in California by stressing its economic opportunities."> <span><b>B.</b> encourage American settlement in California by stressing its economic opportunities.</span></label><label class="opt"><input type="radio" name="r_q16" value="C" data-t="urge Mexico to sell California to the United States."> <span><b>C.</b> urge Mexico to sell California to the United States.</span></label><label class="opt"><input type="radio" name="r_q16" value="D" data-t="defend slavery&#x27;s expansion into Oregon."> <span><b>D.</b> defend slavery's expansion into Oregon.</span></label><textarea id="q16" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">2. The passage reflects which assumption about Indigenous people?</p><label class="opt"><input type="radio" name="r_q17" value="A" data-t="That they were equal partners in California&#x27;s economy."> <span><b>A.</b> That they were equal partners in California's economy.</span></label><label class="opt"><input type="radio" name="r_q17" value="B" data-t="That they would likely leave once settlers arrived in large numbers."> <span><b>B.</b> That they would likely leave once settlers arrived in large numbers.</span></label><label class="opt"><input type="radio" name="r_q17" value="C" data-t="That they were protected by Mexican law from forced labor."> <span><b>C.</b> That they were protected by Mexican law from forced labor.</span></label><label class="opt"><input type="radio" name="r_q17" value="D" data-t="That their labor could be used cheaply, in conditions close to slavery."> <span><b>D.</b> That their labor could be used cheaply, in conditions close to slavery.</span></label><textarea id="q17" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">3. How could a guide like this contribute to a later conflict with Mexico?</p><label class="opt"><input type="radio" name="r_q18" value="A" data-t="It showed that Mexico planned to invade Oregon."> <span><b>A.</b> It showed that Mexico planned to invade Oregon.</span></label><label class="opt"><input type="radio" name="r_q18" value="B" data-t="It proved that Congress had already annexed California."> <span><b>B.</b> It proved that Congress had already annexed California.</span></label><label class="opt"><input type="radio" name="r_q18" value="C" data-t="It encouraged American migration into Mexican territory, which could weaken Mexico&#x27;s hold."> <span><b>C.</b> It encouraged American migration into Mexican territory, which could weaken Mexico's hold.</span></label><label class="opt"><input type="radio" name="r_q18" value="D" data-t="It argued that Mexico should give up Texas."> <span><b>D.</b> It argued that Mexico should give up Texas.</span></label><textarea id="q18" data-q="1" hidden aria-label="answer"></textarea></div>
+<section class="source" id="practice-4-6"><div class="rtitle"><span class="rlabel">Practice 4–6</span><span class="rname">Sherman&#x27;s Orders</span></div><p class="intro">Primary Source. Source the stimulus first (who, when, why), then answer.</p><blockquote>The army will forage liberally on the country during the march. . . . Soldiers must not enter the dwellings of the inhabitants, or commit any trespass; but . . . regular foraging-parties [will gather] provisions and forage. . . . To corps commanders alone is intrusted the power to destroy mills, houses, cotton-gins, etc. . . . In districts and neighborhoods where the army is unmolested, no destruction of such property should be permitted; but should guerrillas or bushwhackers molest our march, or should the inhabitants burn bridges, obstruct roads, or otherwise manifest local hostility, then army commanders should order and enforce a devastation more or less relentless, according to the measure of such hostility.<br><i>— William T. Sherman, Special Field Orders No. 120, November 9, 1864</i></blockquote><p class="cite">Source: William T. Sherman, Special Field Orders No. 120, November 9, 1864 (Ch. 14 P75), excerpt; reprinted in Sherman's Memoirs (1875).</p></section>
+<div class="mcq"><p class="stem">4. The orders show that Sherman's army planned to</p><label class="opt"><input type="radio" name="r_q19" value="A" data-t="live off the land and destroy property in proportion to local resistance."> <span><b>A.</b> live off the land and destroy property in proportion to local resistance.</span></label><label class="opt"><input type="radio" name="r_q19" value="B" data-t="avoid all contact with civilians and leave property untouched."> <span><b>B.</b> avoid all contact with civilians and leave property untouched.</span></label><label class="opt"><input type="radio" name="r_q19" value="C" data-t="pay Southern farmers for supplies at government prices."> <span><b>C.</b> pay Southern farmers for supplies at government prices.</span></label><label class="opt"><input type="radio" name="r_q19" value="D" data-t="wait for Confederate surrender without moving."> <span><b>D.</b> wait for Confederate surrender without moving.</span></label><textarea id="q19" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">5. Which strategy do the orders best illustrate?</p><label class="opt"><input type="radio" name="r_q20" value="A" data-t="Targeting the Confederacy&#x27;s economic capacity to continue fighting."> <span><b>A.</b> Targeting the Confederacy's economic capacity to continue fighting.</span></label><label class="opt"><input type="radio" name="r_q20" value="B" data-t="A defensive plan to protect Union supply lines."> <span><b>B.</b> A defensive plan to protect Union supply lines.</span></label><label class="opt"><input type="radio" name="r_q20" value="C" data-t="A negotiated peace plan with Southern civilians."> <span><b>C.</b> A negotiated peace plan with Southern civilians.</span></label><label class="opt"><input type="radio" name="r_q20" value="D" data-t="A policy of protecting enslaved people&#x27;s property."> <span><b>D.</b> A policy of protecting enslaved people's property.</span></label><textarea id="q20" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">6. Which later event shows the results of the strategy?</p><label class="opt"><input type="radio" name="r_q21" value="A" data-t="The fall of Vicksburg in July 1863."> <span><b>A.</b> The fall of Vicksburg in July 1863.</span></label><label class="opt"><input type="radio" name="r_q21" value="B" data-t="The Union victory at Antietam in 1862."> <span><b>B.</b> The Union victory at Antietam in 1862.</span></label><label class="opt"><input type="radio" name="r_q21" value="C" data-t="The passage of the Homestead Act in 1862."> <span><b>C.</b> The passage of the Homestead Act in 1862.</span></label><label class="opt"><input type="radio" name="r_q21" value="D" data-t="The Confederate collapse in the spring of 1865, ending at Appomattox."> <span><b>D.</b> The Confederate collapse in the spring of 1865, ending at Appomattox.</span></label><textarea id="q21" data-q="1" hidden aria-label="answer"></textarea></div>
+<section class="source" id="practice-7-9"><div class="rtitle"><span class="rlabel">Practice 7–9</span><span class="rname">Terror in Tennessee</span></div><p class="intro">Primary Source. Source the stimulus first (who, when, why), then answer.</p><blockquote>How could these poor colored men get a fair trial when 200 white men, full of bad whiskey, were ready to hang a magistrate, or anybody else, in case he did not execute their will in the matter, whether it be right or wrong? The magistrates themselves acknowledged that they were intimidated by the Ku-Klux Klan. . . . The colored and union white people live in daily and nightly terror of their lives, and there is neither freedom of speech nor of action guaranteed them, as the Constitution of their country provides. . . . If the general government does not make some show of power in these counties, the confederacy . . . might as well have been recognized.<br><i>— Joseph W. Gelray to W. P. Carlin, June 25, 1868</i></blockquote><p class="cite">Source: Joseph W. Gelray to W. P. Carlin, June 25, 1868, Report of the Secretary of War, 1868 (Ch. 15 P66), excerpt.</p></section>
+<div class="mcq"><p class="stem">7. Gelray's report suggests that local officials in these counties</p><label class="opt"><input type="radio" name="r_q22" value="A" data-t="enforced equal justice for Black citizens."> <span><b>A.</b> enforced equal justice for Black citizens.</span></label><label class="opt"><input type="radio" name="r_q22" value="B" data-t="asked for the Klan&#x27;s help in keeping order."> <span><b>B.</b> asked for the Klan's help in keeping order.</span></label><label class="opt"><input type="radio" name="r_q22" value="C" data-t="were intimidated by the Klan and could not guarantee fair trials."> <span><b>C.</b> were intimidated by the Klan and could not guarantee fair trials.</span></label><label class="opt"><input type="radio" name="r_q22" value="D" data-t="had been removed by the Freedmen&#x27;s Bureau."> <span><b>D.</b> had been removed by the Freedmen's Bureau.</span></label><textarea id="q22" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">8. Gelray most likely wrote the report to</p><label class="opt"><input type="radio" name="r_q23" value="A" data-t="argue that the South should be left to govern itself."> <span><b>A.</b> argue that the South should be left to govern itself.</span></label><label class="opt"><input type="radio" name="r_q23" value="B" data-t="persuade federal authorities to show power in order to protect Black and white Unionists."> <span><b>B.</b> persuade federal authorities to show power in order to protect Black and white Unionists.</span></label><label class="opt"><input type="radio" name="r_q23" value="C" data-t="celebrate the success of Reconstruction."> <span><b>C.</b> celebrate the success of Reconstruction.</span></label><label class="opt"><input type="radio" name="r_q23" value="D" data-t="defend the Klan&#x27;s actions."> <span><b>D.</b> defend the Klan's actions.</span></label><textarea id="q23" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">9. Which later development best shows the problem Gelray describes continuing?</p><label class="opt"><input type="radio" name="r_q24" value="A" data-t="The ratification of the Thirteenth Amendment in 1865."> <span><b>A.</b> The ratification of the Thirteenth Amendment in 1865.</span></label><label class="opt"><input type="radio" name="r_q24" value="B" data-t="The creation of the Freedmen&#x27;s Bureau in 1865."> <span><b>B.</b> The creation of the Freedmen's Bureau in 1865.</span></label><label class="opt"><input type="radio" name="r_q24" value="C" data-t="The election of Lincoln in 1860."> <span><b>C.</b> The election of Lincoln in 1860.</span></label><label class="opt"><input type="radio" name="r_q24" value="D" data-t="Armed white attacks in the 1870s, such as the Colfax massacre of 1873, with limited federal protection."> <span><b>D.</b> Armed white attacks in the 1870s, such as the Colfax massacre of 1873, with limited federal protection.</span></label><textarea id="q24" data-q="1" hidden aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-4"><small>&larr; Previous</small>Part 4 · Timeline and Historians’ Arguments</a><a class="next" href="#part-6"><small>Next &rarr;</small>Part 6 · Short Essay Prep</a></nav>
+</section>
+<section class="page" id="part-6" aria-label="Part 6">
+<header class="parthead"><div class="pkicker">Part 6 <span>of 6</span></div><h2 class="part">Short Essay Prep</h2></header>
+<p>Plan every central question below. On exam day you will choose <b>one</b> for the 10-point short essay.</p>
+<p class="tintro"><b>Lesson 7</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did westward expansion turn the fate of slavery in the territories into a crisis that compromise could not solve, and why did Abraham Lincoln’s election in 1860 lead seven southern states to secede?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q25" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q26" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q27" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q28" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<p class="tintro"><b>Lesson 8</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">Why did the Union defeat the Confederacy, and how did emancipation, life behind the lines, and the military turning points of 1863–1864 change the nation that emerged in 1865?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q29" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q30" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q31" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q32" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<p class="tintro"><b>Lesson 9</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did the federal government, Black Southerners, and White Southerners contest the meaning of freedom and citizenship between 1865 and 1877, and why did Reconstruction end in 1877 while leaving behind lasting constitutional change?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q33" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q34" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q35" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q36" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<div class="finish" id="actions">
+  <div class="status" id="status"></div>
+  <div class="btns">
+    <button class="btn" id="saveBtn">Save Progress</button>
+    <button class="btn" id="loadBtn">Load Progress</button>
+    <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    <button class="btn primary" id="finishBtn" disabled>Finished — Download File to Submit</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <button class="link" id="reset">Clear all my answers</button>
+</div>
+
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-5"><small>&larr; Previous</small>Part 5 · Practice Stimulus Sets</a></nav>
+</section>
+<footer><span>UNIT 3 · A HOUSE DIVIDED AND REBUILT | HIST C1001</span><span>DANIEL GARZA, M.A.</span></footer>
+</div>
+</div>
+
+<script>
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('section.page'));
+  var items=[].slice.call(document.querySelectorAll('.toc>li'));
+  var KEY='rp_page_'+location.pathname;
+  var current=-1;
+  function show(i,targetId){
+    i=Math.max(0,Math.min(pages.length-1,i|0));
+    var changed=i!==current;
+    if(changed){
+      pages.forEach(function(p,n){p.classList.toggle('active',n===i)});
+      items.forEach(function(li,n){
+        li.classList.toggle('active',n===i);
+        var a=li.querySelector('.toc-part');
+        if(n===i)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+      });
+      current=i;
+      try{localStorage.setItem(KEY,String(i))}catch(e){}
+    }
+    var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+    var he=h&&document.getElementById(h);
+    if(!he||!pages[i].contains(he)){try{history.replaceState(null,'','#'+pages[i].id)}catch(e){}}
+    var el=targetId&&document.getElementById(targetId);
+    if(el)el.scrollIntoView({block:'start',behavior:changed?'instant':'smooth'});
+    else window.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  window.rpShow=show;
+  function route(){
+    var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+    var el=h&&document.getElementById(h);
+    var page=el&&el.closest('section.page');
+    if(page){show(pages.indexOf(page),el===page?null:h);return}
+    var saved=0;try{saved=parseInt(localStorage.getItem(KEY),10)||0}catch(e){}
+    show(saved);
+  }
+  window.addEventListener('hashchange',route);
+  function count(){
+    pages.forEach(function(p,n){
+      var t=[].slice.call(p.querySelectorAll('textarea[data-q]'));
+      var d=t.filter(function(x){return x.value.trim().length>=3}).length;
+      var c=items[n]&&items[n].querySelector('.cnt');
+      if(c)c.textContent=d+'/'+t.length;
+      if(items[n])items[n].classList.toggle('complete',t.length>0&&d===t.length);
+    });
+  }
+  window.rpCount=count;
+  var band=document.querySelector('.hero-band'),pic=document.querySelector('figure img');
+  if(band&&pic)band.style.setProperty('--hero-img','url("'+pic.src+'")');
+  if(band&&window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    band.addEventListener('pointermove',function(e){
+      var r=band.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      band.style.setProperty('--ry',((x-.5)*7).toFixed(2)+'deg');band.style.setProperty('--rx',((.5-y)*6).toFixed(2)+'deg');
+      band.style.setProperty('--mx',(x*100).toFixed(1)+'%');band.style.setProperty('--my',(y*100).toFixed(1)+'%');
+    });
+    band.addEventListener('pointerleave',function(){['--rx','--ry','--mx','--my'].forEach(function(k){band.style.removeProperty(k)})});
+  }
+  document.addEventListener('input',count);
+  route();
+  setTimeout(count,0);
+})();
+</script>
+<script>
+(function(){
+  var KEY_MODE=false;
+  var PACKET='SG_Unit_3_A_House_Divided_and_Rebuilt';
+  var STORE='histc1001_sg_ir3_'+(KEY_MODE?'key':'student');
+  var qs=[].slice.call(document.querySelectorAll('textarea[data-q]'));
+  var cks=[].slice.call(document.querySelectorAll('input[data-c]'));
+  var metaIds=['f_first','f_last','f_period','f_date'];
+  var meta=metaIds.map(function(i){return document.getElementById(i)});
+  var first=document.getElementById('f_first'), last=document.getElementById('f_last');
+  var data={};
+  var $=function(i){return document.getElementById(i)};
+  function load(){try{data=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){data={}}}
+  function persist(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+  function msg(t,err){var m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}
+  function clean(n){return n.trim().replace(/\s+/g,'_').replace(/[^A-Za-z0-9_À-ɏ-]/g,'')}
+  function state(){
+    var answered=0;qs.forEach(function(t){var d=t.value.trim().length>=3;t.classList.toggle('done',d);if(d)answered++});
+    var checked=cks.filter(function(c){return c.checked}).length;
+    var named=first.value.trim()&&last.value.trim()&&$('f_period').value.trim();
+    var all=answered===qs.length&&checked===cks.length&&!!named;
+    return {answered:answered,checked:checked,named:!!named,all:all};
+  }
+  function syncMC(){
+    [].slice.call(document.querySelectorAll('.mcq')).forEach(function(g){
+      var ta=g.querySelector('textarea[data-q]');var v=(ta.value||'').charAt(0);
+      [].slice.call(g.querySelectorAll('input[type=radio]')).forEach(function(r){r.checked=(r.value===v)});
+    });
+  }
+  function refresh(){
+    syncMC();
+    [].slice.call(document.querySelectorAll('.mcq')).forEach(function(g){g.classList.toggle('done',g.querySelector('textarea').value.length>=3)});
+    var s=state(),tot=qs.length;
+    $('pct').textContent=s.answered+' of '+tot+' answered';
+    $('fill').style.width=(100*s.answered/tot)+'%';
+    var missing=[];
+    if(!s.named)missing.push('first name, last name, and period');
+    if(s.answered<tot)missing.push((tot-s.answered)+' unanswered box'+(tot-s.answered===1?'':'es'));
+    if(s.checked<cks.length)missing.push('CER checklist');
+    $('status').textContent=s.all?'Everything is complete. You can submit now.':'Still needed: '+missing.join(', ')+'.';
+    $('finishBtn').disabled=!s.all;
+  }
+  function snapshot(){
+    var o={packet:PACKET,course:'HIST C1001',version:1,saved:new Date().toISOString(),
+      student:{first:first.value.trim(),last:last.value.trim(),period:$('f_period').value.trim(),date:KEY_MODE?'':$('f_date').value.trim()},
+      answers:{},checklist:{}};
+    qs.forEach(function(t){o.answers[t.id]=t.value});
+    cks.forEach(function(c){o.checklist[c.id]=c.checked});
+    return o;
+  }
+  function download(name,obj){
+    var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  }
+  function who(){return (clean(last.value)||'Last')+'_'+(clean(first.value)||'First')}
+  function apply(o){
+    var st=o.student||{};
+    first.value=st.first||'';last.value=st.last||'';$('f_period').value=st.period||'';$('f_date').value=(o.completed?st.date:'')||'';
+    qs.forEach(function(t){t.value=(o.answers&&o.answers[t.id])||''});
+    cks.forEach(function(c){c.checked=!!(o.checklist&&o.checklist[c.id])});
+    sync();
+  }
+  function sync(){
+    metaIds.forEach(function(id,i){data[id]=meta[i].value});
+    qs.forEach(function(t){data[t.id]=t.value});
+    cks.forEach(function(c){data[c.id]=c.checked});
+    persist();refresh();if(window.rpCount)rpCount();
+  }
+  load();
+  meta.forEach(function(m){if(data[m.id])m.value=data[m.id];m.addEventListener('input',function(){m.classList.remove('bad');sync()})});
+  qs.forEach(function(t){if(data[t.id])t.value=data[t.id];t.addEventListener('input',sync)});
+  cks.forEach(function(c){if(data[c.id])c.checked=true;c.addEventListener('change',sync)});
+
+  $('saveBtn').addEventListener('click',function(){
+    if(!first.value.trim()||!last.value.trim()||!$('f_period').value.trim()){
+      [first,last,$('f_period')].forEach(function(f){if(!f.value.trim())f.classList.add('bad')});
+      msg('Type your first name, last name, and period at the top before saving.',true);(window.rpShow&&rpShow(0)),first.scrollIntoView({block:'center'});return}
+    download(who()+'-'+PACKET+'-PROGRESS.json',snapshot());
+    msg('Progress saved. Keep that file. Use Load Progress later to continue. Do not upload it to Canvas until you are finished.');
+  });
+  $('loadBtn').addEventListener('click',function(){$('loadFile').click()});
+  $('loadFile').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;
+    var r=new FileReader();
+    r.onload=function(){
+      try{
+        var o=JSON.parse(r.result);
+        if(!o||o.packet!==PACKET||typeof o.answers!=='object')throw new Error('wrong');
+        apply(o);msg('Progress loaded. Pick up where you left off.');
+      }catch(err){msg('That file is not a saved progress file for this assignment. Choose the .json file you saved from this assignment.',true)}
+      e.target.value='';
+    };
+    r.onerror=function(){msg('Could not read that file. Try again.',true)};
+    r.readAsText(f);
+  });
+  $('finishBtn').addEventListener('click',function(){
+    var s=state();
+    if(!s.all){refresh();return}
+    var now=new Date();$('f_date').value=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});sync();
+    var o=snapshot();o.completed=true;o.submitted=now.toISOString();
+    download(who()+'-'+PACKET+'.json',o);
+    msg('Finished! Your file "'+who()+'-'+PACKET+'.json" downloaded. Upload that file to Canvas.');
+  });
+  $('reset').addEventListener('click',function(){
+    if(!confirm('Clear everything you typed? This cannot be undone.'))return;
+    qs.forEach(function(t){t.value=''});cks.forEach(function(c){c.checked=false});meta.forEach(function(m){m.value=''});
+    data={};sync();
+  });
+  [].slice.call(document.querySelectorAll('.mcq input[type=radio]')).forEach(function(r){
+    r.addEventListener('change',function(){
+      var ta=r.closest('.mcq').querySelector('textarea[data-q]');
+      ta.value=r.value+'. '+r.getAttribute('data-t');
+      ta.dispatchEvent(new Event('input',{bubbles:true}));
+    });
+  });
+  [].forEach.call(document.querySelectorAll('figure'),function(fig){var im=fig.querySelector('img');if(im)im.addEventListener('click',function(){fig.classList.toggle('zoom')})});
+  if(KEY_MODE)$('actions').style.display='none';
+  refresh();if(window.rpCount)rpCount();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit Exam Study Guide 2 · An Expanding Nation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<style>
+:root{
+  --bg:#FBF2E7; --paper:#FEFBF8; --maroon:#A8412B; --ink:#7A2E1F; --brown:#A2633B;
+  --keybg:#FCF7F0; --keyline:#EAC896; --rule:#E9D7CB; --line:#D2B3A7; --ok:#3F6B3A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Verdana,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
+header.hero{padding:34px 0 14px;border-bottom:3px solid #EAC896}
+.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:700;color:#816E52}
+h1{margin:.15em 0 .05em;font-size:34px;line-height:1.15;color:var(--maroon)}
+.sub{margin:0;font-weight:600;color:var(--brown)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.meta label{flex:1 1 180px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--brown)}
+.meta input[readonly]{background:#F2E4D9;color:var(--brown);cursor:not-allowed}
+.meta input{display:block;width:100%;margin-top:3px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit}
+.bigq,.howto{background:var(--paper);border:1px solid var(--line);border-left:6px solid #EAC896;border-radius:6px;padding:12px 16px;margin:18px 0}
+.bigq p,.howto p{margin:.3em 0}
+.bigq .how{font-size:14px;color:var(--brown)}
+.howto{font-size:14.5px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--rule)}
+.bar .row{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;color:var(--brown)}
+.track{flex:1;height:10px;border-radius:6px;background:#ECDACF;overflow:hidden}
+.fill{height:100%;width:0;background:#EAC896;transition:width .3s}
+.btn{border:1px solid var(--maroon);background:var(--paper);color:var(--maroon);padding:5px 12px;border-radius:6px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--maroon);color:#fff}
+h2.part{margin:38px 0 10px;font-size:21px;color:var(--maroon);border-bottom:1px solid var(--rule);padding-bottom:4px}
+.obj{background:#FBF4EB;border-radius:6px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.obj p{margin:.35em 0}
+.obj .im{color:var(--maroon)}
+.reading,.source,.visual{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:16px 0}
+.rtitle{font-weight:800;letter-spacing:.04em;color:var(--maroon);font-size:15px;margin-bottom:6px}
+.rtitle span{color:var(--line);margin:0 4px}
+.reading p{margin:.55em 0}
+.sub{font-size:13px;color:var(--brown);margin:8px 0 3px}
+.note{font-size:14px;color:var(--brown);font-style:italic;align-self:center}
+.tintro{margin:18px 0 -6px;font-size:15px}
+.help{font-size:13.5px;color:var(--brown);background:var(--keybg);border-radius:5px;padding:6px 10px}
+.cite{font-size:12.5px;color:var(--brown);font-style:normal;margin:.5em 0 0}
+.intro{font-style:italic;font-size:14.5px}
+blockquote{margin:10px 0;padding:8px 16px;border-left:4px solid var(--maroon);background:#FCF7F0;font-size:16.5px}
+figure{margin:12px 0;text-align:center}
+figure img{max-width:min(100%,600px);height:auto;border:1px solid var(--line);border-radius:4px;cursor:zoom-in}
+figure.zoom img{max-width:100%;cursor:zoom-out}
+figcaption{text-align:left;margin-top:8px}
+.tbl{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:16px 0;background:var(--paper)}
+.thead{background:var(--maroon);color:#fff;font-weight:700;padding:8px 14px;font-size:14px}
+.trow{display:grid;grid-template-columns:minmax(150px,32%) 1fr;gap:14px;padding:12px 14px;border-top:1px solid var(--rule)}
+.tl .qp{font-size:13.5px;color:var(--brown);margin-top:2px}
+.ask,.cer{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:16px 0}
+.cer{display:grid;grid-template-columns:minmax(120px,22%) 1fr;gap:14px;margin:10px 0}
+.cl b{display:block;color:var(--maroon)}
+.cl span{font-size:13px;color:var(--brown)}
+textarea{width:100%;min-height:74px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font:inherit;resize:vertical;line-height:1.5}
+textarea:focus,input:focus{outline:2px solid var(--maroon);outline-offset:1px}
+textarea[hidden]{display:none}
+.mcq{margin:10px 0;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--paper)}
+.mcq .stem{font-weight:bold;margin:0 0 6px}
+.mcq label.opt{display:flex;gap:8px;align-items:flex-start;padding:4px 6px;border-radius:4px;cursor:pointer;line-height:1.4}
+.mcq label.opt:hover{background:var(--keybg)}
+.mcq input[type=radio]{margin-top:4px;accent-color:var(--maroon)}
+.mcq.done{border-color:var(--ok)}
+textarea.done{border-color:var(--ok);background:#FBFFF8}
+.key{background:var(--keybg);border-left:4px solid var(--keyline);border-radius:4px;padding:8px 12px;margin-top:8px;font-size:14.5px;color:#816E52}
+.checks{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:16px 0;display:grid;gap:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.chk input{margin-top:6px;accent-color:var(--maroon)}
+.finish{text-align:center;margin:26px 0}
+.status{font-size:14px;font-weight:600;color:var(--brown);margin-bottom:10px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn.primary{background:var(--maroon);color:#fff}
+.btn.primary:disabled{background:#D4B7AB;border-color:#D4B7AB;color:#fff;cursor:not-allowed}
+.btn.primary:disabled:hover{background:#D4B7AB}
+.link{background:none;border:0;color:var(--brown);text-decoration:underline;cursor:pointer;font:inherit;font-size:13px;margin-top:14px}
+input.bad{border-color:#B3261E;background:#FFF1EF}
+.msg{display:none;margin:12px auto;padding:10px 14px;border-radius:6px;background:#EDF5E8;border:1px solid var(--ok);color:var(--ok);font-weight:600;max-width:600px}
+.msg.err{background:#FFF1EF;border-color:#B3261E;color:#8C1D18}
+footer{margin-top:34px;padding-top:10px;border-top:1px solid var(--rule);font-size:12px;letter-spacing:.04em;color:var(--maroon);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media (max-width:620px){.trow,.cer{grid-template-columns:1fr;gap:6px}h1{font-size:27px}}
+@media print{
+  body{background:#fff;font-size:12.5px}.bar,.finish,.btn,.msg{display:none!important}
+  .reading,.source,.visual,.tbl,.ask,.cer,.obj,.checks{break-inside:avoid}
+  textarea{border:1px solid #bbb;min-height:60px}
+}
+
+/* ---- paged layout ---- */
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1200px;margin:0 auto}
+.layout .wrap{max-width:900px;width:100%;padding:0 30px 60px}
+.side{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:26px 16px 30px 18px;background:#F4E4D6;border-right:1px solid var(--rule)}
+.side-head{padding-bottom:12px;margin-bottom:12px;border-bottom:3px solid #0F6B66}
+.side-title{font-size:18px;line-height:1.25;font-weight:800;color:var(--maroon);margin-top:2px}
+.toc,.toc ul{list-style:none;margin:0;padding:0}
+.toc>li{margin:0 0 10px}
+.toc-part{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:9px 10px;border-radius:7px;border:1px solid transparent;color:var(--ink);text-decoration:none}
+.toc-part:hover{background:var(--paper);border-color:var(--rule)}
+.toc-part .pn{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
+.toc-part .pt{grid-column:1/2;font-size:14.5px;font-weight:600;line-height:1.3}
+.toc-part .cnt{grid-row:1/3;grid-column:2;align-self:center;font-size:12px;font-weight:700;color:var(--brown);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:1px 8px;white-space:nowrap}
+.toc li.complete .cnt{background:var(--ok);border-color:var(--ok);color:#fff}
+.toc li.active>.toc-part{background:var(--maroon);border-color:var(--maroon)}
+.toc li.active>.toc-part .pn,.toc li.active>.toc-part .pt{color:#fff}
+.toc-sub{margin:4px 0 0 12px!important;border-left:2px solid var(--rule)}
+.toc-sub a{display:block;padding:4px 8px 4px 12px;font-size:13px;line-height:1.3;color:var(--brown);text-decoration:none;border-radius:0 5px 5px 0}
+.toc-sub a b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon)}
+.toc-sub a:hover{background:var(--paper)}
+.toc li.active .toc-sub{border-left-color:var(--maroon)}
+section.page{display:none;scroll-margin-top:200px}
+section.page.active{display:block}
+section.page>h2.part:first-child{margin-top:26px}
+.reading,.source,.visual{scroll-margin-top:64px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:34px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.pager a{flex:0 1 48%;display:block;padding:10px 14px;border:1px solid var(--maroon);border-radius:7px;background:var(--paper);color:var(--maroon);text-decoration:none;font-size:14px;font-weight:600;line-height:1.3}
+.pager a small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brown)}
+.pager a:hover{background:var(--maroon);color:#fff}
+.pager a:hover small{color:#fff}
+.pager a.next{margin-left:auto;text-align:right}
+@media (max-width:900px){
+  .layout{display:block}
+  .layout .wrap{padding:0 18px 60px}
+  .side{position:static;height:auto;overflow:visible;padding:14px 18px 10px;border-right:0;border-bottom:1px solid var(--rule)}
+  .side-head{display:none}
+  .toc{display:flex;flex-wrap:wrap;gap:8px}
+  .toc>li{margin:0;flex:1 1 150px}
+  .toc-part{height:100%;background:var(--paper);border-color:var(--rule)}
+  .toc-sub{display:none}
+}
+@media print{
+  .side,.pager{display:none!important}
+  .layout{display:block}
+  section.page{display:block!important}
+}
+/* ---- Interactive Reading design layer ----
+   Layout: sidebar of Parts + one Part per page; readings set like a book (serif),
+   student work set like a workbook (sans, tinted "Your turn" zones). */
+:root{
+  --accent2:#EAC896;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;
+  --sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --accent-ink:color-mix(in srgb,var(--accent2) 62%,var(--ink));
+  --tint:color-mix(in srgb,var(--accent2) 7%,var(--paper));
+  --tint-line:color-mix(in srgb,var(--accent2) 28%,var(--rule));
+  --soft:color-mix(in srgb,var(--maroon) 5%,var(--bg));
+  --shadow:0 1px 2px color-mix(in srgb,var(--ink) 6%,transparent),0 8px 24px -12px color-mix(in srgb,var(--ink) 22%,transparent);
+}
+body{font:17px/1.6 var(--sans);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+.cnt,#pct{font-variant-numeric:lining-nums tabular-nums}
+h1,h2,.side-title,.toc-part .pt,.pager a{font-family:var(--serif)}
+h1,h2{text-wrap:balance}
+
+/* hero */
+header.hero{padding:28px 0 0;border:0}
+.hero-band{position:relative;overflow:hidden;border-radius:16px;padding:34px 34px 30px;color:#fff;
+  background-color:var(--maroon);
+  background-image:linear-gradient(100deg,color-mix(in srgb,var(--maroon) 97%,transparent) 35%,color-mix(in srgb,var(--maroon) 72%,transparent)),var(--hero-img,none);
+  background-size:cover;background-position:center}
+.hero-band .eyebrow{color:color-mix(in srgb,#fff 82%,var(--maroon));font-size:13px;letter-spacing:.18em}
+.hero-band h1{color:#fff;font-size:clamp(32px,5vw,48px);font-weight:700;line-height:1.08;margin:.2em 0 .25em;max-width:15em}
+.hero-band .sub{color:color-mix(in srgb,#fff 88%,var(--maroon));font-size:16px;font-weight:500;margin:0;max-width:40em}
+.hero-num{position:absolute;right:22px;bottom:-34px;font:700 190px/1 var(--serif);color:#fff;opacity:.16;pointer-events:none;user-select:none}
+.meta{gap:14px;margin:18px 0 0;padding:18px 20px;background:var(--paper);border:1px solid var(--rule);border-radius:12px}
+.meta label{font-size:12px;letter-spacing:.1em}
+.meta input{border-radius:8px;padding:9px 11px;margin-top:5px}
+
+/* sticky progress bar */
+.bar{top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:10px 0}
+.track{height:8px;background:color-mix(in srgb,var(--rule) 55%,var(--paper))}
+.fill{background:var(--accent2)}
+.btn{border-radius:8px;font-family:var(--sans);font-size:14px}
+
+/* big question + how to work */
+.bigq{border:0;border-radius:14px;background:var(--tint);padding:20px 24px;margin:22px 0 14px}
+.bigq .eyebrow{color:var(--accent-ink)}
+.bigq>p:not(.how){font:500 22px/1.4 var(--serif);color:var(--ink);margin:.35em 0}
+.bigq .how{font-size:15px}
+.howto{border:1px dashed var(--line);border-radius:12px;background:transparent;font-size:15px;color:var(--brown);padding:12px 18px}
+
+/* part opener */
+.parthead{margin:30px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+section.page>.parthead:first-child{margin-top:26px}
+.pkicker{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink)}
+.pkicker span{color:var(--brown);opacity:.65;font-weight:700}
+h2.part{margin:.1em 0 0;padding:0;border:0;font-size:clamp(28px,4vw,36px);line-height:1.15;color:var(--maroon)}
+.obj{background:var(--soft);border:1px solid var(--rule);border-radius:12px;padding:14px 20px;font-size:15.5px}
+.eyebrow{font-size:12px}
+
+/* readings, sources, visuals: the "book" */
+.reading,.source,.visual{border:1px solid var(--rule);border-radius:14px;padding:24px 30px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.rtitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:12px;letter-spacing:0}
+.rtitle .rlabel{margin:0;font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--maroon);padding:6px 10px 5px;border-radius:999px;transform:translateY(-3px)}
+.source .rtitle .rlabel{background:var(--accent-ink)}
+.visual .rtitle .rlabel{background:transparent;color:var(--maroon);box-shadow:inset 0 0 0 1.5px var(--maroon)}
+.rtitle .rname{margin:0;font:700 24px/1.2 var(--serif);color:var(--ink)}
+.reading p{font:19px/1.68 var(--serif);max-width:68ch}
+.reading p.help{font:14.5px/1.5 var(--sans)}
+.reading p.cite{font:13px/1.5 var(--sans)}
+.reading p,.rname,blockquote,.intro,h1,h2,.bigq>p{font-variant-numeric:lining-nums}
+.intro{font:italic 17px/1.55 var(--serif);color:var(--brown)}
+blockquote{position:relative;margin:16px 0;padding:6px 6px 6px 50px;border:0;background:transparent;font:italic 21px/1.55 var(--serif);color:var(--ink)}
+blockquote::before{content:"\201C";position:absolute;left:0;top:-14px;font:700 76px/1 var(--serif);color:var(--accent2);opacity:.85}
+.help{border-radius:8px;font-size:14.5px;padding:8px 12px}
+.cite{font-size:13px;color:var(--line);color:color-mix(in srgb,var(--brown) 80%,var(--paper))}
+figure img{max-width:100%;border-radius:8px;box-shadow:var(--shadow);border-color:var(--rule)}
+
+/* student work: the "workbook" */
+.tintro{margin:28px 0 -8px;font-size:16px}
+.tintro::before,.ask::before{content:"Your turn";display:block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px}
+.tbl{border:1px solid var(--tint-line);border-radius:14px;background:var(--tint);box-shadow:none}
+.thead{background:transparent;color:var(--ink);border-bottom:1px solid var(--tint-line);font-size:15px;padding:12px 18px}
+.trow{padding:14px 18px;border-top:0}
+.trow+.trow{border-top:1px solid color-mix(in srgb,var(--tint-line) 60%,transparent)}
+.tl b{font-size:16px}
+.ask{background:var(--tint);border:1px solid var(--tint-line);border-radius:14px;padding:16px 20px}
+.ask>p{margin:0 0 10px}
+.cer{background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:14px 18px}
+.cl b{font:700 19px/1.2 var(--serif)}
+textarea{border-radius:10px;border-color:color-mix(in srgb,var(--line) 70%,var(--paper));background:#fff;font-size:16.5px;padding:10px 12px;transition:border-color .15s,box-shadow .15s}
+textarea:focus,input:focus{outline:none;border-color:var(--accent2);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent2) 22%,transparent)}
+textarea.done{border-color:color-mix(in srgb,var(--ok) 60%,var(--paper));background:#fff;box-shadow:inset 3px 0 0 var(--ok)}
+.checks{background:var(--tint);border:1px solid var(--tint-line);border-radius:14px;padding:16px 20px}
+.finish{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:22px 20px;box-shadow:var(--shadow)}
+.btn.primary{padding:8px 16px}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid color-mix(in srgb,var(--accent2) 55%,transparent);outline-offset:2px}
+
+/* sidebar polish */
+.side{background:var(--soft)}
+.side-head{border-bottom-color:var(--accent2)}
+.side-title{font-size:21px}
+.toc-part .pt{font-size:16px;font-weight:700}
+.pager a{font-size:16px}
+.pager a small{font-family:var(--sans)}
+
+@media (max-width:620px){
+  .hero-band{padding:24px 20px 22px;border-radius:12px}
+  .hero-num{font-size:130px;bottom:-22px;right:10px}
+  .reading,.source,.visual{padding:18px 18px 14px;border-radius:12px}
+  .reading p{font-size:18px}
+  .rtitle .rname{font-size:21px}
+  blockquote{padding-left:36px;font-size:19px}
+  blockquote::before{font-size:60px;top:-10px}
+}
+@media (prefers-reduced-motion:reduce){textarea{transition:none}html{scroll-behavior:auto}}
+@media print{
+  .hero-band{background:none!important;color:var(--ink);padding:0}
+  .hero-band h1,.hero-band .eyebrow,.hero-band .sub{color:var(--ink)}
+  .hero-num{display:none}
+  .reading,.source,.visual,.finish{box-shadow:none}
+}
+
+/* ---- glass + depth layer ----
+   A fixed wash of the chapter's colors sits behind everything; panels are frosted
+   glass over it. Reading text stays on a near-solid surface for legibility. */
+:root{
+  --glass:color-mix(in srgb,var(--paper) 62%,transparent);
+  --glass-strong:color-mix(in srgb,var(--paper) 86%,transparent);
+  --glass-tint:color-mix(in srgb,var(--tint) 66%,transparent);
+  --glass-edge:color-mix(in srgb,#fff 70%,transparent);
+  --glass-hi:inset 0 1px 0 color-mix(in srgb,#fff 85%,transparent),inset 0 -1px 0 color-mix(in srgb,var(--ink) 5%,transparent);
+  --depth:0 1px 1px color-mix(in srgb,var(--ink) 5%,transparent),0 3px 6px -2px color-mix(in srgb,var(--ink) 8%,transparent),0 18px 40px -16px color-mix(in srgb,var(--ink) 30%,transparent);
+  --depth-up:0 2px 2px color-mix(in srgb,var(--ink) 6%,transparent),0 8px 14px -4px color-mix(in srgb,var(--ink) 12%,transparent),0 28px 56px -18px color-mix(in srgb,var(--ink) 38%,transparent);
+}
+body{background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(42vmax 42vmax at 8% 6%,color-mix(in srgb,var(--maroon) 30%,transparent),transparent 70%),
+    radial-gradient(38vmax 38vmax at 96% 22%,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 70%),
+    radial-gradient(46vmax 40vmax at 70% 104%,color-mix(in srgb,var(--maroon) 20%,transparent),transparent 70%),
+    radial-gradient(30vmax 30vmax at 20% 88%,color-mix(in srgb,var(--accent2) 16%,transparent),transparent 70%)}
+.glassy,.side,.bar,.meta,.reading,.source,.visual,.obj,.howto,.tbl,.ask,.cer,.checks,.finish,.pager a,.bigq{
+  border:1px solid var(--glass-edge)!important}
+.side{background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-width:0 1px 0 0!important;box-shadow:var(--glass-hi)}
+.bar{background:color-mix(in srgb,var(--bg) 55%,transparent);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-width:0 0 1px!important;border-radius:0 0 14px 14px;padding-inline:14px;margin-inline:-14px}
+.meta,.obj,.howto,.checks,.finish{background:var(--glass);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.howto{border-style:solid!important}
+.bigq{background:var(--glass-tint);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.reading,.source,.visual{background:var(--glass-strong);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);box-shadow:var(--glass-hi),var(--depth)}
+.tbl,.ask,.cer{background:var(--glass-tint);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.thead{border-bottom-color:var(--glass-edge)}
+.trow+.trow{border-top-color:var(--glass-edge)}
+/* answer boxes sit "pressed into" the glass */
+textarea,.meta input{background:color-mix(in srgb,#fff 82%,transparent);border-color:color-mix(in srgb,var(--line) 45%,transparent);box-shadow:inset 0 2px 4px color-mix(in srgb,var(--ink) 10%,transparent),inset 0 0 0 1px color-mix(in srgb,#fff 50%,transparent)}
+.meta input[readonly]{background:color-mix(in srgb,var(--rule) 45%,transparent)}
+textarea:focus,.meta input:focus{background:#fff;box-shadow:inset 0 2px 4px color-mix(in srgb,var(--ink) 8%,transparent),0 0 0 3px color-mix(in srgb,var(--accent2) 25%,transparent)}
+textarea.done{background:color-mix(in srgb,#fff 90%,transparent);box-shadow:inset 3px 0 0 var(--ok),inset 0 2px 4px color-mix(in srgb,var(--ink) 8%,transparent)}
+/* raised, tactile controls */
+.toc-part,.pager a,.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.toc-part:hover{background:var(--glass-strong);border-color:var(--glass-edge);box-shadow:var(--glass-hi),var(--depth);transform:translateY(-1px)}
+.toc li.active>.toc-part{background:linear-gradient(180deg,color-mix(in srgb,var(--maroon) 88%,#fff),var(--maroon));box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 10px 22px -10px color-mix(in srgb,var(--maroon) 80%,transparent);transform:translateY(-1px)}
+.toc-part .cnt{background:var(--glass-strong);border-color:var(--glass-edge);box-shadow:var(--glass-hi)}
+.pager a{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--glass-hi),var(--depth)}
+.pager a:hover{transform:translateY(-3px);box-shadow:var(--glass-hi),var(--depth-up)}
+.btn{background:var(--glass-strong);box-shadow:var(--glass-hi),0 2px 6px -2px color-mix(in srgb,var(--ink) 20%,transparent)}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(180deg,color-mix(in srgb,var(--maroon) 85%,#fff),var(--maroon));box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 8px 18px -8px color-mix(in srgb,var(--maroon) 85%,transparent)}
+.btn:active{transform:translateY(1px)}
+.rtitle .rlabel{box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 3px 8px -3px color-mix(in srgb,var(--ink) 45%,transparent)}
+.visual .rtitle .rlabel{box-shadow:inset 0 0 0 1.5px var(--maroon)}
+.fill{background:linear-gradient(90deg,color-mix(in srgb,var(--accent2) 70%,#fff),var(--accent2));box-shadow:0 0 12px color-mix(in srgb,var(--accent2) 55%,transparent)}
+.track{box-shadow:inset 0 1px 2px color-mix(in srgb,var(--ink) 15%,transparent)}
+/* 3D title band: tilts toward the pointer, with a moving sheen */
+.hero-stage{perspective:1100px}
+.hero-band{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 30%,transparent),0 2px 4px color-mix(in srgb,var(--ink) 10%,transparent),0 30px 60px -24px color-mix(in srgb,var(--maroon) 75%,transparent);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.hero-band::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(600px circle at var(--mx,70%) var(--my,0%),color-mix(in srgb,#fff 22%,transparent),transparent 45%)}
+.hero-band>*{transform:translateZ(36px)}
+.hero-band .hero-num{transform:translateZ(14px);opacity:.2;text-shadow:0 1px 0 color-mix(in srgb,#fff 40%,transparent),0 18px 30px color-mix(in srgb,#000 35%,transparent)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  :root{--glass:color-mix(in srgb,var(--paper) 94%,transparent);--glass-tint:var(--tint)}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-band{transform:none!important;transition:none}
+  .toc-part,.pager a,.btn{transition:none}
+  .pager a:hover,.toc-part:hover,.btn:hover{transform:none}
+}
+@media (max-width:900px){.side{border-width:0 0 1px!important}.bar{margin-inline:0;border-radius:0}}
+@media print{
+  body::before{display:none}
+  .side,.bar,.meta,.reading,.source,.visual,.obj,.howto,.tbl,.ask,.cer,.checks,.finish,.bigq{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#fff!important;box-shadow:none!important;border-color:#ccc!important}
+  .hero-band{transform:none!important;box-shadow:none}
+  .hero-band::after{display:none}
+}
+.msg,.status{overflow-wrap:anywhere}
+
+/* ---- teacher answer key ---- */
+.key{border:0;border-left:4px solid var(--keyline);border-radius:8px;background:color-mix(in srgb,var(--keybg) 85%,transparent);color:var(--ink);font:15px/1.5 var(--sans);padding:9px 13px;margin-top:8px}
+.key b{color:var(--accent-ink);letter-spacing:.06em}
+.key-mode .cnt,.key-mode #pct,.key-mode .track{display:none}
+.key-mode .hero-band .eyebrow{color:#fff}
+.cl span{display:block;line-height:1.4;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="side" aria-label="Sections">
+<div class="side-head"><div class="eyebrow">UNIT EXAM STUDY GUIDE 2</div><div class="side-title">An Expanding Nation</div></div>
+<ol class="toc">
+<li><a class="toc-part" href="#part-1"><span class="pn">Part 1</span><span class="pt">Lesson 4 · The Market Revolution and Sectional Change (1793–1854 · Textbook Chapters 8 and 9)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-2"><span class="pn">Part 2</span><span class="pt">Lesson 5 · Jacksonian Democracy and the Limits of White Male Citizenship (1828–1840 · Textbook Chapter 10)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms-2"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know-2"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-3"><span class="pn">Part 3</span><span class="pt">Lesson 6 · Slavery and Reform in an Expanding Republic (1790–1860 · Textbook Chapters 11 and 12)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms-3"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know-3"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-4"><span class="pn">Part 4</span><span class="pt">Timeline and Historians’ Arguments</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#timeline"><b>Timeline</b>1793–1860</a></li><li><a href="#historians"><b>Historians</b>Arguments to recognize</a></li></ul></li>
+<li><a class="toc-part" href="#part-5"><span class="pn">Part 5</span><span class="pt">Practice Stimulus Sets</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#practice-1-3"><b>Practice 1–3</b>The Missouri Enabling Act</a></li><li><a href="#practice-4-6"><b>Practice 4–6</b>John R. Cooke on Suffrage</a></li><li><a href="#practice-7-9"><b>Practice 7–9</b>Richard Furman on Slavery</a></li></ul></li>
+<li><a class="toc-part" href="#part-6"><span class="pn">Part 6</span><span class="pt">Short Essay Prep</span><span class="cnt"></span></a></li>
+</ol>
+</nav>
+<div class="wrap">
+<div class="bar"><div class="row"><span id="pct">0 of 0 answered</span><div class="track"><div class="fill" id="fill"></div></div><button class="btn" onclick="window.print()">Print</button></div></div>
+
+<section class="page" id="part-1" aria-label="Part 1">
+<header class="hero">
+  <div class="hero-stage"><div class="hero-band"><div class="eyebrow">UNIT EXAM STUDY GUIDE 2</div>
+  <h1>An Expanding Nation</h1>
+  <p class="sub">1793–1860 | Lessons 4–6</p></div></div>
+  <div class="meta">
+    <label>FIRST NAME *<input id="f_first" type="text" autocomplete="given-name"></label>
+    <label>LAST NAME *<input id="f_last" type="text" autocomplete="family-name"></label>
+    <label>PERIOD *<input id="f_period" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 3"></label>
+    <label>DATE (fills in when you finish)<input id="f_date" type="text" readonly tabindex="-1" placeholder="Automatic"></label>
+  </div>
+</header>
+
+<div class="bigq"><div class="eyebrow">GET READY</div><p>Be ready to explain the key terms, sources, and arguments of Lessons 4–6, and to defend a claim with evidence and a Counter-Argument.</p></div>
+<div class="howto"><b>How to work:</b> Study each Lesson Part: read the Big idea, Key Terms, and Sources to Know, then write your Claim, Evidence, and Counter-Argument for every Focus Question. Finish with the timeline, the practice sets, and your essay plans. Your work saves on this device as you type. Use <b>Save Progress</b> at the bottom of the last Part to download a backup file, and <b>Load Progress</b> to continue later. Enter your first name, last name, and period; the date fills in by itself when you finish. The <b>Finished</b> button unlocks only when every box, every practice question, and all three required fields are done.</div>
+
+<header class="parthead"><div class="pkicker">Part 1 <span>of 6</span></div><h2 class="part">Lesson 4 · The Market Revolution and Sectional Change (1793–1854 · Textbook Chapters 8 and 9)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> New transportation (canals, steamboats, railroads), communications (the telegraph and the penny press), and industry (the cotton gin and the Lowell mills) created a national market economy, and a new nationalism after the War of 1812 backed it with a national bank, a protective tariff, internal improvements, and Supreme Court rulings. Yet the same changes tied the North, South, and West to different economies, so each policy won support in some regions and anger in others, and the Panic of 1819, the Missouri Compromise, and the election of 1824 showed sectional loyalties surviving.</p></div>
+<section class="reading" id="key-terms"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>market economy</b> — An economy in which farms and factories make goods to sell for cash in distant markets, not mainly for their own use; it produced boom-and-bust cycles.</p><p><b>steamboats</b> — Steam-powered boats (Fulton and Livingston&rsquo;s <i>Clermont</i>, 1807) that made two-way travel possible on western rivers.</p><p><b>Erie Canal (1825)</b> — A 363-mile canal from Albany to Buffalo that cut freight costs from $100 to $5 a ton and paid for itself in seven years.</p><p><b>railroads</b> — Faster, cheaper, year-round carriers; track grew from 23 miles (1830) to 30,626 miles (1860) and replaced canals.</p><p><b>telegraph system</b> — Samuel Morse&rsquo;s system for sending messages instantly; first intercity message (1844), continent-wide by 1861.</p><p><b>Industrial Revolution</b> — The shift from handmade goods to mass production in mills and factories using water, coal, and steam power.</p><p><b>cotton gin</b> — Eli Whitney&rsquo;s machine (1793) that was fifty times more productive than hand labor and made cotton a global industry led by the South.</p><p><b>Lowell system</b> — The mill-town plan begun in 1822 in which young women lived in supervised boardinghouses; wage cuts and speedups led to strikes.</p><p><b>nativists</b> — Native-born Americans, often Protestants, who resented Irish and German Catholic immigrants; the Know-Nothings wanted citizenship delayed from five years to twenty-one.</p><p><b>National Trades&rsquo; Union</b> — A national association of citywide trade unions formed in 1834; it dissolved in the depression of the late 1830s.</p><p><b>Second Bank of the United States</b> — The national bank chartered in 1816 (twenty-year charter) to support a stable national currency.</p><p><b>internal improvements</b> — Federally funded roads, bridges, canals, and harbors; Madison vetoed a funding bill in 1817 on constitutional grounds.</p><p><b>McCulloch v. Maryland (1819)</b> — Marshall&rsquo;s unanimous ruling that Congress could charter the Bank (implied powers) and that states could not tax it.</p><p><b>American System</b> — Henry Clay&rsquo;s plan: a protective tariff, a strong national bank, and federal internal improvements to tie the regions together.</p><p><b>Panic of 1819</b> — A financial crisis and depression of about three years, set off by falling cotton prices and worsened by reckless lending.</p><p><b>Missouri Compromise (1820)</b> — Missouri admitted as a slave state and Maine as a free state; slavery barred north of 36°30&prime; in the rest of the Louisiana Purchase.</p><p><b>Monroe Doctrine (1823)</b> — Monroe&rsquo;s message closing the Americas to new European colonization and promising no U.S. role in European affairs; it had no standing in international law.</p><p><b>&ldquo;corrupt bargain&rdquo;</b> — Jackson&rsquo;s charge that Clay gave the House election of 1824 to John Quincy Adams in exchange for the office of secretary of state.</p></section>
+<section class="reading" id="sources-to-know"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Cadwallader Colden, Memoir on the New York Canals (1825)</b> — New York, not the federal government, financed the Erie Canal; celebratory account that leaves out laborers.</p><p><b>South Street aquatint (1834) and the first telegraph message (1844)</b> — A busy port and an instant message: a faster, more connected market economy.</p><p><b>Hezekiah Niles, &ldquo;Great National Interests&rdquo; (1826)</b> — Booster of canals and manufacturing; counts up the wealth and jobs created.</p><p><b>Lowell Female Labor Reform Association, <i>Factory Tracts</i> and 1845 report</b> — Mill women protest long hours and &ldquo;cotton lords&rdquo; and claim equal rights.</p><p><b><i>McCulloch v. Maryland</i> (1819)</b> — Implied powers; &ldquo;the power to tax involves the power to destroy.&rdquo;</p><p><b>Missouri Enabling Act (1820)</b> — Missouri may form a state; slavery barred north of 36°30&prime; with a fugitive-labor proviso.</p><p><b>Jefferson to Monroe (Oct. 1823); Adams diary (Nov. 1823)</b> — Private advice behind the Monroe Doctrine; hemisphere separate from Europe.</p><p><b>James Monroe, Seventh Annual Message (1823)</b> — No new colonization; U.S. will not interfere with existing colonies or in Europe&rsquo;s wars.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> How did changes in transportation and communications alter the economic landscape during the first half of the nineteenth century? Write a Claim, Evidence, and a Counter-Argument. Think about: Erie Canal costs and times; railroad mileage, 1830–1860; telegraph and penny press; who paid.</p><textarea id="q1" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> How did industrial development impact the way people worked and lived? Write a Claim, Evidence, and a Counter-Argument. Think about: cotton gin and Lowell system; growth of cities and mill towns; leisure and popular culture.</p><textarea id="q2" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> How did the expanding capitalist &ldquo;market economy&rdquo; impact the lives of workers, professionals, and women? Write a Claim, Evidence, and a Counter-Argument. Think about: National Trades&rsquo; Union and <i>Commonwealth v. Hunt</i>; immigrants and nativists; new professions and women&rsquo;s limits.</p><textarea id="q3" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> How did the new spirit of nationalism that emerged after the War of 1812 affect economic policies and judicial decisions? Write a Claim, Evidence, and a Counter-Argument. Think about: Second Bank, Tariff of 1816, internal improvements; <i>McCulloch</i>, <i>Gibbons</i>, <i>Dartmouth College</i>; implied powers and federal supremacy.</p><textarea id="q4" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> How did Henry Clay&rsquo;s American System fuel the rise of sectional conflict? Write a Claim, Evidence, and a Counter-Argument. Think about: three parts of the plan and who gained; Panic of 1819; Missouri Compromise and the election of 1824.</p><textarea id="q5" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 6.</b> How were the federal government&rsquo;s diplomatic accomplishments during James Monroe&rsquo;s presidency reflected in the policies expressed in the Monroe Doctrine? Write a Claim, Evidence, and a Counter-Argument. Think about: Rush-Bagot, Convention of 1818, Transcontinental Treaty; Jackson in Florida; what the Doctrine said and why it lacked legal standing.</p><textarea id="q6" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="next" href="#part-2"><small>Next &rarr;</small>Part 2 · Lesson 5 · Jacksonian Democracy and the Limits of White Male Citizenship (1828–1840 · Textbook Chapter 10)</a></nav>
+</section>
+<section class="page" id="part-2" aria-label="Part 2">
+<header class="parthead"><div class="pkicker">Part 2 <span>of 6</span></div><h2 class="part">Lesson 5 · Jacksonian Democracy and the Limits of White Male Citizenship (1828–1840 · Textbook Chapter 10)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> Jackson&rsquo;s era widened politics for White men through mass campaigns, party conventions, and the spoils system, while women, Black Americans, and Indigenous nations were shut out. Jackson enlarged presidential power in the Bank War, defended the Union against nullification, and carried out Indian removal, and the destruction of the Bank, the Distribution Act, and the Specie Circular helped bring on the Panic of 1837, the rise of the Whigs, and a two-party system.</p></div>
+<section class="reading" id="key-terms-2"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>Bank War</b> — The early-1830s fight between Jackson and Nicholas Biddle over renewing the Second Bank&rsquo;s charter; Jackson vetoed the recharter in 1832.</p><p><b>Tariff of Abominations</b> — The Tariff of 1828, which helped New England manufacturers but hurt cotton growers by cutting British demand and raising prices.</p><p><b>nullification</b> — Calhoun&rsquo;s theory that a state could nullify (veto) a federal law it judged unconstitutional.</p><p><b>Force Bill (1833)</b> — Law passed March 1, 1833, with Clay&rsquo;s compromise tariff, authorizing the president to use the army to enforce federal law in South Carolina.</p><p><b>Indian Removal Act (1830)</b> — Law that let Jackson negotiate exchanges of land and, in practice, forced nearly 100,000 Indigenous people in the East and South to move west.</p><p><b>Trail of Tears (1838–1839)</b> — The 800-mile forced march of about 17,000 Cherokee under military guard to Indian Territory; thousands died.</p><p><b>Distribution Act (1836)</b> — Law requiring the government to deposit surplus revenue in eighty-one state banks, straining the banks and the supply of gold and silver.</p><p><b>Whig Party</b> — The party formed in 1834 against Jackson and the Democrats; it favored internal improvements, a national bank, and high tariffs.</p><p><b>two-party system</b> — National politics dominated by two major parties, here the Democrats and Whigs, for about twenty years from the 1830s.</p><p><b>Panic of 1837</b> — Financial crisis that began May 10, 1837, when New York banks stopped converting paper money into coin; it became a seven-year depression.</p><p><b>Independent Treasury Act</b> — The July 4, 1840, law (backed by Van Buren) moving federal funds into the government&rsquo;s own vaults and requiring gold or silver for federal business.</p></section>
+<section class="reading" id="sources-to-know-2"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>John R. Cooke on Suffrage (1829)</b> — Virginia convention; all men equally free by nature, but women placed under men&rsquo;s control.</p><p><b>Memorial of the Cherokee Legislature (1830)</b> — The Cherokee claim self-government as a nation against Georgia.</p><p><b>Jackson, Second Annual Message (1830)</b> — Defends removal as &ldquo;generous&rdquo; and as protection from the states.</p><p><b>Jackson&rsquo;s Bank Veto (1832)</b> — Attacks the Bank as an unconstitutional monopoly favoring the rich.</p><p><b>Jackson&rsquo;s Proclamation on Nullification (1832)</b> — Federal laws are supreme; nullification would mean &ldquo;disunion by armed force.&rdquo;</p><p><b>&ldquo;King Andrew the First&rdquo; (1833)</b> — Whig cartoon showing Jackson as a monarch with the veto.</p><p><b>Webster-Hayne debate; Ross and Jackson letters (1835)</b> — &ldquo;Rope of sand&rdquo;; two views of the Cherokee future.</p><p><b>Van Buren, Special Session Message (1837)</b> — Blames the panic on speculation and excess credit.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> How did democracy expand and contract in this new political era? Write a Claim, Evidence, and a Counter-Argument. Think about: more White men voting; conventions, spoils system; who stayed excluded; what Jacksonians meant by &ldquo;the people&rdquo;.</p><textarea id="q7" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> How did Jackson respond to the nullification crisis? Write a Claim, Evidence, and a Counter-Argument. Think about: Tariffs of 1828 and 1832; Calhoun; Webster-Hayne debate; the Proclamation; Force Bill and Clay&rsquo;s compromise.</p><textarea id="q8" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> What was Jackson&rsquo;s legacy regarding the status of Indigenous people in American society? Write a Claim, Evidence, and a Counter-Argument. Think about: Indian Removal Act and Georgia laws; Cherokee courts: <i>Worcester v. Georgia</i>; Treaty of New Echota and the Trail of Tears.</p><textarea id="q9" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> What brought about the economic depression of the late 1830s and the emergence of the Whig Party? Write a Claim, Evidence, and a Counter-Argument. Think about: Bank War, pet banks, Distribution Act, Specie Circular; Panic of 1837 and Independent Treasury; Whig coalition; &ldquo;log cabin and hard cider&rdquo; (1840).</p><textarea id="q10" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> What were the strengths and weaknesses of Jackson&rsquo;s presidency? Write a Claim, Evidence, and a Counter-Argument. Think about: Union saved; debt paid; common man; presidential power; White men only; Bank, nullification, removal as evidence.</p><textarea id="q11" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-1"><small>&larr; Previous</small>Part 1 · Lesson 4 · The Market Revolution and Sectional Change (1793–1854 · Textbook Chapters 8 and 9)</a><a class="next" href="#part-3"><small>Next &rarr;</small>Part 3 · Lesson 6 · Slavery and Reform in an Expanding Republic (1790–1860 · Textbook Chapters 11 and 12)</a></nav>
+</section>
+<section class="page" id="part-3" aria-label="Part 3">
+<header class="parthead"><div class="pkicker">Part 3 <span>of 6</span></div><h2 class="part">Lesson 6 · Slavery and Reform in an Expanding Republic (1790–1860 · Textbook Chapters 11 and 12)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> Cotton and the domestic slave trade built a Southern society based on racial capitalism, with a small planter elite on top, plain White folk who supported slavery for status and racial reasons, and enslaved families and communities who built culture and resisted through religion, flight, and rebellion. The same expanding republic produced religious revivals and reform movements (temperance, schools, utopian communities) that gave rise to abolitionism and women&rsquo;s rights, which challenged a nation founded on liberty and equality.</p></div>
+<section class="reading" id="key-terms-3"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>cotton kingdom</b> — The slave-based cotton region that by 1860 stretched from the Carolinas and Georgia through the Alabama&ndash;Mississippi black belt and Louisiana to Texas.</p><p><b>planters</b> — Enslavers of twenty or more people; only about 1 in 30 White Southerners, but they dominated Southern life.</p><p><b>plain White folk</b> — The most numerous White Southerners, small farmers who supported slavery for economic and racial reasons.</p><p><b>field hands</b> — The vast majority of enslaved people, who worked in gangs from sunrise to sunset under a driver or overseer.</p><p><b>spirituals</b> — Sacred folk songs of enslaved people, such as &ldquo;Go Down, Moses,&rdquo; expressing longing for freedom.</p><p><b>Nat Turner&rsquo;s Rebellion (1831)</b> — Revolt in Southampton County, Virginia; fifty-seven Whites killed and nearly 200 enslaved people killed in response; harsher restrictions followed.</p><p><b>Second Great Awakening</b> — A wave of revivals from about 1800 teaching that salvation was open to anyone who repents.</p><p><b>frontier revivals</b> — Camp meetings such as Cane Ridge (1801), which drew as many as 20,000 people.</p><p><b>Mormon Church</b> — Founded by Joseph Smith Jr. in the burned-over district of New York; persecuted, it moved west under Brigham Young to Utah (1846&ndash;1847).</p><p><b>transcendentalism</b> — New England movement of Emerson, Thoreau, and Fuller promoting individualism and personal spirituality.</p><p><b>temperance</b> — Reform movement to reduce drinking; pledges of &ldquo;total abstinence&rdquo; gave us the word teetotaler.</p><p><b>public schools</b> — Free, tax-supported schools promoted by Horace Mann as &ldquo;the great equalizer&rdquo;; most Northern states adopted them by the 1840s.</p><p><b>utopian communities</b> — Experimental communities (Shakers, Oneida, Nashoba, New Harmony); more than 100 were founded and few survived.</p><p><b>Underground Railroad</b> — Network of safe houses and conductors, such as William Still and Harriet Tubman, that helped freedom seekers escape north.</p><p><b>American Colonization Society (ACS)</b> — Founded 1816 to send free Black Americans to Africa; settled Liberia (from 1820) but resettled only about 13,000 by 1860; most Black leaders rejected it.</p><p><b>abolitionism</b> — The movement for immediate emancipation that replaced gradualism in the 1830s, led by Garrison, the American Anti-Slavery Society, and Black activists.</p><p><b>cult of domesticity</b> — The idea, promoted by Catharine Beecher, that women belonged in a separate sphere managing home and children.</p><p><b>Seneca Falls Convention (1848)</b> — First major women&rsquo;s rights convention; its Declaration of Sentiments said &ldquo;all men and women are created equal&rdquo; and demanded the vote.</p></section>
+<section class="reading" id="sources-to-know-3"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Richard McNemar, <i>The Kentucky Revival</i> (1807)</b> — Camp meetings and emotional conversion; revivals fed later reform.</p><p><b>David Walker&rsquo;s <i>Appeal</i> (1829&ndash;1830)</b> — Black abolitionist rejects colonization: &ldquo;This country is as much ours as it is the whites.&rdquo;</p><p><b>Manifest of the Brig <i>Uncas</i> (1833)</b> — Domestic slave trade as a legal commercial business.</p><p><b>Richard Furman, <i>Exposition of the Views of the Baptists</i> (1822)</b> — Religious defense of slavery in the year of the Vesey plot.</p><p><b>Frederick Douglass, <i>Narrative</i> (1845)</b> — Learning to read as resistance.</p><p><b>Declaration of Sentiments (1848)</b> — Rewrites the Declaration of Independence for women.</p><p><b>J. D. B. De Bow (1860)</b> — Appeals to non-slaveholders to defend slavery.</p><p><b>Fitzhugh, Jacobs, and Ivy (1854, 1861, 1937)</b> — A defender, an escapee, and a WPA interview on the realities of slavery.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> How did racial capitalism contribute to inequalities in the South? Write a Claim, Evidence, and a Counter-Argument. Think about: Northern banks, shippers, and mills; wealth measured in enslaved people; poor Whites&rsquo; racial status.</p><textarea id="q12" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> What role did cotton production and slavery play in the South&rsquo;s economic and social development? Write a Claim, Evidence, and a Counter-Argument. Think about: cotton gin, 4 million bales; domestic slave trade and the Old Southwest; dependence on British demand.</p><textarea id="q13" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> Why did most White southerners&mdash;enslavers as well as those who did not have the means to own slaves&mdash;support the expansion of slavery? Write a Claim, Evidence, and a Counter-Argument. Think about: planters&rsquo; power; plain White folk and poor Whites; fear of competition and racial status.</p><textarea id="q14" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> How did enslaved people resist the conditions they were forced to endure? Write a Claim, Evidence, and a Counter-Argument. Think about: family, religion, spirituals; running away, maroon communities; rebellions and White reactions.</p><textarea id="q15" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> Why did major social reform movements emerge in the early nineteenth century? How did they influence American society and politics? Write a Claim, Evidence, and a Counter-Argument. Think about: Second Great Awakening and Finney; temperance, schools, asylums; utopian communities and conservative reform.</p><textarea id="q16" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 6.</b> How and why did the anti-slavery movement evolve in the first half of the nineteenth century? How did it affect the cause of women&rsquo;s rights? Write a Claim, Evidence, and a Counter-Argument. Think about: colonization to immediate abolition; Black leaders: Walker, Douglass, Truth; Seneca Falls and Black women&rsquo;s concerns.</p><textarea id="q17" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-2"><small>&larr; Previous</small>Part 2 · Lesson 5 · Jacksonian Democracy and the Limits of White Male Citizenship (1828–1840 · Textbook Chapter 10)</a><a class="next" href="#part-4"><small>Next &rarr;</small>Part 4 · Timeline and Historians’ Arguments</a></nav>
+</section>
+<section class="page" id="part-4" aria-label="Part 4">
+<header class="parthead"><div class="pkicker">Part 4 <span>of 6</span></div><h2 class="part">Timeline and Historians’ Arguments</h2></header>
+<section class="reading" id="timeline"><div class="rtitle"><span class="rlabel">Timeline</span><span class="rname">1793–1860</span></div><p><b>1793</b> — Whitney completes the cotton gin</p><p><b>1801</b> — Cane Ridge revival, Kentucky</p><p><b>1807</b> — Fulton and Livingston&rsquo;s <i>Clermont</i></p><p><b>1816</b> — Second Bank chartered; Tariff of 1816; ACS founded</p><p><b>1817</b> — Madison vetoes internal improvements bill</p><p><b>1819</b> — <i>McCulloch v. Maryland</i>; Panic of 1819</p><p><b>1820</b> — Missouri Compromise</p><p><b>1822</b> — Lowell mills open; Denmark Vesey plot</p><p><b>1823</b> — Monroe Doctrine</p><p><b>1824</b> — Election thrown to the House</p><p><b>1825</b> — Erie Canal completed; Adams elected</p><p><b>1828</b> — Tariff of Abominations; Jackson elected</p><p><b>1830</b> — Indian Removal Act; Book of Mormon</p><p><b>1831</b> — <i>The Liberator</i>; Nat Turner&rsquo;s Rebellion</p><p><b>1832</b> — Bank veto; SC nullification ordinance; <i>Worcester v. Georgia</i></p><p><b>1833</b> — Force Bill and compromise tariff; Am. Anti-Slavery Society</p><p><b>1834</b> — National Trades&rsquo; Union; Whig Party forms</p><p><b>1835</b> — Treaty of New Echota</p><p><b>1836</b> — Distribution Act; Specie Circular; Lowell strike</p><p><b>1837</b> — Panic of 1837</p><p><b>1838–39</b> — Trail of Tears</p><p><b>1840</b> — Independent Treasury Act; Harrison elected</p><p><b>1842</b> — <i>Commonwealth v. Hunt</i>; Beecher&rsquo;s <i>Treatise</i></p><p><b>1843</b> — Dix&rsquo;s report on asylums</p><p><b>1844</b> — First telegraph message</p><p><b>1845</b> — Irish potato famine begins; Douglass&rsquo;s <i>Narrative</i></p><p><b>1846–47</b> — Mormons settle Great Salt Lake</p><p><b>1848</b> — Seneca Falls Convention</p><p><b>1849</b> — Blackwell earns medical degree; Thoreau, &ldquo;Civil Disobedience&rdquo;</p><p><b>1860</b> — 4 million enslaved; 30,626 miles of railroad track</p></section>
+<section class="reading" id="historians"><div class="rtitle"><span class="rlabel">Historians</span><span class="rname">Arguments to recognize</span></div><p><b>Arthur Schlesinger Jr. (1945); Charles Sellers</b> — The Jackson era was a class conflict in which farmers and workers fought eastern business interests; Sellers popularized the &ldquo;market revolution.&rdquo;</p><p><b>Richard Hofstadter; Bray Hammond (1957)</b> — Many Jacksonians were ambitious businessmen who wanted fewer limits on making money, so the era was about opportunity.</p><p><b>Richard McCormick; Lee Benson</b> — Voters cared less about class than about party loyalty, region, ethnicity, and religion.</p><p><b>Dexter Perkins (1930s)</b> — The Monroe Doctrine defended republican government against the Holy Alliance.</p><p><b>William Appleman Williams (1958); Walter LaFeber (1993)</b> — The Doctrine kept the United States free to act on its own: a public version of Jefferson&rsquo;s wish for &ldquo;a hemisphere to itself.&rdquo;</p><p><b>Mark Gilderhus (2006)</b> — The Doctrine treated the United States as the &ldquo;parent&rdquo; or protector of the new nations.</p><p><b>Oscar Handlin, Theda Perdue, Anthony Wallace</b> — Removal was driven by Jackson&rsquo;s hostility and White racism.</p><p><b>Robert Remini; Francis Paul Prucha</b> — Jackson sincerely believed removal would protect Native people from the states and destruction.</p><p><b>Alfred A. Cave</b> — The Removal Act did not authorize force, and broken treaties show an abuse of power.</p><p><b>Ulrich B. Phillips (1918)</b> — Slavery was a mild, paternal system.</p><p><b>Kenneth Stampp (1956); Stanley Elkins</b> — Slavery was a harsh system of violence and control; Elkins called it a &ldquo;total institution.&rdquo;</p><p><b>Eugene Genovese; Herbert Gutman (1970s)</b> — Enslaved people built families, religion, and communities and resisted.</p><p><b>Catherine Clinton (1984)</b> — Women used the domestic role as a base to extend female concerns into public life.</p><p><b>Nancy Hewitt (1985)</b> — Race and class divided women; there was no single women&rsquo;s culture.</p></section>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-3"><small>&larr; Previous</small>Part 3 · Lesson 6 · Slavery and Reform in an Expanding Republic (1790–1860 · Textbook Chapters 11 and 12)</a><a class="next" href="#part-5"><small>Next &rarr;</small>Part 5 · Practice Stimulus Sets</a></nav>
+</section>
+<section class="page" id="part-5" aria-label="Part 5">
+<header class="parthead"><div class="pkicker">Part 5 <span>of 6</span></div><h2 class="part">Practice Stimulus Sets</h2></header>
+<section class="source" id="practice-1-3"><div class="rtitle"><span class="rlabel">Practice 1–3</span><span class="rname">The Missouri Enabling Act</span></div><p class="intro">Primary Source. Source the stimulus first (who, when, why), then answer.</p><blockquote>An Act to authorize the people of the Missouri territory to form a constitution and state government . . . and to prohibit slavery in certain territories. . . . SEC. 8. That in all that territory ceded by France to the United States, under the name of Louisiana, which lies north of thirty-six degrees and thirty minutes north latitude, not included within the limits of the state contemplated by this act, slavery and involuntary servitude . . . shall be . . . forever prohibited: <i>Provided always</i>, That any person escaping into the same, from whom labour or service is lawfully claimed . . . may be lawfully reclaimed.<br><i>— U.S. Congress, Missouri Enabling Act, March 6, 1820</i></blockquote><p class="cite">Source: Lesson Source Set 4 (S9.33); omissions marked.</p></section>
+<div class="mcq"><p class="stem">1. What did the law do?</p><label class="opt"><input type="radio" name="r_q18" value="A" data-t="It banned slavery in every state and territory west of the Mississippi River."> <span><b>A.</b> It banned slavery in every state and territory west of the Mississippi River.</span></label><label class="opt"><input type="radio" name="r_q18" value="B" data-t="It allowed Missouri to form a state government while barring slavery from most of the remaining Louisiana Purchase north of 36°30&amp;prime;."> <span><b>B.</b> It allowed Missouri to form a state government while barring slavery from most of the remaining Louisiana Purchase north of 36°30&prime;.</span></label><label class="opt"><input type="radio" name="r_q18" value="C" data-t="It required Missouri to abolish slavery within ten years."> <span><b>C.</b> It required Missouri to abolish slavery within ten years.</span></label><label class="opt"><input type="radio" name="r_q18" value="D" data-t="It admitted Maine and Missouri as free states."> <span><b>D.</b> It admitted Maine and Missouri as free states.</span></label><textarea id="q18" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">2. How did the proviso about people &ldquo;escaping into&rdquo; the territory limit the meaning of a free territory?</p><label class="opt"><input type="radio" name="r_q19" value="A" data-t="It made the territory a safe destination for all freedom seekers."> <span><b>A.</b> It made the territory a safe destination for all freedom seekers.</span></label><label class="opt"><input type="radio" name="r_q19" value="B" data-t="It required Congress to pay enslavers for each person who escaped."> <span><b>B.</b> It required Congress to pay enslavers for each person who escaped.</span></label><label class="opt"><input type="radio" name="r_q19" value="C" data-t="It allowed Missouri to regulate the territory."> <span><b>C.</b> It allowed Missouri to regulate the territory.</span></label><label class="opt"><input type="radio" name="r_q19" value="D" data-t="It allowed enslavers to reclaim people who escaped, so free soil still protected slavery&amp;rsquo;s claims."> <span><b>D.</b> It allowed enslavers to reclaim people who escaped, so free soil still protected slavery&rsquo;s claims.</span></label><textarea id="q19" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">3. Why did this compromise settle the dispute only temporarily?</p><label class="opt"><input type="radio" name="r_q20" value="A" data-t="The Supreme Court immediately struck down the line at 36°30&amp;prime;."> <span><b>A.</b> The Supreme Court immediately struck down the line at 36°30&prime;.</span></label><label class="opt"><input type="radio" name="r_q20" value="B" data-t="Northern states refused to accept Maine&amp;rsquo;s admission."> <span><b>B.</b> Northern states refused to accept Maine&rsquo;s admission.</span></label><label class="opt"><input type="radio" name="r_q20" value="C" data-t="Expansion kept raising the question of whether new states would be free or slave, threatening the balance in Congress."> <span><b>C.</b> Expansion kept raising the question of whether new states would be free or slave, threatening the balance in Congress.</span></label><label class="opt"><input type="radio" name="r_q20" value="D" data-t="Missouri&amp;rsquo;s voters rejected statehood."> <span><b>D.</b> Missouri&rsquo;s voters rejected statehood.</span></label><textarea id="q20" data-q="1" hidden aria-label="answer"></textarea></div>
+<section class="source" id="practice-4-6"><div class="rtitle"><span class="rlabel">Practice 4–6</span><span class="rname">John R. Cooke on Suffrage</span></div><p class="intro">Primary Source. Source the stimulus first (who, when, why), then answer.</p><blockquote>The Bill of Rights declares, that all men are, by nature, equally free. . . . [N]o one man is born with a natural right to control any other man. . . . But it is said, that if it be true that all men are by nature equally free, then all men, all women, and all children, are entitled to equal shares of political power. . . . Sir, no such absurdity can be inferred. . . . [The Creator] to render woman more fit for the sphere in which He intended her to act, had made her weak and timid, in comparison with man, and had thus placed her under his control, as well as under his protection.<br><i>— John R. Cooke, speech at the Virginia state convention, October 27, 1829</i></blockquote><p class="cite">Source: Lesson Source Set 5 (S10.7); omissions marked.</p></section>
+<div class="mcq"><p class="stem">4. Which best summarizes Cooke&rsquo;s argument?</p><label class="opt"><input type="radio" name="r_q21" value="A" data-t="Men are naturally equal and should share political power, but women&amp;rsquo;s exclusion is natural."> <span><b>A.</b> Men are naturally equal and should share political power, but women&rsquo;s exclusion is natural.</span></label><label class="opt"><input type="radio" name="r_q21" value="B" data-t="All adults, including women and children, should vote."> <span><b>B.</b> All adults, including women and children, should vote.</span></label><label class="opt"><input type="radio" name="r_q21" value="C" data-t="Property ownership should be required for every voter."> <span><b>C.</b> Property ownership should be required for every voter.</span></label><label class="opt"><input type="radio" name="r_q21" value="D" data-t="Political power should rest with the Creator&amp;rsquo;s chosen leaders."> <span><b>D.</b> Political power should rest with the Creator&rsquo;s chosen leaders.</span></label><textarea id="q21" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">5. The speech best illustrates which feature of Jacksonian democracy?</p><label class="opt"><input type="radio" name="r_q22" value="A" data-t="Expanding political equality for White men while excluding others."> <span><b>A.</b> Expanding political equality for White men while excluding others.</span></label><label class="opt"><input type="radio" name="r_q22" value="B" data-t="The end of all limits on who could vote."> <span><b>B.</b> The end of all limits on who could vote.</span></label><label class="opt"><input type="radio" name="r_q22" value="C" data-t="Women&amp;rsquo;s leadership in political parties."> <span><b>C.</b> Women&rsquo;s leadership in political parties.</span></label><label class="opt"><input type="radio" name="r_q22" value="D" data-t="The spread of property requirements to new states."> <span><b>D.</b> The spread of property requirements to new states.</span></label><textarea id="q22" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">6. The convention at which Cooke spoke was debating</p><label class="opt"><input type="radio" name="r_q23" value="A" data-t="whether Virginia should join the Whig Party."> <span><b>A.</b> whether Virginia should join the Whig Party.</span></label><label class="opt"><input type="radio" name="r_q23" value="B" data-t="how to remove the Cherokee from Georgia."> <span><b>B.</b> how to remove the Cherokee from Georgia.</span></label><label class="opt"><input type="radio" name="r_q23" value="C" data-t="whether to recharter the Second Bank of the United States."> <span><b>C.</b> whether to recharter the Second Bank of the United States.</span></label><label class="opt"><input type="radio" name="r_q23" value="D" data-t="whether property ownership should continue to shape who could vote."> <span><b>D.</b> whether property ownership should continue to shape who could vote.</span></label><textarea id="q23" data-q="1" hidden aria-label="answer"></textarea></div>
+<section class="source" id="practice-7-9"><div class="rtitle"><span class="rlabel">Practice 7–9</span><span class="rname">Richard Furman on Slavery</span></div><p class="intro">Primary Source. Source the stimulus first (who, when, why), then answer.</p><blockquote>[T]he right of holding slaves is clearly established by the Holy Scriptures, both by precept and example. . . . Had the holding of slaves been a moral evil, it cannot be supposed, that the inspired Apostles . . . would have tolerated it, for a moment, in the Christian Church. . . . In proving this subject justifiable by Scriptural authority, its morality is also proved; for the Divine Law never sanctions immoral actions.<br><i>— Richard Furman, <i>Exposition of the Views of the Baptists</i>, 1822</i></blockquote><p class="cite">Source: Thinking Like a Historian 6 exercise; omissions marked.</p></section>
+<div class="mcq"><p class="stem">7. Furman&rsquo;s purpose in writing in 1822 was most likely to</p><label class="opt"><input type="radio" name="r_q24" value="A" data-t="argue for gradual emancipation through the American Colonization Society."> <span><b>A.</b> argue for gradual emancipation through the American Colonization Society.</span></label><label class="opt"><input type="radio" name="r_q24" value="B" data-t="persuade the North to join Southern reform societies."> <span><b>B.</b> persuade the North to join Southern reform societies.</span></label><label class="opt"><input type="radio" name="r_q24" value="C" data-t="defend slavery on religious grounds in a year when Charleston officials uncovered a plot for rebellion."> <span><b>C.</b> defend slavery on religious grounds in a year when Charleston officials uncovered a plot for rebellion.</span></label><label class="opt"><input type="radio" name="r_q24" value="D" data-t="describe conditions on Franklin and Armfield&amp;rsquo;s ships."> <span><b>D.</b> describe conditions on Franklin and Armfield&rsquo;s ships.</span></label><textarea id="q24" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">8. Which statement from another source most directly challenges Furman&rsquo;s argument?</p><label class="opt"><input type="radio" name="r_q25" value="A" data-t="Richard McNemar describes camp meetings that drew thousands."> <span><b>A.</b> Richard McNemar describes camp meetings that drew thousands.</span></label><label class="opt"><input type="radio" name="r_q25" value="B" data-t="David Walker asks whether the Creator made Black people &amp;ldquo;to be slaves to dust and ashes like ourselves.&amp;rdquo;"> <span><b>B.</b> David Walker asks whether the Creator made Black people &ldquo;to be slaves to dust and ashes like ourselves.&rdquo;</span></label><label class="opt"><input type="radio" name="r_q25" value="C" data-t="Hezekiah Niles counts the benefits of canals."> <span><b>C.</b> Hezekiah Niles counts the benefits of canals.</span></label><label class="opt"><input type="radio" name="r_q25" value="D" data-t="Jackson calls the Bank a monopoly."> <span><b>D.</b> Jackson calls the Bank a monopoly.</span></label><textarea id="q25" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">9. Defenses like Furman&rsquo;s helped planters</p><label class="opt"><input type="radio" name="r_q26" value="A" data-t="end the domestic slave trade."> <span><b>A.</b> end the domestic slave trade.</span></label><label class="opt"><input type="radio" name="r_q26" value="B" data-t="win the support of Black ministers."> <span><b>B.</b> win the support of Black ministers.</span></label><label class="opt"><input type="radio" name="r_q26" value="C" data-t="convince Congress to ban slavery in the territories."> <span><b>C.</b> convince Congress to ban slavery in the territories.</span></label><label class="opt"><input type="radio" name="r_q26" value="D" data-t="claim moral authority for slavery as abolitionists attacked it."> <span><b>D.</b> claim moral authority for slavery as abolitionists attacked it.</span></label><textarea id="q26" data-q="1" hidden aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-4"><small>&larr; Previous</small>Part 4 · Timeline and Historians’ Arguments</a><a class="next" href="#part-6"><small>Next &rarr;</small>Part 6 · Short Essay Prep</a></nav>
+</section>
+<section class="page" id="part-6" aria-label="Part 6">
+<header class="parthead"><div class="pkicker">Part 6 <span>of 6</span></div><h2 class="part">Short Essay Prep</h2></header>
+<p>Plan every central question below. On exam day you will choose <b>one</b> for the 10-point short essay.</p>
+<p class="tintro"><b>Lesson 4</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did the market revolution and the nationalism of the years after 1815 bind the United States together, and why did the same changes also deepen the divisions among its North, South, and West?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q27" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q28" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q29" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q30" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<p class="tintro"><b>Lesson 5</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did Andrew Jackson both expand and limit democracy, and what were the consequences of his presidency for the Union, for Indigenous nations, and for the national economy?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q31" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q32" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q33" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q34" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<p class="tintro"><b>Lesson 6</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did a cotton economy built on slavery shape Southern society and provoke resistance, and how did the reform movements of the early republic&mdash;above all the anti-slavery and women&rsquo;s rights movements&mdash;challenge a nation that claimed to be founded on liberty and equality?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q35" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q36" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q37" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q38" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<div class="finish" id="actions">
+  <div class="status" id="status"></div>
+  <div class="btns">
+    <button class="btn" id="saveBtn">Save Progress</button>
+    <button class="btn" id="loadBtn">Load Progress</button>
+    <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    <button class="btn primary" id="finishBtn" disabled>Finished — Download File to Submit</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <button class="link" id="reset">Clear all my answers</button>
+</div>
+
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-5"><small>&larr; Previous</small>Part 5 · Practice Stimulus Sets</a></nav>
+</section>
+<footer><span>UNIT 2 · AN EXPANDING NATION | HIST C1001</span><span>DANIEL GARZA, M.A.</span></footer>
+</div>
+</div>
+
+<script>
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('section.page'));
+  var items=[].slice.call(document.querySelectorAll('.toc>li'));
+  var KEY='rp_page_'+location.pathname;
+  var current=-1;
+  function show(i,targetId){
+    i=Math.max(0,Math.min(pages.length-1,i|0));
+    var changed=i!==current;
+    if(changed){
+      pages.forEach(function(p,n){p.classList.toggle('active',n===i)});
+      items.forEach(function(li,n){
+        li.classList.toggle('active',n===i);
+        var a=li.querySelector('.toc-part');
+        if(n===i)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+      });
+      current=i;
+      try{localStorage.setItem(KEY,String(i))}catch(e){}
+    }
+    var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+    var he=h&&document.getElementById(h);
+    if(!he||!pages[i].contains(he)){try{history.replaceState(null,'','#'+pages[i].id)}catch(e){}}
+    var el=targetId&&document.getElementById(targetId);
+    if(el)el.scrollIntoView({block:'start',behavior:changed?'instant':'smooth'});
+    else window.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  window.rpShow=show;
+  function route(){
+    var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+    var el=h&&document.getElementById(h);
+    var page=el&&el.closest('section.page');
+    if(page){show(pages.indexOf(page),el===page?null:h);return}
+    var saved=0;try{saved=parseInt(localStorage.getItem(KEY),10)||0}catch(e){}
+    show(saved);
+  }
+  window.addEventListener('hashchange',route);
+  function count(){
+    pages.forEach(function(p,n){
+      var t=[].slice.call(p.querySelectorAll('textarea[data-q]'));
+      var d=t.filter(function(x){return x.value.trim().length>=3}).length;
+      var c=items[n]&&items[n].querySelector('.cnt');
+      if(c)c.textContent=d+'/'+t.length;
+      if(items[n])items[n].classList.toggle('complete',t.length>0&&d===t.length);
+    });
+  }
+  window.rpCount=count;
+  var band=document.querySelector('.hero-band'),pic=document.querySelector('figure img');
+  if(band&&pic)band.style.setProperty('--hero-img','url("'+pic.src+'")');
+  if(band&&window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    band.addEventListener('pointermove',function(e){
+      var r=band.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      band.style.setProperty('--ry',((x-.5)*7).toFixed(2)+'deg');band.style.setProperty('--rx',((.5-y)*6).toFixed(2)+'deg');
+      band.style.setProperty('--mx',(x*100).toFixed(1)+'%');band.style.setProperty('--my',(y*100).toFixed(1)+'%');
+    });
+    band.addEventListener('pointerleave',function(){['--rx','--ry','--mx','--my'].forEach(function(k){band.style.removeProperty(k)})});
+  }
+  document.addEventListener('input',count);
+  route();
+  setTimeout(count,0);
+})();
+</script>
+<script>
+(function(){
+  var KEY_MODE=false;
+  var PACKET='SG_Unit_2_An_Expanding_Nation';
+  var STORE='histc1001_sg_ir2_'+(KEY_MODE?'key':'student');
+  var qs=[].slice.call(document.querySelectorAll('textarea[data-q]'));
+  var cks=[].slice.call(document.querySelectorAll('input[data-c]'));
+  var metaIds=['f_first','f_last','f_period','f_date'];
+  var meta=metaIds.map(function(i){return document.getElementById(i)});
+  var first=document.getElementById('f_first'), last=document.getElementById('f_last');
+  var data={};
+  var $=function(i){return document.getElementById(i)};
+  function load(){try{data=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){data={}}}
+  function persist(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+  function msg(t,err){var m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}
+  function clean(n){return n.trim().replace(/\s+/g,'_').replace(/[^A-Za-z0-9_À-ɏ-]/g,'')}
+  function state(){
+    var answered=0;qs.forEach(function(t){var d=t.value.trim().length>=3;t.classList.toggle('done',d);if(d)answered++});
+    var checked=cks.filter(function(c){return c.checked}).length;
+    var named=first.value.trim()&&last.value.trim()&&$('f_period').value.trim();
+    var all=answered===qs.length&&checked===cks.length&&!!named;
+    return {answered:answered,checked:checked,named:!!named,all:all};
+  }
+  function syncMC(){
+    [].slice.call(document.querySelectorAll('.mcq')).forEach(function(g){
+      var ta=g.querySelector('textarea[data-q]');var v=(ta.value||'').charAt(0);
+      [].slice.call(g.querySelectorAll('input[type=radio]')).forEach(function(r){r.checked=(r.value===v)});
+    });
+  }
+  function refresh(){
+    syncMC();
+    [].slice.call(document.querySelectorAll('.mcq')).forEach(function(g){g.classList.toggle('done',g.querySelector('textarea').value.length>=3)});
+    var s=state(),tot=qs.length;
+    $('pct').textContent=s.answered+' of '+tot+' answered';
+    $('fill').style.width=(100*s.answered/tot)+'%';
+    var missing=[];
+    if(!s.named)missing.push('first name, last name, and period');
+    if(s.answered<tot)missing.push((tot-s.answered)+' unanswered box'+(tot-s.answered===1?'':'es'));
+    if(s.checked<cks.length)missing.push('CER checklist');
+    $('status').textContent=s.all?'Everything is complete. You can submit now.':'Still needed: '+missing.join(', ')+'.';
+    $('finishBtn').disabled=!s.all;
+  }
+  function snapshot(){
+    var o={packet:PACKET,course:'HIST C1001',version:1,saved:new Date().toISOString(),
+      student:{first:first.value.trim(),last:last.value.trim(),period:$('f_period').value.trim(),date:KEY_MODE?'':$('f_date').value.trim()},
+      answers:{},checklist:{}};
+    qs.forEach(function(t){o.answers[t.id]=t.value});
+    cks.forEach(function(c){o.checklist[c.id]=c.checked});
+    return o;
+  }
+  function download(name,obj){
+    var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  }
+  function who(){return (clean(last.value)||'Last')+'_'+(clean(first.value)||'First')}
+  function apply(o){
+    var st=o.student||{};
+    first.value=st.first||'';last.value=st.last||'';$('f_period').value=st.period||'';$('f_date').value=(o.completed?st.date:'')||'';
+    qs.forEach(function(t){t.value=(o.answers&&o.answers[t.id])||''});
+    cks.forEach(function(c){c.checked=!!(o.checklist&&o.checklist[c.id])});
+    sync();
+  }
+  function sync(){
+    metaIds.forEach(function(id,i){data[id]=meta[i].value});
+    qs.forEach(function(t){data[t.id]=t.value});
+    cks.forEach(function(c){data[c.id]=c.checked});
+    persist();refresh();if(window.rpCount)rpCount();
+  }
+  load();
+  meta.forEach(function(m){if(data[m.id])m.value=data[m.id];m.addEventListener('input',function(){m.classList.remove('bad');sync()})});
+  qs.forEach(function(t){if(data[t.id])t.value=data[t.id];t.addEventListener('input',sync)});
+  cks.forEach(function(c){if(data[c.id])c.checked=true;c.addEventListener('change',sync)});
+
+  $('saveBtn').addEventListener('click',function(){
+    if(!first.value.trim()||!last.value.trim()||!$('f_period').value.trim()){
+      [first,last,$('f_period')].forEach(function(f){if(!f.value.trim())f.classList.add('bad')});
+      msg('Type your first name, last name, and period at the top before saving.',true);(window.rpShow&&rpShow(0)),first.scrollIntoView({block:'center'});return}
+    download(who()+'-'+PACKET+'-PROGRESS.json',snapshot());
+    msg('Progress saved. Keep that file. Use Load Progress later to continue. Do not upload it to Canvas until you are finished.');
+  });
+  $('loadBtn').addEventListener('click',function(){$('loadFile').click()});
+  $('loadFile').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;
+    var r=new FileReader();
+    r.onload=function(){
+      try{
+        var o=JSON.parse(r.result);
+        if(!o||o.packet!==PACKET||typeof o.answers!=='object')throw new Error('wrong');
+        apply(o);msg('Progress loaded. Pick up where you left off.');
+      }catch(err){msg('That file is not a saved progress file for this assignment. Choose the .json file you saved from this assignment.',true)}
+      e.target.value='';
+    };
+    r.onerror=function(){msg('Could not read that file. Try again.',true)};
+    r.readAsText(f);
+  });
+  $('finishBtn').addEventListener('click',function(){
+    var s=state();
+    if(!s.all){refresh();return}
+    var now=new Date();$('f_date').value=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});sync();
+    var o=snapshot();o.completed=true;o.submitted=now.toISOString();
+    download(who()+'-'+PACKET+'.json',o);
+    msg('Finished! Your file "'+who()+'-'+PACKET+'.json" downloaded. Upload that file to Canvas.');
+  });
+  $('reset').addEventListener('click',function(){
+    if(!confirm('Clear everything you typed? This cannot be undone.'))return;
+    qs.forEach(function(t){t.value=''});cks.forEach(function(c){c.checked=false});meta.forEach(function(m){m.value=''});
+    data={};sync();
+  });
+  [].slice.call(document.querySelectorAll('.mcq input[type=radio]')).forEach(function(r){
+    r.addEventListener('change',function(){
+      var ta=r.closest('.mcq').querySelector('textarea[data-q]');
+      ta.value=r.value+'. '+r.getAttribute('data-t');
+      ta.dispatchEvent(new Event('input',{bubbles:true}));
+    });
+  });
+  [].forEach.call(document.querySelectorAll('figure'),function(fig){var im=fig.querySelector('img');if(im)im.addEventListener('click',function(){fig.classList.toggle('zoom')})});
+  if(KEY_MODE)$('actions').style.display='none';
+  refresh();if(window.rpCount)rpCount();
+})();
+</script>
+</body>
+</html>

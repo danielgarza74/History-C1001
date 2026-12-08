@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Two Truths and a Lie 3 - Constitution and the Contested Early Republic</title><style>table.g{display:block;overflow-x:auto;max-width:100%}
+:root{--p:#123F4A;--bg:#EEF4F2;--a:#276978;--g:#B9843E;--hi:#E2BE86;--s:#855F2C;--v:#2E6B3E;--t:#123F4A;--card:#fff;--line:#e6d6c2;--mut:#5d4a45;--bad:#b03a2e;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.hero{background:#123F4A;color:#EEF4F2;padding:30px 16px 24px;border-bottom:6px solid #B9843E}
+.hero .in{max-width:880px;margin:0 auto}
+.eyebrow{font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.18em;color:#E2BE86}
+.hero h1{margin:.35em 0 .2em;font-size:clamp(28px,5vw,40px);line-height:1.15}
+.hero .sub{font-style:italic;color:#E2BE86}
+.flag{display:inline-block;margin-top:12px;background:#276978;color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.08em;padding:6px 10px;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.cq{border-left:6px solid var(--a)}
+.lab{font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+h2{font-size:24px;margin:28px 0 6px;color:var(--p)}
+h3{margin:.2em 0 .4em;font-size:21px}
+.how ol,.how ul{margin:.4em 0;padding-left:1.3em}
+label{font:600 14px Arial,Helvetica,sans-serif;display:block;margin:12px 0 4px}
+input[type=text],input[type=number],textarea,select{width:100%;font:16px/1.5 Arial,Helvetica,sans-serif;padding:9px 10px;border:1.5px solid var(--line);border-radius:7px;background:#fffdf9;color:#222}
+textarea{min-height:80px;resize:vertical}
+input[readonly]{background:#efe9da}
+.bad{border-color:var(--bad)!important;background:#fdeceb!important}
+.names{display:grid;grid-template-columns:1fr 1fr 110px 150px;gap:10px}
+@media(max-width:620px){.names{grid-template-columns:1fr 1fr}}
+.meter{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--a);transition:width .3s}
+.mtext{font:600 14px Arial,sans-serif;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--line);border-radius:10px;padding:16px 18px;margin:22px 0}
+.card.done{border-left-color:var(--p)}
+.chip{display:inline-block;background:var(--p);color:#fff;font:700 13px Arial,sans-serif;padding:3px 10px;border-radius:20px;margin-right:8px}
+.cnum{font:700 13px Arial,sans-serif;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.src{font:13px/1.45 Arial,sans-serif;color:var(--mut)}
+.help{font:14.5px/1.5 Arial,sans-serif;background:#E2BE8655;padding:8px 12px;border-radius:6px;margin:8px 0}
+.note{font:14px/1.5 Arial,sans-serif;color:var(--mut)}
+blockquote{margin:12px 0;padding:12px 16px;background:#F5F1E6;color:#2b1616;border-left:5px solid var(--g);border-radius:0 8px 8px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin:9px 0;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;font:17px/1.5 Georgia,serif;color:var(--t);cursor:pointer}
+.opt .L{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--p);color:#fff;font:800 16px Arial,sans-serif;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.opt:hover:not(:disabled){border-color:var(--a)}
+.opt[aria-pressed=true]{border-color:var(--g);background:#FBF3DE}
+.opt.ruled{opacity:.55;text-decoration:line-through;border-style:dashed}
+.opt.lie{border-color:var(--s);background:#FBF3DE}
+.opt:disabled{cursor:default}
+.msg{font:600 15px Arial,sans-serif;margin:8px 0;padding:8px 12px;border-radius:7px;display:none}
+.msg.show{display:block}.msg.ok{background:#E7F2E6;color:#1f4f28}.msg.err{background:#FDECEA;color:#8c1d18}.msg.info{background:#E8EEF4;color:#0B2239}
+.step{margin:14px 0 0;padding:14px 16px;border-radius:12px;background:#E2BE8630;border:1px solid #B9843E70}
+.step b.n{display:block;font:800 12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--s);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:620px){.two{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px;align-items:center}
+button.b{font:700 15px Arial,sans-serif;padding:12px 16px;border-radius:8px;border:0;cursor:pointer;background:var(--p);color:#fff}
+button.b.alt{background:#fff;color:var(--p);border:2px solid var(--p)}
+button.b.fin{background:var(--a)}
+button.b:disabled{background:#b9aaa5;color:#eee;cursor:not-allowed}
+button.b:focus-visible,.opt:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #27697888;outline-offset:2px}
+#status{font:600 15px Arial,sans-serif;margin:8px 0}#status.err{color:var(--bad)}#status.ok{color:var(--v)}
+#todo{font:14px Arial,sans-serif;color:var(--mut)}
+.wc{font:600 13.5px Arial,sans-serif;color:var(--mut);margin-top:3px}
+.checks label{font-weight:400;display:flex;gap:10px;align-items:flex-start;font-size:15.5px;margin:8px 0}
+.checks input{width:20px;height:20px;margin-top:2px;flex:0 0 auto}
+.key{background:#E2BE8655;border:1px solid var(--g);border-radius:8px;padding:10px 12px;margin-top:10px;font:15.5px/1.5 Arial,sans-serif}
+.key p{margin:.4em 0}
+.badge{display:inline-block;font:700 12.5px Arial,sans-serif;color:#fff;padding:3px 9px;border-radius:5px;margin-right:6px;vertical-align:middle}
+.badge.t{background:var(--v)}.badge.l{background:var(--s)}.badge.i{background:var(--a)}
+table.g{border-collapse:collapse;width:100%;font:14.5px/1.45 Arial,sans-serif;margin:8px 0}
+table.g th,table.g td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+table.g th{background:var(--p);color:#fff}
+footer{margin-top:36px;padding:16px;background:#123F4A;color:#E2BE86;font:700 12.5px Arial,sans-serif;letter-spacing:.08em;text-align:center}
+@media print{.meter,.btns{display:none}body{background:#fff}.card{break-inside:avoid}}
+</style></head><body><header class="hero"><div class="in"><div class="eyebrow">1781-1815</div><h1>Two Truths and a Lie, Constitution and the Contested Early Republic</h1><div class="sub">Constitution and the Contested Early Republic · Chapters 6 and 7</div><div><span class="flag">COLLEGE-LEVEL ACTIVITY</span></div></div></header><main class="wrap"><div class="box cq"><div class="lab">Central Question:</div><p style="margin:.3em 0;font-size:19px"><b>How did Americans replace a weak confederation with a new constitutional republic, and how did party conflict, westward expansion, and war with Britain test that republic between 1781 and 1815?</b></p></div><div class="box how"><div class="lab">How this works</div><ol><li>Read Norton Chapters 6 and 7 first. This activity checks the reading, it does not replace it.</li><li>On each card, find the lie. These lies are about <b>cause, meaning, and who did what</b>, so a quick skim will not catch them.</li><li>Name the type of mistake, rewrite the lie so it is true, and cite the Norton page and a key phrase.</li><li>Finish with the reflection. Use Save Progress any time and Finished when everything is done.</li></ol><p class="note">Lesson Info 3 · Norton Chapters 6 and 7, The Confederation, the Constitution, and the Early Republic (pp. 252–351)</p></div><div class="box"><div class="names"><div><label for="first">First name</label><input type="text" id="first" data-id="first" autocomplete="given-name"></div><div><label for="last">Last name</label><input type="text" id="last" data-id="last" autocomplete="family-name"></div><div><label for="period">Period</label><input type="text" id="period" data-id="period"></div><div><label for="date">Date</label><input type="text" id="date" readonly placeholder="fills in at Finished"></div></div></div><div class="meter"><div class="mtext" id="mt">0 of 11 parts complete</div><div class="bar"><i id="mb"></i></div></div><section class="card" id="card-c1">
+<div class="cnum">Card 1 of 10</div><h3>Weak Confederation, Shays, and Land</h3>
+<div class="src">Norton pp. 253–260. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c1" data-l="A" aria-pressed="false"><span class="L">A</span><span>Under the Articles of Confederation, the national government had a one-house legislature, with no executive branch and no national court system.</span></button><button type="button" class="opt" data-card="c1" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Northwest Ordinance of 1787 allowed slavery north of the Ohio River but banned it south of the river.</span></button><button type="button" class="opt" data-card="c1" data-l="C" aria-pressed="false"><span class="L">C</span><span>In 1786 farmers in three rural Massachusetts counties revolted after the legislature refused to lower taxes or issue more paper money, and in 1787 Daniel Shays, a war veteran, marched on the arsenal at Springfield.</span></button>
+<div class="msg" id="m-c1"></div>
+<div class="step" id="s-c1" hidden>
+<b class="n">Now fix it</b>
+<label for="c1_err">What kind of mistake is the lie?</label>
+<select id="c1_err" data-id="c1_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c1_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c1_fix" data-id="c1_fix"></textarea><div class="wc" id="w-c1"></div>
+<div class="two"><div><label for="c1_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c1_pg" data-id="c1_pg"></div>
+<div><label for="c1_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c1_ev" data-id="c1_ev"></div></div>
+</div></section><section class="card" id="card-c2">
+<div class="cnum">Card 2 of 10</div><h3>Convention Plans and the Branches</h3>
+<div class="src">Norton pp. 262–266. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c2" data-l="A" aria-pressed="false"><span class="L">A</span><span>James Madison&#x27;s Virginia Plan proposed keeping a one-house Congress with one vote for each state.</span></button><button type="button" class="opt" data-card="c2" data-l="B" aria-pressed="false"><span class="L">B</span><span>Under the Great Compromise, larger states won representation by population in the House, and each state received two senators.</span></button><button type="button" class="opt" data-card="c2" data-l="C" aria-pressed="false"><span class="L">C</span><span>The president could veto acts of Congress, but could neither declare war nor make peace.</span></button>
+<div class="msg" id="m-c2"></div>
+<div class="step" id="s-c2" hidden>
+<b class="n">Now fix it</b>
+<label for="c2_err">What kind of mistake is the lie?</label>
+<select id="c2_err" data-id="c2_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c2_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c2_fix" data-id="c2_fix"></textarea><div class="wc" id="w-c2"></div>
+<div class="two"><div><label for="c2_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c2_pg" data-id="c2_pg"></div>
+<div><label for="c2_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c2_ev" data-id="c2_ev"></div></div>
+</div></section><section class="card" id="card-c3">
+<div class="cnum">Card 3 of 10</div><h3>The Constitution&#x27;s Limits</h3>
+<div class="src">Norton pp. 266–271. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c3" data-l="A" aria-pressed="false"><span class="L">A</span><span>The delegates compromised by counting three-fifths of enslaved people toward a state&#x27;s population for representation in Congress.</span></button><button type="button" class="opt" data-card="c3" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Constitution&#x27;s Fugitive Slave Clause was followed by the Fugitive Slave Act of 1793, which empowered enslavers to hunt down people who fled.</span></button><button type="button" class="opt" data-card="c3" data-l="C" aria-pressed="false"><span class="L">C</span><span>The delegates debated women&#x27;s political rights at length before deciding to leave women out of the vote.</span></button>
+<div class="msg" id="m-c3"></div>
+<div class="step" id="s-c3" hidden>
+<b class="n">Now fix it</b>
+<label for="c3_err">What kind of mistake is the lie?</label>
+<select id="c3_err" data-id="c3_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c3_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c3_fix" data-id="c3_fix"></textarea><div class="wc" id="w-c3"></div>
+<div class="two"><div><label for="c3_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c3_pg" data-id="c3_pg"></div>
+<div><label for="c3_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c3_ev" data-id="c3_ev"></div></div>
+</div></section><section class="card" id="card-c4">
+<div class="cnum">Card 4 of 10</div><h3>Ratification</h3>
+<div class="src">Norton pp. 271–274. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c4" data-l="A" aria-pressed="false"><span class="L">A</span><span>Supporters of the Constitution called themselves Federalists, and its opponents were called anti-Federalists.</span></button><button type="button" class="opt" data-card="c4" data-l="B" aria-pressed="false"><span class="L">B</span><span>In Federalist No. 10, Madison argued that republics survive only if they are small and homogeneous.</span></button><button type="button" class="opt" data-card="c4" data-l="C" aria-pressed="false"><span class="L">C</span><span>New Hampshire&#x27;s vote on June 21, 1788 made it the ninth state to ratify, which reached the minimum needed, though the Constitution still needed Virginia&#x27;s approval to succeed.</span></button>
+<div class="msg" id="m-c4"></div>
+<div class="step" id="s-c4" hidden>
+<b class="n">Now fix it</b>
+<label for="c4_err">What kind of mistake is the lie?</label>
+<select id="c4_err" data-id="c4_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c4_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c4_fix" data-id="c4_fix"></textarea><div class="wc" id="w-c4"></div>
+<div class="two"><div><label for="c4_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c4_pg" data-id="c4_pg"></div>
+<div><label for="c4_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c4_ev" data-id="c4_ev"></div></div>
+</div></section><section class="card" id="card-c5">
+<div class="cnum">Card 5 of 10</div><h3>Hamilton&#x27;s Program</h3>
+<div class="src">Norton pp. 283–286. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c5" data-l="A" aria-pressed="false"><span class="L">A</span><span>Hamilton wanted the federal government to assume the states&#x27; war debts, but Madison objected and the House voted the plan down 32–29 in April 1790.</span></button><button type="button" class="opt" data-card="c5" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Compromise of 1790 traded a decision on the capital&#x27;s location for the votes to pass debt assumption, and in late 1790 the federal government moved to Philadelphia.</span></button><button type="button" class="opt" data-card="c5" data-l="C" aria-pressed="false"><span class="L">C</span><span>Madison and Jefferson supported Hamilton&#x27;s national bank because they believed the Constitution clearly allowed one.</span></button>
+<div class="msg" id="m-c5"></div>
+<div class="step" id="s-c5" hidden>
+<b class="n">Now fix it</b>
+<label for="c5_err">What kind of mistake is the lie?</label>
+<select id="c5_err" data-id="c5_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c5_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c5_fix" data-id="c5_fix"></textarea><div class="wc" id="w-c5"></div>
+<div class="two"><div><label for="c5_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c5_pg" data-id="c5_pg"></div>
+<div><label for="c5_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c5_ev" data-id="c5_ev"></div></div>
+</div></section><section class="card" id="card-c6">
+<div class="cnum">Card 6 of 10</div><h3>Washington, Adams, and the 1790s</h3>
+<div class="src">Norton pp. 290–299. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c6" data-l="A" aria-pressed="false"><span class="L">A</span><span>When war broke out in Europe, Washington chose to side with France under the 1778 Treaty of Alliance.</span></button><button type="button" class="opt" data-card="c6" data-l="B" aria-pressed="false"><span class="L">B</span><span>In Jay&#x27;s Treaty, Britain promised to evacuate its six northwest forts by 1796 but refused to stop impressing American sailors.</span></button><button type="button" class="opt" data-card="c6" data-l="C" aria-pressed="false"><span class="L">C</span><span>The Alien and Sedition Acts of 1798 made it a crime to publicly criticize the government, and Madison and Jefferson answered with the Kentucky and Virginia Resolutions.</span></button>
+<div class="msg" id="m-c6"></div>
+<div class="step" id="s-c6" hidden>
+<b class="n">Now fix it</b>
+<label for="c6_err">What kind of mistake is the lie?</label>
+<select id="c6_err" data-id="c6_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c6_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c6_fix" data-id="c6_fix"></textarea><div class="wc" id="w-c6"></div>
+<div class="two"><div><label for="c6_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c6_pg" data-id="c6_pg"></div>
+<div><label for="c6_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c6_ev" data-id="c6_ev"></div></div>
+</div></section><section class="card" id="card-c7">
+<div class="cnum">Card 7 of 10</div><h3>Marbury and Louisiana</h3>
+<div class="src">Norton pp. 314–320. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c7" data-l="A" aria-pressed="false"><span class="L">A</span><span>In Marbury v. Madison (1803), Chief Justice John Marshall&#x27;s Court claimed the power of judicial review, which the Constitution does not mention.</span></button><button type="button" class="opt" data-card="c7" data-l="B" aria-pressed="false"><span class="L">B</span><span>Napoléon decided to sell all of Louisiana after losing more than 24,000 soldiers fighting the rebellion in Saint-Domingue (Haiti).</span></button><button type="button" class="opt" data-card="c7" data-l="C" aria-pressed="false"><span class="L">C</span><span>New England Federalists strongly supported the Louisiana Purchase because new western states would strengthen their party.</span></button>
+<div class="msg" id="m-c7"></div>
+<div class="step" id="s-c7" hidden>
+<b class="n">Now fix it</b>
+<label for="c7_err">What kind of mistake is the lie?</label>
+<select id="c7_err" data-id="c7_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c7_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c7_fix" data-id="c7_fix"></textarea><div class="wc" id="w-c7"></div>
+<div class="two"><div><label for="c7_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c7_pg" data-id="c7_pg"></div>
+<div><label for="c7_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c7_ev" data-id="c7_ev"></div></div>
+</div></section><section class="card" id="card-c8">
+<div class="cnum">Card 8 of 10</div><h3>Embargo and the Road to War</h3>
+<div class="src">Norton pp. 329–333. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c8" data-l="A" aria-pressed="false"><span class="L">A</span><span>In June 1807 the British warship Leopard stopped the U.S. ship Chesapeake off the Virginia coast, which Americans saw as a national insult.</span></button><button type="button" class="opt" data-card="c8" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Embargo Act of 1807 boosted American exports by forcing Britain and France to trade on American terms.</span></button><button type="button" class="opt" data-card="c8" data-l="C" aria-pressed="false"><span class="L">C</span><span>On June 1, 1812, Madison asked Congress to declare war on Britain; the House voted 79–49 and the Senate 19–13.</span></button>
+<div class="msg" id="m-c8"></div>
+<div class="step" id="s-c8" hidden>
+<b class="n">Now fix it</b>
+<label for="c8_err">What kind of mistake is the lie?</label>
+<select id="c8_err" data-id="c8_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c8_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c8_fix" data-id="c8_fix"></textarea><div class="wc" id="w-c8"></div>
+<div class="two"><div><label for="c8_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c8_pg" data-id="c8_pg"></div>
+<div><label for="c8_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c8_ev" data-id="c8_ev"></div></div>
+</div></section><section class="card" id="card-c9">
+<div class="cnum">Card 9 of 10</div><h3>Fighting the War of 1812</h3>
+<div class="src">Norton pp. 334–338. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c9" data-l="A" aria-pressed="false"><span class="L">A</span><span>Tecumseh worked to unify Indigenous nations into a confederation, which was defeated at the Battle of Tippecanoe in 1811.</span></button><button type="button" class="opt" data-card="c9" data-l="B" aria-pressed="false"><span class="L">B</span><span>The United States was unprepared for war: its army numbered only 3,287 soldiers, while Britain had 250,000 professional soldiers.</span></button><button type="button" class="opt" data-card="c9" data-l="C" aria-pressed="false"><span class="L">C</span><span>The U.S. invasion of Canada succeeded at first because General William Hull captured Detroit and Canadians welcomed their liberators.</span></button>
+<div class="msg" id="m-c9"></div>
+<div class="step" id="s-c9" hidden>
+<b class="n">Now fix it</b>
+<label for="c9_err">What kind of mistake is the lie?</label>
+<select id="c9_err" data-id="c9_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c9_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c9_fix" data-id="c9_fix"></textarea><div class="wc" id="w-c9"></div>
+<div class="two"><div><label for="c9_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c9_pg" data-id="c9_pg"></div>
+<div><label for="c9_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c9_ev" data-id="c9_ev"></div></div>
+</div></section><section class="card" id="card-c10">
+<div class="cnum">Card 10 of 10</div><h3>Ending the War and Its Legacies</h3>
+<div class="src">Norton pp. 345–349. Two statements are accurate. One is a lie.</div>
+<div class="help">Pick the statement you think is the lie. You get two tries. After a second miss, the lie is revealed so you can still finish the card.</div>
+<button type="button" class="opt" data-card="c10" data-l="A" aria-pressed="false"><span class="L">A</span><span>The Treaty of Ghent (1814) returned prisoners and restored the previous boundaries.</span></button><button type="button" class="opt" data-card="c10" data-l="B" aria-pressed="false"><span class="L">B</span><span>The Battle of New Orleans was fought before the Treaty of Ghent was signed, and its outcome decided the terms of the peace.</span></button><button type="button" class="opt" data-card="c10" data-l="C" aria-pressed="false"><span class="L">C</span><span>At the Hartford Convention, New England Federalists proposed amendments to limit Republican power and some threatened secession; the episode proved fatal to the Federalist Party.</span></button>
+<div class="msg" id="m-c10"></div>
+<div class="step" id="s-c10" hidden>
+<b class="n">Now fix it</b>
+<label for="c10_err">What kind of mistake is the lie?</label>
+<select id="c10_err" data-id="c10_err"><option value="">Choose one…</option><option>Wrong cause or effect</option><option>Reversed meaning</option><option>Wrong person or group</option><option>Wrong date or order of events</option><option>Overgeneralization (all, never, always)</option><option>Wrong place or region</option></select>
+<label for="c10_fix">Rewrite the lie so it is true. Use your own words, at least 8.</label>
+<textarea id="c10_fix" data-id="c10_fix"></textarea><div class="wc" id="w-c10"></div>
+<div class="two"><div><label for="c10_pg">Norton page that proves it</label><input type="number" min="252" max="353" id="c10_pg" data-id="c10_pg"></div>
+<div><label for="c10_ev">Key word or phrase from Norton (3+ letters)</label><input type="text" id="c10_ev" data-id="c10_ev"></div></div>
+</div></section><section class="card" id="card-refl"><div class="cnum">Final reflection</div><h3>What did the lies teach you?</h3>
+<div class="help">In at least 40 words: which lie was hardest to catch and why? Then give one <b>Counter-Argument</b> to a statement you marked true, using a Norton fact.</div>
+<textarea id="refl" data-id="refl" style="min-height:140px"></textarea><div class="wc" id="w-refl"></div></section><div class="btns"><button type="button" class="b" id="save">Save Progress</button><button type="button" class="b alt" id="loadBtn">Load Progress</button><input type="file" id="loadFile" accept=".json,application/json" hidden><button type="button" class="b fin" id="finish" disabled>Finished — Download File to Submit</button></div><div id="status" role="status" aria-live="polite"></div><div id="todo"></div></main><footer>UNIT 1 · COLONIES REVOLUTION AND REPUBLIC | HIST C1001 | DANIEL GARZA, M.A.</footer><script>
+(function(){
+var PACKET="C1001_L3_Two_Truths_Ch6-7", STORE="c1001_l3_tt_ch6_7", COURSE="HIST C1001";
+var $=function(id){return document.getElementById(id)};
+var ST={};
+function fields(){return Array.prototype.slice.call(document.querySelectorAll('[data-id]'))}
+function words(t){t=(t||'').trim();return t?t.split(/\s+/).length:0}
+function val(id){var e=$(id);return e?(e.value||'').trim():''}
+function N(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function H(s){var h1=0xdeadbeef,h2=0x41c6ce57;for(var i=0,ch;i<s.length;i++){ch=s.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}
+ h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+ h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+ return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+function pageOK(id){var v=parseInt(val(id),10);return !isNaN(v)&&v>=252&&v<=353}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function msg(t,cls){var s=$('status');s.textContent=t;s.className=cls||''}
+
+var HASH={"c1": "yw7ctnx66c", "c2": "1p9852lth31", "c3": "1xcasmkr1or", "c4": "13i3gt62m46", "c5": "2eyc6vdu2kv", "c6": "25x8zo7pleq", "c7": "11deb26qi3d", "c8": "1lo0az99kgf", "c9": "d728ij9jus", "c10": "1368n2z0gpa"}, IDS=["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10"];
+function lieOf(c){var L=['A','B','C'];for(var i=0;i<3;i++)if(H(c+':'+L[i])===HASH[c])return L[i];return ''}
+function cs(c){if(!ST[c])ST[c]={r:[],s:0,v:0};return ST[c]}
+function cardDone(c){var s=cs(c);if(!(s.s||s.v))return false;
+  return val(c+'_err')&&words(val(c+'_fix'))>=8&&pageOK(c+'_pg')&&N(val(c+'_ev')).length>=3}
+function missing(){var m=[];IDS.forEach(function(c,i){var s=cs(c);
+  if(!(s.s||s.v))m.push('card '+(i+1)+': pick the lie');
+  else if(!cardDone(c))m.push('card '+(i+1)+': finish the fix, page, and phrase')});
+  if(words(val('refl'))<40)m.push('the final reflection (40+ words)');return m}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.opt');if(!b)return;
+  var c=b.dataset.card,L=b.dataset.l,s=cs(c);if(s.s||s.v||s.r.indexOf(L)>=0)return;
+  if(H(c+':'+L)===HASH[c]){s.s=1}else{s.r.push(L);if(s.r.length>=2)s.v=1}
+  render();persist()});
+function render(){var done=0;
+  IDS.forEach(function(c){var s=cs(c),lie=(s.s||s.v)?lieOf(c):'',card=$('card-'+c);
+    document.querySelectorAll('#card-'+c+' .opt').forEach(function(b){var L=b.dataset.l;
+      b.classList.toggle('ruled',s.r.indexOf(L)>=0&&!(s.v&&L===lie));b.classList.toggle('lie',(s.s||s.v)&&L===lie);
+      b.setAttribute('aria-pressed',(s.s||s.v)&&L===lie?'true':'false');b.disabled=!!(s.s||s.v)});
+    var m=$('m-'+c);m.className='msg show';
+    if(s.s){m.classList.add('ok');m.textContent='Yes! Statement '+lie+' is the lie'+(s.r.length?' (found on try '+(s.r.length+1)+').':' (first try).')}
+    else if(s.v){m.classList.add('info');m.textContent='Statement '+lie+' is the lie. Use Norton to see why, then fix it below.'}
+    else if(s.r.length){m.classList.add('err');m.textContent='Not that one ('+s.r.join(', ')+' is true). One try left.'}
+    else{m.className='msg'}
+    $('s-'+c).hidden=!(s.s||s.v);
+    var n=words(val(c+'_fix')),w=$('w-'+c);if(w)w.textContent=n+' word'+(n===1?'':'s')+' (need 8)';
+    var ok=cardDone(c);card.classList.toggle('done',ok);if(ok)done++;
+    var pg=$(c+'_pg');if(pg)pg.classList.toggle('bad',!!pg.value&&!pageOK(c+'_pg'))});
+  var rn=words(val('refl')),rw=$('w-refl');rw.textContent=rn+' words (need 40)';
+  var rok=rn>=40;$('card-refl').classList.toggle('done',rok);if(rok)done++;
+  $('mt').textContent=done+' of 11 parts complete';$('mb').style.width=(done/11*100)+'%';
+  var m=missing();$('finish').disabled=m.length>0;$('todo').textContent=m.length?'Still to do: '+m.join('; ')+'.':'Everything is done. Press Finished.';
+}
+function summary(){var r={};IDS.forEach(function(c){var s=cs(c);r[c]={tries:s.s?s.r.length+1:s.r.length,revealed:!!s.v,solved:!!s.s}});return r}
+
+function collect(done){
+  var a={},ch={};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')ch[id]=e.checked;else if(['first','last','period'].indexOf(id)<0)a[id]=e.value});
+  return {packet:PACKET,course:COURSE,version:1,saved:new Date().toISOString(),completed:!!done,
+    student:{first:val('first'),last:val('last'),period:val('period'),date:$('date').value||''},
+    state:JSON.parse(JSON.stringify(ST)),answers:a,checks:ch,summary:summary()};
+}
+function apply(d){
+  ST=JSON.parse(JSON.stringify(d.state||{}));
+  if(typeof restore==='function')restore();
+  var s=d.student||{};$('first').value=s.first||'';$('last').value=s.last||'';$('period').value=s.period||'';$('date').value=s.date||'';
+  var a=d.answers||{},ch=d.checks||{};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')e.checked=!!ch[id];else if(id in a)e.value=a[id]});
+  render();
+}
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(collect(false)))}catch(e){}}
+function fname(){return (val('last')+'_'+val('first')).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9_\-]+/g,'_')}
+function download(name,obj){
+  var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});var u=URL.createObjectURL(blob);
+  var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(u);a.remove()},1500);
+}
+function needNames(){
+  var bad=false;['first','last','period'].forEach(function(id){var e=$(id);var b=!e.value.trim();e.classList.toggle('bad',b);if(b)bad=true});
+  return bad;
+}
+window.__refresh=function(){render();persist()};
+document.addEventListener('input',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){if(t.classList.contains('bad')&&t.value.trim())t.classList.remove('bad');render();persist()}});
+document.addEventListener('change',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){render();persist()}});
+$('save').addEventListener('click',function(){
+  if(needNames()){msg('Type your first name, last name, and period before you save.','err');return}
+  var f=fname()+'-'+PACKET+'-PROGRESS.json';download(f,collect(false));
+  msg('Saved '+f+'. Keep that file. Use Load Progress later. Do not upload it to Canvas until you are finished.','ok');
+});
+$('loadBtn').addEventListener('click',function(){$('loadFile').value='';$('loadFile').click()});
+$('loadFile').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);if(!d||d.packet!==PACKET)throw 0;apply(d);persist();msg('Progress loaded. Pick up where you left off.','ok')}
+    catch(e){msg('That file is not a saved file from this assignment. Choose the file that ends in -'+PACKET+'-PROGRESS.json.','err')}};
+  r.readAsText(f);
+});
+$('finish').addEventListener('click',function(){
+  if(missing().length){msg('Not finished yet. Read the line below to see what is missing.','err');render();return}
+  var d=new Date();$('date').value=(d.getMonth()+1)+'/'+d.getDate()+'/'+d.getFullYear();
+  var f=fname()+'-'+PACKET+'.json';download(f,collect(true));persist();
+  msg('Finished! Your file '+f+' downloaded. Upload that file to Canvas.','ok');
+});
+try{var raw=localStorage.getItem(STORE);if(raw){var d0=JSON.parse(raw);if(d0&&d0.packet===PACKET)apply(d0)}}catch(e){}
+if(typeof init==='function')init();
+render();
+})();
+</script></body></html>

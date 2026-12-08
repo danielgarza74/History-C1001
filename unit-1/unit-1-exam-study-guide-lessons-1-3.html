@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit Exam Study Guide 1 · Colonies, Revolution, and Republic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<style>
+:root{
+  --bg:#F5F1E6; --paper:#FCFBF8; --maroon:#1E4661; --ink:#0B2239; --brown:#60563A;
+  --keybg:#FBF7ED; --keyline:#E2C981; --rule:#D4D4CE; --line:#AAAFAF; --ok:#3F6B3A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Verdana,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
+header.hero{padding:34px 0 14px;border-bottom:3px solid #E2C981}
+.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:700;color:#7C6F47}
+h1{margin:.15em 0 .05em;font-size:34px;line-height:1.15;color:var(--maroon)}
+.sub{margin:0;font-weight:600;color:var(--brown)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.meta label{flex:1 1 180px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--brown)}
+.meta input[readonly]{background:#E5E3DA;color:var(--brown);cursor:not-allowed}
+.meta input{display:block;width:100%;margin-top:3px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit}
+.bigq,.howto{background:var(--paper);border:1px solid var(--line);border-left:6px solid #E2C981;border-radius:6px;padding:12px 16px;margin:18px 0}
+.bigq p,.howto p{margin:.3em 0}
+.bigq .how{font-size:14px;color:var(--brown)}
+.howto{font-size:14.5px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--rule)}
+.bar .row{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;color:var(--brown)}
+.track{flex:1;height:10px;border-radius:6px;background:#D9D8D1;overflow:hidden}
+.fill{height:100%;width:0;background:#E2C981;transition:width .3s}
+.btn{border:1px solid var(--maroon);background:var(--paper);color:var(--maroon);padding:5px 12px;border-radius:6px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--maroon);color:#fff}
+h2.part{margin:38px 0 10px;font-size:21px;color:var(--maroon);border-bottom:1px solid var(--rule);padding-bottom:4px}
+.obj{background:#F9F4E9;border-radius:6px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.obj p{margin:.35em 0}
+.obj .im{color:var(--maroon)}
+.reading,.source,.visual{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:16px 0}
+.rtitle{font-weight:800;letter-spacing:.04em;color:var(--maroon);font-size:15px;margin-bottom:6px}
+.rtitle span{color:var(--line);margin:0 4px}
+.reading p{margin:.55em 0}
+.sub{font-size:13px;color:var(--brown);margin:8px 0 3px}
+.note{font-size:14px;color:var(--brown);font-style:italic;align-self:center}
+.tintro{margin:18px 0 -6px;font-size:15px}
+.help{font-size:13.5px;color:var(--brown);background:var(--keybg);border-radius:5px;padding:6px 10px}
+.cite{font-size:12.5px;color:var(--brown);font-style:normal;margin:.5em 0 0}
+.intro{font-style:italic;font-size:14.5px}
+blockquote{margin:10px 0;padding:8px 16px;border-left:4px solid var(--maroon);background:#FAF7EE;font-size:16.5px}
+figure{margin:12px 0;text-align:center}
+figure img{max-width:min(100%,600px);height:auto;border:1px solid var(--line);border-radius:4px;cursor:zoom-in}
+figure.zoom img{max-width:100%;cursor:zoom-out}
+figcaption{text-align:left;margin-top:8px}
+.tbl{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:16px 0;background:var(--paper)}
+.thead{background:var(--maroon);color:#fff;font-weight:700;padding:8px 14px;font-size:14px}
+.trow{display:grid;grid-template-columns:minmax(150px,32%) 1fr;gap:14px;padding:12px 14px;border-top:1px solid var(--rule)}
+.tl .qp{font-size:13.5px;color:var(--brown);margin-top:2px}
+.ask,.cer{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:16px 0}
+.cer{display:grid;grid-template-columns:minmax(120px,22%) 1fr;gap:14px;margin:10px 0}
+.cl b{display:block;color:var(--maroon)}
+.cl span{font-size:13px;color:var(--brown)}
+textarea{width:100%;min-height:74px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font:inherit;resize:vertical;line-height:1.5}
+textarea:focus,input:focus{outline:2px solid var(--maroon);outline-offset:1px}
+textarea[hidden]{display:none}
+.mcq{margin:10px 0;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--paper)}
+.mcq .stem{font-weight:bold;margin:0 0 6px}
+.mcq label.opt{display:flex;gap:8px;align-items:flex-start;padding:4px 6px;border-radius:4px;cursor:pointer;line-height:1.4}
+.mcq label.opt:hover{background:var(--keybg)}
+.mcq input[type=radio]{margin-top:4px;accent-color:var(--maroon)}
+.mcq.done{border-color:var(--ok)}
+textarea.done{border-color:var(--ok);background:#FBFFF8}
+.key{background:var(--keybg);border-left:4px solid var(--keyline);border-radius:4px;padding:8px 12px;margin-top:8px;font-size:14.5px;color:#7C6F47}
+.checks{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:16px 0;display:grid;gap:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.chk input{margin-top:6px;accent-color:var(--maroon)}
+.finish{text-align:center;margin:26px 0}
+.status{font-size:14px;font-weight:600;color:var(--brown);margin-bottom:10px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn.primary{background:var(--maroon);color:#fff}
+.btn.primary:disabled{background:#AFB3B2;border-color:#AFB3B2;color:#fff;cursor:not-allowed}
+.btn.primary:disabled:hover{background:#AFB3B2}
+.link{background:none;border:0;color:var(--brown);text-decoration:underline;cursor:pointer;font:inherit;font-size:13px;margin-top:14px}
+input.bad{border-color:#B3261E;background:#FFF1EF}
+.msg{display:none;margin:12px auto;padding:10px 14px;border-radius:6px;background:#EDF5E8;border:1px solid var(--ok);color:var(--ok);font-weight:600;max-width:600px}
+.msg.err{background:#FFF1EF;border-color:#B3261E;color:#8C1D18}
+footer{margin-top:34px;padding-top:10px;border-top:1px solid var(--rule);font-size:12px;letter-spacing:.04em;color:var(--maroon);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media (max-width:620px){.trow,.cer{grid-template-columns:1fr;gap:6px}h1{font-size:27px}}
+@media print{
+  body{background:#fff;font-size:12.5px}.bar,.finish,.btn,.msg{display:none!important}
+  .reading,.source,.visual,.tbl,.ask,.cer,.obj,.checks{break-inside:avoid}
+  textarea{border:1px solid #bbb;min-height:60px}
+}
+
+/* ---- paged layout ---- */
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1200px;margin:0 auto}
+.layout .wrap{max-width:900px;width:100%;padding:0 30px 60px}
+.side{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:26px 16px 30px 18px;background:#F4E4D6;border-right:1px solid var(--rule)}
+.side-head{padding-bottom:12px;margin-bottom:12px;border-bottom:3px solid #0F6B66}
+.side-title{font-size:18px;line-height:1.25;font-weight:800;color:var(--maroon);margin-top:2px}
+.toc,.toc ul{list-style:none;margin:0;padding:0}
+.toc>li{margin:0 0 10px}
+.toc-part{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:9px 10px;border-radius:7px;border:1px solid transparent;color:var(--ink);text-decoration:none}
+.toc-part:hover{background:var(--paper);border-color:var(--rule)}
+.toc-part .pn{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
+.toc-part .pt{grid-column:1/2;font-size:14.5px;font-weight:600;line-height:1.3}
+.toc-part .cnt{grid-row:1/3;grid-column:2;align-self:center;font-size:12px;font-weight:700;color:var(--brown);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:1px 8px;white-space:nowrap}
+.toc li.complete .cnt{background:var(--ok);border-color:var(--ok);color:#fff}
+.toc li.active>.toc-part{background:var(--maroon);border-color:var(--maroon)}
+.toc li.active>.toc-part .pn,.toc li.active>.toc-part .pt{color:#fff}
+.toc-sub{margin:4px 0 0 12px!important;border-left:2px solid var(--rule)}
+.toc-sub a{display:block;padding:4px 8px 4px 12px;font-size:13px;line-height:1.3;color:var(--brown);text-decoration:none;border-radius:0 5px 5px 0}
+.toc-sub a b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon)}
+.toc-sub a:hover{background:var(--paper)}
+.toc li.active .toc-sub{border-left-color:var(--maroon)}
+section.page{display:none;scroll-margin-top:200px}
+section.page.active{display:block}
+section.page>h2.part:first-child{margin-top:26px}
+.reading,.source,.visual{scroll-margin-top:64px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:34px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.pager a{flex:0 1 48%;display:block;padding:10px 14px;border:1px solid var(--maroon);border-radius:7px;background:var(--paper);color:var(--maroon);text-decoration:none;font-size:14px;font-weight:600;line-height:1.3}
+.pager a small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brown)}
+.pager a:hover{background:var(--maroon);color:#fff}
+.pager a:hover small{color:#fff}
+.pager a.next{margin-left:auto;text-align:right}
+@media (max-width:900px){
+  .layout{display:block}
+  .layout .wrap{padding:0 18px 60px}
+  .side{position:static;height:auto;overflow:visible;padding:14px 18px 10px;border-right:0;border-bottom:1px solid var(--rule)}
+  .side-head{display:none}
+  .toc{display:flex;flex-wrap:wrap;gap:8px}
+  .toc>li{margin:0;flex:1 1 150px}
+  .toc-part{height:100%;background:var(--paper);border-color:var(--rule)}
+  .toc-sub{display:none}
+}
+@media print{
+  .side,.pager{display:none!important}
+  .layout{display:block}
+  section.page{display:block!important}
+}
+/* ---- Interactive Reading design layer ----
+   Layout: sidebar of Parts + one Part per page; readings set like a book (serif),
+   student work set like a workbook (sans, tinted "Your turn" zones). */
+:root{
+  --accent2:#E2C981;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;
+  --sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --accent-ink:color-mix(in srgb,var(--accent2) 62%,var(--ink));
+  --tint:color-mix(in srgb,var(--accent2) 7%,var(--paper));
+  --tint-line:color-mix(in srgb,var(--accent2) 28%,var(--rule));
+  --soft:color-mix(in srgb,var(--maroon) 5%,var(--bg));
+  --shadow:0 1px 2px color-mix(in srgb,var(--ink) 6%,transparent),0 8px 24px -12px color-mix(in srgb,var(--ink) 22%,transparent);
+}
+body{font:17px/1.6 var(--sans);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+.cnt,#pct{font-variant-numeric:lining-nums tabular-nums}
+h1,h2,.side-title,.toc-part .pt,.pager a{font-family:var(--serif)}
+h1,h2{text-wrap:balance}
+
+/* hero */
+header.hero{padding:28px 0 0;border:0}
+.hero-band{position:relative;overflow:hidden;border-radius:16px;padding:34px 34px 30px;color:#fff;
+  background-color:var(--maroon);
+  background-image:linear-gradient(100deg,color-mix(in srgb,var(--maroon) 97%,transparent) 35%,color-mix(in srgb,var(--maroon) 72%,transparent)),var(--hero-img,none);
+  background-size:cover;background-position:center}
+.hero-band .eyebrow{color:color-mix(in srgb,#fff 82%,var(--maroon));font-size:13px;letter-spacing:.18em}
+.hero-band h1{color:#fff;font-size:clamp(32px,5vw,48px);font-weight:700;line-height:1.08;margin:.2em 0 .25em;max-width:15em}
+.hero-band .sub{color:color-mix(in srgb,#fff 88%,var(--maroon));font-size:16px;font-weight:500;margin:0;max-width:40em}
+.hero-num{position:absolute;right:22px;bottom:-34px;font:700 190px/1 var(--serif);color:#fff;opacity:.16;pointer-events:none;user-select:none}
+.meta{gap:14px;margin:18px 0 0;padding:18px 20px;background:var(--paper);border:1px solid var(--rule);border-radius:12px}
+.meta label{font-size:12px;letter-spacing:.1em}
+.meta input{border-radius:8px;padding:9px 11px;margin-top:5px}
+
+/* sticky progress bar */
+.bar{top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:10px 0}
+.track{height:8px;background:color-mix(in srgb,var(--rule) 55%,var(--paper))}
+.fill{background:var(--accent2)}
+.btn{border-radius:8px;font-family:var(--sans);font-size:14px}
+
+/* big question + how to work */
+.bigq{border:0;border-radius:14px;background:var(--tint);padding:20px 24px;margin:22px 0 14px}
+.bigq .eyebrow{color:var(--accent-ink)}
+.bigq>p:not(.how){font:500 22px/1.4 var(--serif);color:var(--ink);margin:.35em 0}
+.bigq .how{font-size:15px}
+.howto{border:1px dashed var(--line);border-radius:12px;background:transparent;font-size:15px;color:var(--brown);padding:12px 18px}
+
+/* part opener */
+.parthead{margin:30px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+section.page>.parthead:first-child{margin-top:26px}
+.pkicker{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink)}
+.pkicker span{color:var(--brown);opacity:.65;font-weight:700}
+h2.part{margin:.1em 0 0;padding:0;border:0;font-size:clamp(28px,4vw,36px);line-height:1.15;color:var(--maroon)}
+.obj{background:var(--soft);border:1px solid var(--rule);border-radius:12px;padding:14px 20px;font-size:15.5px}
+.eyebrow{font-size:12px}
+
+/* readings, sources, visuals: the "book" */
+.reading,.source,.visual{border:1px solid var(--rule);border-radius:14px;padding:24px 30px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.rtitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:12px;letter-spacing:0}
+.rtitle .rlabel{margin:0;font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--maroon);padding:6px 10px 5px;border-radius:999px;transform:translateY(-3px)}
+.source .rtitle .rlabel{background:var(--accent-ink)}
+.visual .rtitle .rlabel{background:transparent;color:var(--maroon);box-shadow:inset 0 0 0 1.5px var(--maroon)}
+.rtitle .rname{margin:0;font:700 24px/1.2 var(--serif);color:var(--ink)}
+.reading p{font:19px/1.68 var(--serif);max-width:68ch}
+.reading p.help{font:14.5px/1.5 var(--sans)}
+.reading p.cite{font:13px/1.5 var(--sans)}
+.reading p,.rname,blockquote,.intro,h1,h2,.bigq>p{font-variant-numeric:lining-nums}
+.intro{font:italic 17px/1.55 var(--serif);color:var(--brown)}
+blockquote{position:relative;margin:16px 0;padding:6px 6px 6px 50px;border:0;background:transparent;font:italic 21px/1.55 var(--serif);color:var(--ink)}
+blockquote::before{content:"\201C";position:absolute;left:0;top:-14px;font:700 76px/1 var(--serif);color:var(--accent2);opacity:.85}
+.help{border-radius:8px;font-size:14.5px;padding:8px 12px}
+.cite{font-size:13px;color:var(--line);color:color-mix(in srgb,var(--brown) 80%,var(--paper))}
+figure img{max-width:100%;border-radius:8px;box-shadow:var(--shadow);border-color:var(--rule)}
+
+/* student work: the "workbook" */
+.tintro{margin:28px 0 -8px;font-size:16px}
+.tintro::before,.ask::before{content:"Your turn";display:block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px}
+.tbl{border:1px solid var(--tint-line);border-radius:14px;background:var(--tint);box-shadow:none}
+.thead{background:transparent;color:var(--ink);border-bottom:1px solid var(--tint-line);font-size:15px;padding:12px 18px}
+.trow{padding:14px 18px;border-top:0}
+.trow+.trow{border-top:1px solid color-mix(in srgb,var(--tint-line) 60%,transparent)}
+.tl b{font-size:16px}
+.ask{background:var(--tint);border:1px solid var(--tint-line);border-radius:14px;padding:16px 20px}
+.ask>p{margin:0 0 10px}
+.cer{background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:14px 18px}
+.cl b{font:700 19px/1.2 var(--serif)}
+textarea{border-radius:10px;border-color:color-mix(in srgb,var(--line) 70%,var(--paper));background:#fff;font-size:16.5px;padding:10px 12px;transition:border-color .15s,box-shadow .15s}
+textarea:focus,input:focus{outline:none;border-color:var(--accent2);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent2) 22%,transparent)}
+textarea.done{border-color:color-mix(in srgb,var(--ok) 60%,var(--paper));background:#fff;box-shadow:inset 3px 0 0 var(--ok)}
+.checks{background:var(--tint);border:1px solid var(--tint-line);border-radius:14px;padding:16px 20px}
+.finish{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:22px 20px;box-shadow:var(--shadow)}
+.btn.primary{padding:8px 16px}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid color-mix(in srgb,var(--accent2) 55%,transparent);outline-offset:2px}
+
+/* sidebar polish */
+.side{background:var(--soft)}
+.side-head{border-bottom-color:var(--accent2)}
+.side-title{font-size:21px}
+.toc-part .pt{font-size:16px;font-weight:700}
+.pager a{font-size:16px}
+.pager a small{font-family:var(--sans)}
+
+@media (max-width:620px){
+  .hero-band{padding:24px 20px 22px;border-radius:12px}
+  .hero-num{font-size:130px;bottom:-22px;right:10px}
+  .reading,.source,.visual{padding:18px 18px 14px;border-radius:12px}
+  .reading p{font-size:18px}
+  .rtitle .rname{font-size:21px}
+  blockquote{padding-left:36px;font-size:19px}
+  blockquote::before{font-size:60px;top:-10px}
+}
+@media (prefers-reduced-motion:reduce){textarea{transition:none}html{scroll-behavior:auto}}
+@media print{
+  .hero-band{background:none!important;color:var(--ink);padding:0}
+  .hero-band h1,.hero-band .eyebrow,.hero-band .sub{color:var(--ink)}
+  .hero-num{display:none}
+  .reading,.source,.visual,.finish{box-shadow:none}
+}
+
+/* ---- glass + depth layer ----
+   A fixed wash of the chapter's colors sits behind everything; panels are frosted
+   glass over it. Reading text stays on a near-solid surface for legibility. */
+:root{
+  --glass:color-mix(in srgb,var(--paper) 62%,transparent);
+  --glass-strong:color-mix(in srgb,var(--paper) 86%,transparent);
+  --glass-tint:color-mix(in srgb,var(--tint) 66%,transparent);
+  --glass-edge:color-mix(in srgb,#fff 70%,transparent);
+  --glass-hi:inset 0 1px 0 color-mix(in srgb,#fff 85%,transparent),inset 0 -1px 0 color-mix(in srgb,var(--ink) 5%,transparent);
+  --depth:0 1px 1px color-mix(in srgb,var(--ink) 5%,transparent),0 3px 6px -2px color-mix(in srgb,var(--ink) 8%,transparent),0 18px 40px -16px color-mix(in srgb,var(--ink) 30%,transparent);
+  --depth-up:0 2px 2px color-mix(in srgb,var(--ink) 6%,transparent),0 8px 14px -4px color-mix(in srgb,var(--ink) 12%,transparent),0 28px 56px -18px color-mix(in srgb,var(--ink) 38%,transparent);
+}
+body{background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(42vmax 42vmax at 8% 6%,color-mix(in srgb,var(--maroon) 30%,transparent),transparent 70%),
+    radial-gradient(38vmax 38vmax at 96% 22%,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 70%),
+    radial-gradient(46vmax 40vmax at 70% 104%,color-mix(in srgb,var(--maroon) 20%,transparent),transparent 70%),
+    radial-gradient(30vmax 30vmax at 20% 88%,color-mix(in srgb,var(--accent2) 16%,transparent),transparent 70%)}
+.glassy,.side,.bar,.meta,.reading,.source,.visual,.obj,.howto,.tbl,.ask,.cer,.checks,.finish,.pager a,.bigq{
+  border:1px solid var(--glass-edge)!important}
+.side{background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-width:0 1px 0 0!important;box-shadow:var(--glass-hi)}
+.bar{background:color-mix(in srgb,var(--bg) 55%,transparent);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-width:0 0 1px!important;border-radius:0 0 14px 14px;padding-inline:14px;margin-inline:-14px}
+.meta,.obj,.howto,.checks,.finish{background:var(--glass);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.howto{border-style:solid!important}
+.bigq{background:var(--glass-tint);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.reading,.source,.visual{background:var(--glass-strong);backdrop-filter:blur(20px) saturate(1.2);-webkit-backdrop-filter:blur(20px) saturate(1.2);box-shadow:var(--glass-hi),var(--depth)}
+.tbl,.ask,.cer{background:var(--glass-tint);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--glass-hi),var(--depth)}
+.thead{border-bottom-color:var(--glass-edge)}
+.trow+.trow{border-top-color:var(--glass-edge)}
+/* answer boxes sit "pressed into" the glass */
+textarea,.meta input{background:color-mix(in srgb,#fff 82%,transparent);border-color:color-mix(in srgb,var(--line) 45%,transparent);box-shadow:inset 0 2px 4px color-mix(in srgb,var(--ink) 10%,transparent),inset 0 0 0 1px color-mix(in srgb,#fff 50%,transparent)}
+.meta input[readonly]{background:color-mix(in srgb,var(--rule) 45%,transparent)}
+textarea:focus,.meta input:focus{background:#fff;box-shadow:inset 0 2px 4px color-mix(in srgb,var(--ink) 8%,transparent),0 0 0 3px color-mix(in srgb,var(--accent2) 25%,transparent)}
+textarea.done{background:color-mix(in srgb,#fff 90%,transparent);box-shadow:inset 3px 0 0 var(--ok),inset 0 2px 4px color-mix(in srgb,var(--ink) 8%,transparent)}
+/* raised, tactile controls */
+.toc-part,.pager a,.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.toc-part:hover{background:var(--glass-strong);border-color:var(--glass-edge);box-shadow:var(--glass-hi),var(--depth);transform:translateY(-1px)}
+.toc li.active>.toc-part{background:linear-gradient(180deg,color-mix(in srgb,var(--maroon) 88%,#fff),var(--maroon));box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 10px 22px -10px color-mix(in srgb,var(--maroon) 80%,transparent);transform:translateY(-1px)}
+.toc-part .cnt{background:var(--glass-strong);border-color:var(--glass-edge);box-shadow:var(--glass-hi)}
+.pager a{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--glass-hi),var(--depth)}
+.pager a:hover{transform:translateY(-3px);box-shadow:var(--glass-hi),var(--depth-up)}
+.btn{background:var(--glass-strong);box-shadow:var(--glass-hi),0 2px 6px -2px color-mix(in srgb,var(--ink) 20%,transparent)}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(180deg,color-mix(in srgb,var(--maroon) 85%,#fff),var(--maroon));box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 8px 18px -8px color-mix(in srgb,var(--maroon) 85%,transparent)}
+.btn:active{transform:translateY(1px)}
+.rtitle .rlabel{box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 35%,transparent),0 3px 8px -3px color-mix(in srgb,var(--ink) 45%,transparent)}
+.visual .rtitle .rlabel{box-shadow:inset 0 0 0 1.5px var(--maroon)}
+.fill{background:linear-gradient(90deg,color-mix(in srgb,var(--accent2) 70%,#fff),var(--accent2));box-shadow:0 0 12px color-mix(in srgb,var(--accent2) 55%,transparent)}
+.track{box-shadow:inset 0 1px 2px color-mix(in srgb,var(--ink) 15%,transparent)}
+/* 3D title band: tilts toward the pointer, with a moving sheen */
+.hero-stage{perspective:1100px}
+.hero-band{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 30%,transparent),0 2px 4px color-mix(in srgb,var(--ink) 10%,transparent),0 30px 60px -24px color-mix(in srgb,var(--maroon) 75%,transparent);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.hero-band::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(600px circle at var(--mx,70%) var(--my,0%),color-mix(in srgb,#fff 22%,transparent),transparent 45%)}
+.hero-band>*{transform:translateZ(36px)}
+.hero-band .hero-num{transform:translateZ(14px);opacity:.2;text-shadow:0 1px 0 color-mix(in srgb,#fff 40%,transparent),0 18px 30px color-mix(in srgb,#000 35%,transparent)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  :root{--glass:color-mix(in srgb,var(--paper) 94%,transparent);--glass-tint:var(--tint)}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-band{transform:none!important;transition:none}
+  .toc-part,.pager a,.btn{transition:none}
+  .pager a:hover,.toc-part:hover,.btn:hover{transform:none}
+}
+@media (max-width:900px){.side{border-width:0 0 1px!important}.bar{margin-inline:0;border-radius:0}}
+@media print{
+  body::before{display:none}
+  .side,.bar,.meta,.reading,.source,.visual,.obj,.howto,.tbl,.ask,.cer,.checks,.finish,.bigq{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#fff!important;box-shadow:none!important;border-color:#ccc!important}
+  .hero-band{transform:none!important;box-shadow:none}
+  .hero-band::after{display:none}
+}
+.msg,.status{overflow-wrap:anywhere}
+
+/* ---- teacher answer key ---- */
+.key{border:0;border-left:4px solid var(--keyline);border-radius:8px;background:color-mix(in srgb,var(--keybg) 85%,transparent);color:var(--ink);font:15px/1.5 var(--sans);padding:9px 13px;margin-top:8px}
+.key b{color:var(--accent-ink);letter-spacing:.06em}
+.key-mode .cnt,.key-mode #pct,.key-mode .track{display:none}
+.key-mode .hero-band .eyebrow{color:#fff}
+.cl span{display:block;line-height:1.4;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="side" aria-label="Sections">
+<div class="side-head"><div class="eyebrow">UNIT EXAM STUDY GUIDE 1</div><div class="side-title">Colonies, Revolution, and Republic</div></div>
+<ol class="toc">
+<li><a class="toc-part" href="#part-1"><span class="pn">Part 1</span><span class="pt">Lesson 1 · Colonial America and the Imperial Crisis (1603–1776 · Textbook Chapters 2, 3, 4)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-2"><span class="pn">Part 2</span><span class="pt">Lesson 2 · Revolution and the Meaning of Independence (1776–1786 · Textbook Chapter 5)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms-2"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know-2"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-3"><span class="pn">Part 3</span><span class="pt">Lesson 3 · Constitution and the Contested Early Republic (1781–1815 · Textbook Chapters 6, 7)</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#key-terms-3"><b>Key Terms</b>Know every term</a></li><li><a href="#sources-to-know-3"><b>Sources to Know</b>What to remember</a></li></ul></li>
+<li><a class="toc-part" href="#part-4"><span class="pn">Part 4</span><span class="pt">Timeline and Historians’ Arguments</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#timeline"><b>Timeline</b>1603–1815</a></li><li><a href="#historians"><b>Historians</b>Arguments to recognize</a></li></ul></li>
+<li><a class="toc-part" href="#part-5"><span class="pn">Part 5</span><span class="pt">Practice Stimulus Sets</span><span class="cnt"></span></a><ul class="toc-sub"><li><a href="#practice-1-3"><b>Practice 1–3</b>“Sinners in the Hands of an Angry God”</a></li><li><a href="#practice-4-6"><b>Practice 4–6</b>Abigail Adams and Prince Hall</a></li><li><a href="#practice-7-9"><b>Practice 7–9</b>Marbury v. Madison and the Louisiana Purchase</a></li></ul></li>
+<li><a class="toc-part" href="#part-6"><span class="pn">Part 6</span><span class="pt">Short Essay Prep</span><span class="cnt"></span></a></li>
+</ol>
+</nav>
+<div class="wrap">
+<div class="bar"><div class="row"><span id="pct">0 of 0 answered</span><div class="track"><div class="fill" id="fill"></div></div><button class="btn" onclick="window.print()">Print</button></div></div>
+
+<section class="page" id="part-1" aria-label="Part 1">
+<header class="hero">
+  <div class="hero-stage"><div class="hero-band"><div class="eyebrow">UNIT EXAM STUDY GUIDE 1</div>
+  <h1>Colonies, Revolution, and Republic</h1>
+  <p class="sub">1603–1815 | Lessons 1–3</p></div></div>
+  <div class="meta">
+    <label>FIRST NAME *<input id="f_first" type="text" autocomplete="given-name"></label>
+    <label>LAST NAME *<input id="f_last" type="text" autocomplete="family-name"></label>
+    <label>PERIOD *<input id="f_period" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 3"></label>
+    <label>DATE (fills in when you finish)<input id="f_date" type="text" readonly tabindex="-1" placeholder="Automatic"></label>
+  </div>
+</header>
+
+<div class="bigq"><div class="eyebrow">GET READY</div><p>Be ready to explain the key terms, sources, and arguments of Lessons 1–3, and to defend a claim with evidence and a Counter-Argument.</p></div>
+<div class="howto"><b>How to work:</b> Study each Lesson Part: read the Big idea, Key Terms, and Sources to Know, then write your Claim, Evidence, and Counter-Argument for every Focus Question. Finish with the timeline, the practice sets, and your essay plans. Your work saves on this device as you type. Use <b>Save Progress</b> at the bottom of the last Part to download a backup file, and <b>Load Progress</b> to continue later. Enter your first name, last name, and period; the date fills in by itself when you finish. The <b>Finished</b> button unlocks only when every box, every practice question, and all three required fields are done.</div>
+
+<header class="parthead"><div class="pkicker">Part 1 <span>of 6</span></div><h2 class="part">Lesson 1 · Colonial America and the Imperial Crisis (1603–1776 · Textbook Chapters 2, 3, 4)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> English colonies grew by taking Native land and by relying on indentured servants and, increasingly, race-based chattel slavery, while colonists built habits of self-government. After the French and Indian War, Britain tried to tighten control and raise revenue, and colonial resistance moved from protest to independence.</p></div>
+<section class="reading" id="key-terms"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>Joint-Stock Companies</b> — Businesses in which investors bought shares to fund colonies and shared profits while limiting personal losses; the Virginia Company founded Jamestown.</p><p><b>Puritans</b> — English Protestants who settled New England to build godly communities, and who limited political rights to church members.</p><p><b>Powhatan Confederacy</b> — Alliance of Algonquian-speaking peoples in Virginia that traded with, then fought, the Jamestown settlers.</p><p><b>Tobacco</b> — Cash crop that made the Chesapeake profitable and drove demand for labor, first indentured and then enslaved.</p><p><b>Mayflower Compact</b> — 1620 agreement among Plymouth's male passengers to form a civil body politic and obey laws made for the general good.</p><p><b>King Philip's War (1675–1678)</b> — Devastating New England war between colonists and Native nations led by Metacom (King Philip); it ended with Native defeat.</p><p><b>Indentured servants</b> — Workers who agreed to serve for a set number of years in exchange for passage to America.</p><p><b>Triangular trade</b> — Atlantic trade pattern linking Europe, Africa, and the Americas, in which enslaved Africans were a central commodity.</p><p><b>Middle Passage</b> — The brutal Atlantic voyage that carried enslaved Africans to the Americas.</p><p><b>Chattel slavery</b> — A system in which enslaved people are treated as property that can be bought, sold, and inherited.</p><p><b>Slave codes</b> — Colonial laws that defined enslaved people as property and controlled their movement, work, and punishment.</p><p><b>Great Awakening</b> — Religious revival of the 1730s–1740s that stressed personal conversion and spread across colonial lines.</p><p><b>Mercantilism</b> — Economic idea that colonies should supply raw materials and markets so the mother country grows wealthier and stronger.</p><p><b>Navigation Acts (1651–1775)</b> — British laws regulating colonial trade so that goods moved on English ships and to English benefit.</p><p><b>French and Indian War (Seven Years' War) (1756–1763)</b> — War in which Britain defeated France and gained Canada and land east of the Mississippi but ended with heavy debt.</p><p><b>Proclamation Act of 1763</b> — Royal order forbidding colonial settlement west of the Appalachian divide to reduce conflict with Native nations.</p><p><b>Stamp Act (1765)</b> — Parliament's first direct tax on colonists, on printed goods, which provoked protest and a boycott.</p><p><b>Sons of Liberty</b> — Colonial groups that organized protests and sometimes violence against British taxes beginning with the Stamp Act.</p><p><b>Boston Tea Party (1773)</b> — Protest in which colonists destroyed East India Company tea; Parliament answered with the Coercive Acts.</p><p><b>Declaration of Independence (1776)</b> — Document that declared the colonies independent and justified separation by natural rights and a list of grievances.</p></section>
+<section class="reading" id="sources-to-know"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Mayflower Compact (1620)</b> — Covenant to rule themselves by laws for the general good, yet with promised obedience and loyalty to the king; not a democracy for all.</p><p><b>Bacon's Manifesto (1676)</b> — Frontier grievances against Governor Berkeley and Native peoples; joins class conflict with settler colonialism.</p><p><b>Virginia slave laws (1662–1670)</b> — Slavery made hereditary and tied to race; baptism did not bring freedom; shows slavery built by law.</p><p><b>Jonathan Edwards, “Sinners in the Hands of an Angry God” (1741)</b> — Revival preaching that stressed personal conversion; challenged established ministers.</p><p><b>Royal Proclamation (1763)</b> — Reserved western land for Native nations; angered colonists and speculators; asserted Crown control.</p><p><b>Declaration of Independence (1776)</b> — Natural rights, consent of the governed, and right to abolish government; list of grievances.</p><p><b>Morgan vs. Coombs on racial slavery</b> — Debate over whether Bacon's Rebellion or earlier profit and law drove the rise of racial slavery.</p><p><b>Bailyn vs. Nash on the Revolution's origins</b> — Fear of a plot against liberty (ideas) versus social and economic tension among ordinary people.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> What were the characteristics of the English colonies in the Chesapeake region, the Carolinas, the middle colonies, and New England prior to 1700? Write a Claim, Evidence, and a Counter-Argument. Think about: Chesapeake: tobacco, servants, Jamestown and Maryland; New England: Puritan religious purpose, towns, trade; Carolinas and middle colonies: Barbados connection, diversity, Pennsylvania.</p><textarea id="q1" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> In what ways did English colonists and Native Americans respond to each other's presence? Write a Claim, Evidence, and a Counter-Argument. Think about: Trade and alliance (Powhatan, Pocahontas); Conflict over land: Pequot War, King Philip's War, Bacon's Rebellion; Missionary efforts and the Iroquois League.</p><textarea id="q2" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> What were the differences and similarities among the southern, New England, and middle colonies? What was the role of indentured servants, enslaved Indigenous people, and enslaved Africans? Write a Claim, Evidence, and a Counter-Argument. Think about: Southern plantation agriculture versus New England trade and middle colony grain; Servants first, then growing reliance on enslaved Africans; Enslaved Native Americans in the colonial labor system.</p><textarea id="q3" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> How did race-based chattel slavery develop during the seventeenth century, and in what ways did it impact colonial America? Write a Claim, Evidence, and a Counter-Argument. Think about: Slave codes and the law of inheritance; Fewer indentured servants, more Africans; Resistance: freedom seekers and rebellions.</p><textarea id="q4" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> How did the Enlightenment and Great Awakening shape American religious thought? Write a Claim, Evidence, and a Counter-Argument. Think about: Newton, Deism, and Franklin; Edwards and Whitefield; Heart versus head; women and revivals.</p><textarea id="q5" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 6.</b> How did the French and Indian War change relations among the European powers in North America? Write a Claim, Evidence, and a Counter-Argument. Think about: Albany Plan and the war in North America; Treaty of Paris (1763): Britain's gains; Pontiac's Rebellion and the Proclamation Line.</p><textarea id="q6" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 7.</b> How did the British tighten control after the French and Indian War, and how did the colonies respond? Write a Claim, Evidence, and a Counter-Argument. Think about: Sugar Act, Quartering Act, Stamp Act; Whig view; nonimportation and Sons of Liberty; Repeal and the Townshend Acts.</p><textarea id="q7" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 8.</b> What were the underlying factors in the events of the 1770s that led the colonists to declare their independence? Write a Claim, Evidence, and a Counter-Argument. Think about: Boston Massacre, Gaspée, Tea Party, Coercive Acts; First Continental Congress, Lexington and Concord, Bunker Hill; Common Sense and Jefferson's Declaration; contradictions of freedom and slavery.</p><textarea id="q8" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="next" href="#part-2"><small>Next &rarr;</small>Part 2 · Lesson 2 · Revolution and the Meaning of Independence (1776–1786 · Textbook Chapter 5)</a></nav>
+</section>
+<section class="page" id="part-2" aria-label="Part 2">
+<header class="parthead"><div class="pkicker">Part 2 <span>of 6</span></div><h2 class="part">Lesson 2 · Revolution and the Meaning of Independence (1776–1786 · Textbook Chapter 5)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> The Revolution was a war against Britain and a civil war among colonists. Americans won with French aid after key turning points, and independence set off political and social change that expanded liberty for some while leaving slavery, women's subordination, and Native dispossession largely in place.</p></div>
+<section class="reading" id="key-terms-2"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>Hessians</b> — German soldiers hired by Britain; Washington defeated a force of them at Trenton.</p><p><b>Citizen-soldiers</b> — Ordinary farmers and artisans who fought for short periods and returned home, central to Patriot ideals and military problems.</p><p><b>Continental Army</b> — The regular army created by Congress under General Washington.</p><p><b>Militias</b> — Local part-time units of citizen-soldiers, useful in emergencies but unreliable for long campaigns.</p><p><b>Battle of Trenton (1776)</b> — Washington's surprise December victory that revived Patriot morale.</p><p><b>Battles of Saratoga (1777)</b> — American victory in New York that helped win a French alliance.</p><p><b>Treaty of Alliance (1778)</b> — Agreement in which France recognized the United States and pledged military aid.</p><p><b>Valley Forge (1777–1778)</b> — Winter camp of the Continental Army marked by hunger and cold but also training and discipline.</p><p><b>Battle of Yorktown (1781)</b> — Decisive American and French victory in Virginia that trapped Cornwallis's army.</p><p><b>Treaty of Paris (1783)</b> — Peace in which Britain recognized American independence and a western boundary at the Mississippi.</p><p><b>Republican ideology</b> — Belief that government rests on the consent of virtuous citizens and rejects monarchy and hereditary privilege.</p><p><b>State constitutions</b> — Written plans of government adopted by new states, with varied rules on voting and rights.</p><p><b>Articles of Confederation</b> — First national government, a weak league of states with no power to tax individuals.</p><p><b>Virginia Statute of Religious Freedom (1786)</b> — Law ending government support for an established church and protecting religious opinion.</p></section>
+<section class="reading" id="sources-to-know-2"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Peter Van Schaack, Reflections on Allegiance (1776)</b> — Loyalist-leaning view: protest abuses but remain in the empire; shows the Revolution as a civil war.</p><p><b>Lord Dunmore's Proclamation (1775)</b> — Freed servants and enslaved people of rebels who joined the British; served British strategy.</p><p><b>Washington to Clinton from Valley Forge (1778)</b> — Army near famine; weak finance and supply under Congress.</p><p><b>Treaty of Alliance (1778) and Treaty of Paris (1783)</b> — French aid; recognition of independence; Native nations absent from negotiations.</p><p><b>Massachusetts Constitution (1780)</b> — Social compact and equal rights language; property limits; later used in freedom suits.</p><p><b>Abigail Adams to John Adams (1776)</b> — “Remember the Ladies”; women's claim to representation.</p><p><b>Prince Hall and others, Petition (1777)</b> — Black petitioners use Revolutionary principles against slavery.</p><p><b>Pennsylvania (1776) and South Carolina (1778) voting rules</b> — Expanded but still limited suffrage; wealth and race in South Carolina.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> In what ways did the American Revolution function as a civil war? Write a Claim, Evidence, and a Counter-Argument. Think about: Loyalists versus Patriots; Families, communities, and enslaved people choosing sides; Loyalists fleeing.</p><textarea id="q9" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> What challenges did the British and American military leaders face in the Revolutionary War? Write a Claim, Evidence, and a Counter-Argument. Think about: British distance, supply, and strategy; Continental Army problems: finance, supply, enlistments; Indigenous Americans and the failed invasion of Canada.</p><textarea id="q10" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> What were some of the key turning points in the Revolutionary War? How did they change its direction? Write a Claim, Evidence, and a Counter-Argument. Think about: Saratoga and the French alliance; Valley Forge, the war in the South, and Spain; Yorktown and the Treaty of Paris.</p><textarea id="q11" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> How was the Revolutionary War an engine for political and social change? Write a Claim, Evidence, and a Counter-Argument. Think about: State constitutions and the Articles of Confederation; Wider political participation; Freedom of religion and social change.</p><textarea id="q12" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> How did the Revolutionary War impact people of African descent, women, people of Hispanic descent, and Indigenous Americans? Write a Claim, Evidence, and a Counter-Argument. Think about: Paradox of slavery and southern backlash; Status of women; Native nations besieged; Spanish role.</p><textarea id="q13" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-1"><small>&larr; Previous</small>Part 1 · Lesson 1 · Colonial America and the Imperial Crisis (1603–1776 · Textbook Chapters 2, 3, 4)</a><a class="next" href="#part-3"><small>Next &rarr;</small>Part 3 · Lesson 3 · Constitution and the Contested Early Republic (1781–1815 · Textbook Chapters 6, 7)</a></nav>
+</section>
+<section class="page" id="part-3" aria-label="Part 3">
+<header class="parthead"><div class="pkicker">Part 3 <span>of 6</span></div><h2 class="part">Lesson 3 · Constitution and the Contested Early Republic (1781–1815 · Textbook Chapters 6, 7)</h2></header>
+<div class="obj"><div class="eyebrow">CORE OBJECTIVE</div><p><b>Big idea:</b> Weaknesses under the Articles of Confederation led to the Constitution of 1787 and a fight over ratification. In the 1790s Federalists and Republicans clashed over federal power; Jefferson's presidency, foreign pressure, the embargo, and the War of 1812 tested the new republic and left a stronger national identity.</p></div>
+<section class="reading" id="key-terms-3"><div class="rtitle"><span class="rlabel">Key Terms</span><span class="rname">Know every term</span></div><p><b>Northwest Ordinance (1787)</b> — Law setting a path for territories to become equal states and banning slavery north of the Ohio River.</p><p><b>Shays's Rebellion (1786–1787)</b> — Uprising of indebted Massachusetts farmers that alarmed leaders about the weak Confederation.</p><p><b>Federalism</b> — Division of power between a national government and the states.</p><p><b>Separation of powers</b> — Division of government into legislative, executive, and judicial branches.</p><p><b>Electoral College (1787)</b> — Convention compromise in which electors choose the president.</p><p><b>Anti-Federalists</b> — Opponents of ratification who feared a distant national government and wanted a bill of rights.</p><p><b>The Federalist Papers</b> — Essays by Hamilton, Madison, and Jay defending the Constitution.</p><p><b>Bill of Rights (1791)</b> — The first ten amendments, protecting individual liberties.</p><p><b>Bank of the United States (1791)</b> — Hamilton's national bank; Jefferson opposed it as unconstitutional.</p><p><b>Alien and Sedition Acts of 1798</b> — Federalist laws targeting immigrants and criticism of the government.</p><p><b>Election of 1800</b> — Contest in which Jefferson defeated Adams, the first peaceful transfer of power between parties.</p><p><b>Republican simplicity</b> — Jefferson's style and policy of limited, frugal, informal government.</p><p><b>Marbury v. Madison (1803)</b> — Supreme Court decision establishing judicial review.</p><p><b>Louisiana Purchase (1803)</b> — Purchase from France for $15 million that roughly doubled U.S. territory.</p><p><b>Lewis and Clark expedition (1804–1806)</b> — Jefferson-sponsored journey to explore the Louisiana Territory and the Pacific Northwest.</p><p><b>Embargo Act (1807)</b> — Law banning American exports; it hurt the U.S. economy more than Britain or France.</p><p><b>War of 1812 (1812–1815)</b> — War with Britain over impressment, trade restrictions, and frontier issues.</p><p><b>Tecumseh's Indian Confederacy</b> — Native alliance led by Tecumseh to resist American expansion; allied with Britain.</p><p><b>Treaty of Ghent (1814)</b> — Peace that restored prewar boundaries.</p><p><b>Hartford Convention (1814–1815)</b> — New England Federalist meeting that protested the war; discredited the party.</p></section>
+<section class="reading" id="sources-to-know-3"><div class="rtitle"><span class="rlabel">Sources to Know</span><span class="rname">What to remember</span></div><p><b>Articles of Confederation (1777; effective 1781)</b> — State sovereignty; Congress could request but not tax; amendments needed all thirteen states.</p><p><b>Shays's Rebellion: Gray's address and Washington to Lee (1786)</b> — Farmers' grievances versus calls for a stronger government.</p><p><b>Brutus No. I and Federalist No. 10 (1787)</b> — Anti-Federalist fear of consolidation versus Madison's extended republic.</p><p><b>Jefferson and Hamilton on the Bank (1791)</b> — Strict versus loose construction; implied powers.</p><p><b>Marbury v. Madison (1803) and Jefferson to Breckinridge (1803)</b> — Judicial review; Jefferson admits the Louisiana Purchase went beyond the Constitution.</p><p><b>Embargo Act (1807) and the Ograbme cartoon</b> — Economic coercion; Federalist criticism; smuggling.</p><p><b>Madison's war message (1812) and Hartford Convention resolutions (1815)</b> — War over neutral rights versus New England dissent.</p><p><b>Beard and Madison on the Constitution</b> — Economic-interest interpretation versus Madison's Federalist No. 45 defense of limited federal powers.</p></section>
+<div class="ask"><p><b>Focus Question 1.</b> What were the strengths and weaknesses of the Articles of Confederation? How did they prompt the creation of a new constitution in 1787? Write a Claim, Evidence, and a Counter-Argument. Think about: Loose alliance; no power to tax or regulate trade; Trade, money, and debt problems; Shays's Rebellion.</p><textarea id="q14" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 2.</b> What political innovations did the 1787 Constitutional Convention develop for the new nation? Write a Claim, Evidence, and a Counter-Argument. Think about: Virginia and New Jersey Plans; Structure: legislature, executive, Electoral College, judiciary; Federalism and separation of powers.</p><textarea id="q15" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 3.</b> What were the major debates surrounding ratification of the Constitution, and why did they arise? How were they resolved? Write a Claim, Evidence, and a Counter-Argument. Think about: Federalists versus Anti-Federalists; The Federalist Papers; The states decide; the Bill of Rights.</p><textarea id="q16" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 4.</b> In what ways did the Federalists' vision for the United States differ from that of their Republican opponents during the 1790s? Write a Claim, Evidence, and a Counter-Argument. Think about: Hamilton's economic plan: debts, revenue, Bank, manufacturing; Republican fears of centralized power; The beginning of political parties.</p><textarea id="q17" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 5.</b> What were the major domestic political developments during Thomas Jefferson's presidency? Write a Claim, Evidence, and a Counter-Argument. Think about: “People's President,” republican simplicity, and the election of 1800; Marbury v. Madison and economic policy; Louisiana Purchase and ending the transatlantic slave trade.</p><textarea id="q18" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 6.</b> How did foreign events affect the United States during the Jefferson and Madison administrations? Write a Claim, Evidence, and a Counter-Argument. Think about: Barbary pirates; British and French harassment, impressment; Chesapeake incident and the Embargo Act; Madison and the drift to war.</p><textarea id="q19" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<div class="ask"><p><b>Focus Question 7.</b> What were the most significant outcomes of the War of 1812, and why were they important? Write a Claim, Evidence, and a Counter-Argument. Think about: Treaty of Ghent and the Battle of New Orleans; Hartford Convention and the collapse of the Federalists; The war's legacies for Native nations and national identity.</p><textarea id="q20" data-q="1" rows="7" placeholder="Type your answer here…" aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-2"><small>&larr; Previous</small>Part 2 · Lesson 2 · Revolution and the Meaning of Independence (1776–1786 · Textbook Chapter 5)</a><a class="next" href="#part-4"><small>Next &rarr;</small>Part 4 · Timeline and Historians’ Arguments</a></nav>
+</section>
+<section class="page" id="part-4" aria-label="Part 4">
+<header class="parthead"><div class="pkicker">Part 4 <span>of 6</span></div><h2 class="part">Timeline and Historians’ Arguments</h2></header>
+<section class="reading" id="timeline"><div class="rtitle"><span class="rlabel">Timeline</span><span class="rname">1603–1815</span></div><p><b>1607</b> — Jamestown founded by the Virginia Company</p><p><b>1619</b> — First Africans arrive in Virginia</p><p><b>1620</b> — Mayflower Compact signed at Plymouth</p><p><b>1651</b> — First Navigation Act</p><p><b>1662–1670</b> — Virginia slave laws make slavery hereditary</p><p><b>1675–1678</b> — King Philip's War in New England</p><p><b>1676</b> — Bacon's Rebellion in Virginia</p><p><b>1741</b> — Jonathan Edwards preaches “Sinners in the Hands of an Angry God”</p><p><b>1754</b> — Albany Plan of Union proposed</p><p><b>1763</b> — Treaty of Paris ends the French and Indian War; Proclamation of 1763</p><p><b>1765</b> — Stamp Act passed and resisted</p><p><b>1773</b> — Boston Tea Party</p><p><b>1775</b> — Lexington and Concord; Dunmore's Proclamation</p><p><b>1776</b> — Declaration of Independence; Battle of Trenton (December)</p><p><b>1777</b> — Battles of Saratoga; Articles of Confederation drafted</p><p><b>1777–1778</b> — Winter at Valley Forge</p><p><b>1778</b> — Treaty of Alliance with France</p><p><b>1781</b> — Battle of Yorktown; Articles take effect</p><p><b>1783</b> — Treaty of Paris recognizes independence</p><p><b>1786</b> — Virginia Statute of Religious Freedom</p><p><b>1786–1787</b> — Shays's Rebellion</p><p><b>1787</b> — Constitutional Convention; Northwest Ordinance</p><p><b>1788</b> — Ninth state ratifies the Constitution</p><p><b>1791</b> — Bill of Rights; Bank of the United States</p><p><b>1798</b> — Alien and Sedition Acts</p><p><b>1800</b> — Election of 1800</p><p><b>1803</b> — Marbury v. Madison; Louisiana Purchase</p><p><b>1804–1806</b> — Lewis and Clark expedition</p><p><b>1807</b> — Embargo Act</p><p><b>1812</b> — War of 1812 begins</p><p><b>1814</b> — Treaty of Ghent signed; Hartford Convention meets</p><p><b>1815</b> — Battle of New Orleans</p></section>
+<section class="reading" id="historians"><div class="rtitle"><span class="rlabel">Historians</span><span class="rname">Arguments to recognize</span></div><p><b>Edmund S. Morgan</b> — Bacon's Rebellion frightened Virginia's planters into relying on enslaved Africans and promoting racial divisions among workers.</p><p><b>John C. Coombs</b> — Racial slavery was already developing in Virginia well before Bacon's Rebellion, driven by profit and early laws.</p><p><b>Bernard Bailyn</b> — Colonists were moved toward revolution by fear of a plot against liberty, expressed in pamphlets and political ideas.</p><p><b>Gary Nash</b> — Social and economic hardship among ordinary urban people helped push the colonies toward revolution.</p><p><b>Gordon S. Wood</b> — The Revolution was radical, transforming a hierarchical society toward equality and wider participation.</p><p><b>Charles Beard</b> — The Constitution was written by wealthy, propertied men who wanted to protect their economic interests from ordinary people.</p><p><b>Douglas Wilson and Paul Finkelman</b> — Debate over Jefferson and slavery: judge him by the constraints of his time (Wilson), or by the ideals he proclaimed (Finkelman).</p></section>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-3"><small>&larr; Previous</small>Part 3 · Lesson 3 · Constitution and the Contested Early Republic (1781–1815 · Textbook Chapters 6, 7)</a><a class="next" href="#part-5"><small>Next &rarr;</small>Part 5 · Practice Stimulus Sets</a></nav>
+</section>
+<section class="page" id="part-5" aria-label="Part 5">
+<header class="parthead"><div class="pkicker">Part 5 <span>of 6</span></div><h2 class="part">Practice Stimulus Sets</h2></header>
+<section class="source" id="practice-1-3"><div class="rtitle"><span class="rlabel">Practice 1–3</span><span class="rname">“Sinners in the Hands of an Angry God”</span></div><p class="intro">Primary Source. Source the stimulus first (who, when, why), then answer.</p><blockquote>“The God that holds you over the pit of hell, much as one holds a spider or some loathsome insect over the fire . . . his wrath towards you burns like fire. . . . You hang by a slender thread, with the flames of divine wrath flashing about it . . . [This is] the dismal case of every soul in this congregation that has not been born again, however moral and strict, sober and religious, they may otherwise be.”</blockquote><p class="cite">Source: Jonathan Edwards, sermon, July 8, 1741.</p></section>
+<div class="mcq"><p class="stem">1. Edwards's sermon is best understood as part of which development?</p><label class="opt"><input type="radio" name="r_q21" value="A" data-t="The Enlightenment, which stressed reason and science"> <span><b>A.</b> The Enlightenment, which stressed reason and science</span></label><label class="opt"><input type="radio" name="r_q21" value="B" data-t="The Great Awakening, which stressed personal conversion"> <span><b>B.</b> The Great Awakening, which stressed personal conversion</span></label><label class="opt"><input type="radio" name="r_q21" value="C" data-t="The Navigation Acts, which regulated trade"> <span><b>C.</b> The Navigation Acts, which regulated trade</span></label><label class="opt"><input type="radio" name="r_q21" value="D" data-t="The Stamp Act protests, which united the colonies"> <span><b>D.</b> The Stamp Act protests, which united the colonies</span></label><textarea id="q21" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">2. Which phrase best shows Edwards's claim that outward morality is not enough for salvation?</p><label class="opt"><input type="radio" name="r_q22" value="A" data-t="“much as one holds a spider”"> <span><b>A.</b> “much as one holds a spider”</span></label><label class="opt"><input type="radio" name="r_q22" value="B" data-t="“the pit of hell”"> <span><b>B.</b> “the pit of hell”</span></label><label class="opt"><input type="radio" name="r_q22" value="C" data-t="“a slender thread”"> <span><b>C.</b> “a slender thread”</span></label><label class="opt"><input type="radio" name="r_q22" value="D" data-t="“however moral and strict, sober and religious”"> <span><b>D.</b> “however moral and strict, sober and religious”</span></label><textarea id="q22" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">3. How did revivals like this one help create a common colonial culture?</p><label class="opt"><input type="radio" name="r_q23" value="A" data-t="Parliament required all colonies to hold revival meetings."> <span><b>A.</b> Parliament required all colonies to hold revival meetings.</span></label><label class="opt"><input type="radio" name="r_q23" value="B" data-t="They ended differences between Protestants and Catholics."> <span><b>B.</b> They ended differences between Protestants and Catholics.</span></label><label class="opt"><input type="radio" name="r_q23" value="C" data-t="Traveling preachers drew crowds across colonial boundaries and shared a message."> <span><b>C.</b> Traveling preachers drew crowds across colonial boundaries and shared a message.</span></label><label class="opt"><input type="radio" name="r_q23" value="D" data-t="They replaced local churches with a single national church."> <span><b>D.</b> They replaced local churches with a single national church.</span></label><textarea id="q23" data-q="1" hidden aria-label="answer"></textarea></div>
+<section class="source" id="practice-4-6"><div class="rtitle"><span class="rlabel">Practice 4–6</span><span class="rname">Abigail Adams and Prince Hall</span></div><p class="intro">Paired Primary Sources. Source the stimulus first (who, when, why), then answer.</p><blockquote><b>Source A · Abigail Adams to John Adams, 1776</b><br>“[I]n the new Code of Laws . . . I desire you would Remember the Ladies . . . Do not put such unlimited power into the hands of the Husbands. . . . [W]e . . . will not hold ourselves bound by any Laws in which we have no voice, or Representation.”</blockquote><blockquote><b>Source B · Petition of Prince Hall and others, 1777</b><br>“[Y]our Petitioners apprehend that thay have in Common with all other men a Natural and Unaliable Right to that freedom . . . Every Principle from which Amarica has Acted in the Cours of their unhappy Deficultes with Great Briton Pleads Stronger than A thousand arguments in favowrs of your petioners.”</blockquote><p class="cite">Source: Abigail Adams to John Adams, March 31-April 5, 1776; Petition to the Massachusetts Council and House of Representatives, January 13, 1777. Original spelling retained.</p></section>
+<div class="mcq"><p class="stem">4. What do both sources have in common?</p><label class="opt"><input type="radio" name="r_q24" value="A" data-t="They use the Revolution&#x27;s language of rights and representation to claim a place in the new republic."> <span><b>A.</b> They use the Revolution's language of rights and representation to claim a place in the new republic.</span></label><label class="opt"><input type="radio" name="r_q24" value="B" data-t="They call for armed rebellion against the state government."> <span><b>B.</b> They call for armed rebellion against the state government.</span></label><label class="opt"><input type="radio" name="r_q24" value="C" data-t="They argue that independence was a mistake."> <span><b>C.</b> They argue that independence was a mistake.</span></label><label class="opt"><input type="radio" name="r_q24" value="D" data-t="They ask Britain to restore royal authority."> <span><b>D.</b> They ask Britain to restore royal authority.</span></label><textarea id="q24" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">5. Which statement best describes the immediate result of these appeals?</p><label class="opt"><input type="radio" name="r_q25" value="A" data-t="Neither immediately transformed the law."> <span><b>A.</b> Neither immediately transformed the law.</span></label><label class="opt"><input type="radio" name="r_q25" value="B" data-t="Both led Congress to pass laws granting immediate equality."> <span><b>B.</b> Both led Congress to pass laws granting immediate equality.</span></label><label class="opt"><input type="radio" name="r_q25" value="C" data-t="Both were rewarded with national voting rights."> <span><b>C.</b> Both were rewarded with national voting rights.</span></label><label class="opt"><input type="radio" name="r_q25" value="D" data-t="Both were accepted by the Massachusetts legislature within a year."> <span><b>D.</b> Both were accepted by the Massachusetts legislature within a year.</span></label><textarea id="q25" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">6. A historian would use these sources to support which claim?</p><label class="opt"><input type="radio" name="r_q26" value="A" data-t="The Revolution had no effect on enslaved or free people of color."> <span><b>A.</b> The Revolution had no effect on enslaved or free people of color.</span></label><label class="opt"><input type="radio" name="r_q26" value="B" data-t="Women and Black Americans had gained full citizenship by 1777."> <span><b>B.</b> Women and Black Americans had gained full citizenship by 1777.</span></label><label class="opt"><input type="radio" name="r_q26" value="C" data-t="Massachusetts had no enslaved people."> <span><b>C.</b> Massachusetts had no enslaved people.</span></label><label class="opt"><input type="radio" name="r_q26" value="D" data-t="The Revolution&#x27;s ideals were used by excluded groups to challenge limits on liberty."> <span><b>D.</b> The Revolution's ideals were used by excluded groups to challenge limits on liberty.</span></label><textarea id="q26" data-q="1" hidden aria-label="answer"></textarea></div>
+<section class="source" id="practice-7-9"><div class="rtitle"><span class="rlabel">Practice 7–9</span><span class="rname">Marbury v. Madison and the Louisiana Purchase</span></div><p class="intro">Paired Primary Sources. Source the stimulus first (who, when, why), then answer.</p><blockquote><b>Source A · Marbury v. Madison, 1803</b><br>“The powers of the legislature are defined and limited; and that those limits may not be mistaken, or forgotten, the constitution is written. . . . [A]n act of the legislature, repugnant to the constitution, is void. . . . It is emphatically the province and duty of the judicial department to say what the law is.”</blockquote><blockquote><b>Source B · Jefferson to John C. Breckinridge, 1803</b><br>“[T]he constitution has made no provision for our holding foreign territory, still less for incorporating foreign nations into our union. The Executive in seizing the fugitive occurrence . . . have done an act beyond the constitution. . . . [Congress] must ratify &amp; pay for it.”</blockquote><p class="cite">Source: Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803); Thomas Jefferson to John C. Breckinridge, August 12, 1803.</p></section>
+<div class="mcq"><p class="stem">7. Source A most directly establishes which principle?</p><label class="opt"><input type="radio" name="r_q27" value="A" data-t="The president may ignore the Supreme Court."> <span><b>A.</b> The president may ignore the Supreme Court.</span></label><label class="opt"><input type="radio" name="r_q27" value="B" data-t="Congress may amend the Constitution without the states."> <span><b>B.</b> Congress may amend the Constitution without the states.</span></label><label class="opt"><input type="radio" name="r_q27" value="C" data-t="The Supreme Court can declare laws unconstitutional."> <span><b>C.</b> The Supreme Court can declare laws unconstitutional.</span></label><label class="opt"><input type="radio" name="r_q27" value="D" data-t="States may reject federal laws."> <span><b>D.</b> States may reject federal laws.</span></label><textarea id="q27" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">8. Jefferson's letter shows that he</p><label class="opt"><input type="radio" name="r_q28" value="A" data-t="believed the Constitution clearly allowed the president to buy foreign territory."> <span><b>A.</b> believed the Constitution clearly allowed the president to buy foreign territory.</span></label><label class="opt"><input type="radio" name="r_q28" value="B" data-t="admitted that the Constitution did not clearly authorize the purchase but accepted it for the country&#x27;s good."> <span><b>B.</b> admitted that the Constitution did not clearly authorize the purchase but accepted it for the country's good.</span></label><label class="opt"><input type="radio" name="r_q28" value="C" data-t="refused to complete the purchase because it was unconstitutional."> <span><b>C.</b> refused to complete the purchase because it was unconstitutional.</span></label><label class="opt"><input type="radio" name="r_q28" value="D" data-t="wanted the Supreme Court to approve the purchase first."> <span><b>D.</b> wanted the Supreme Court to approve the purchase first.</span></label><textarea id="q28" data-q="1" hidden aria-label="answer"></textarea></div>
+<div class="mcq"><p class="stem">9. Taken together, the sources best illustrate that</p><label class="opt"><input type="radio" name="r_q29" value="A" data-t="the Constitution was no longer relevant to political decisions."> <span><b>A.</b> the Constitution was no longer relevant to political decisions.</span></label><label class="opt"><input type="radio" name="r_q29" value="B" data-t="the Federalists and Republicans agreed on the limits of federal power."> <span><b>B.</b> the Federalists and Republicans agreed on the limits of federal power.</span></label><label class="opt"><input type="radio" name="r_q29" value="C" data-t="the Supreme Court controlled the Louisiana Purchase."> <span><b>C.</b> the Supreme Court controlled the Louisiana Purchase.</span></label><label class="opt"><input type="radio" name="r_q29" value="D" data-t="leaders in the early republic expanded national power through contested interpretation of the Constitution."> <span><b>D.</b> leaders in the early republic expanded national power through contested interpretation of the Constitution.</span></label><textarea id="q29" data-q="1" hidden aria-label="answer"></textarea></div>
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-4"><small>&larr; Previous</small>Part 4 · Timeline and Historians’ Arguments</a><a class="next" href="#part-6"><small>Next &rarr;</small>Part 6 · Short Essay Prep</a></nav>
+</section>
+<section class="page" id="part-6" aria-label="Part 6">
+<header class="parthead"><div class="pkicker">Part 6 <span>of 6</span></div><h2 class="part">Short Essay Prep</h2></header>
+<p>Plan every central question below. On exam day you will choose <b>one</b> for the 10-point short essay.</p>
+<p class="tintro"><b>Lesson 1</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did Indigenous dispossession, coerced labor, and growing self-government shape England’s American colonies between 1603 and 1776—and why did imperial warfare and tighter British control turn so many colonists from loyal subjects into advocates of independence?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q30" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q31" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q32" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q33" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<p class="tintro"><b>Lesson 2</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did Americans win independence in a war that was also a civil war, and how far did that victory change the new republic and extend liberty to all of its people?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q34" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q35" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q36" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q37" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<p class="tintro"><b>Lesson 3</b> | Plan your essay in four short boxes.</p><div class="tbl"><div class="thead">How did Americans between 1783 and 1815 build a stronger national government, and how did conflicts over federal power, party visions, and foreign threats shape the republic that emerged from the War of 1812?</div><div class="trow"><div class="tl"><b>Claim</b></div><div class="tr"><textarea id="q38" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 1</b></div><div class="tr"><textarea id="q39" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Evidence 2</b></div><div class="tr"><textarea id="q40" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div><div class="trow"><div class="tl"><b>Counter-Argument and response</b></div><div class="tr"><textarea id="q41" data-q="1" rows="4" placeholder="Type your answer here…" aria-label="answer"></textarea></div></div></div>
+<div class="finish" id="actions">
+  <div class="status" id="status"></div>
+  <div class="btns">
+    <button class="btn" id="saveBtn">Save Progress</button>
+    <button class="btn" id="loadBtn">Load Progress</button>
+    <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    <button class="btn primary" id="finishBtn" disabled>Finished — Download File to Submit</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <button class="link" id="reset">Clear all my answers</button>
+</div>
+
+<nav class="pager" aria-label="Page navigation"><a class="prev" href="#part-5"><small>&larr; Previous</small>Part 5 · Practice Stimulus Sets</a></nav>
+</section>
+<footer><span>UNIT 1 · COLONIES REVOLUTION AND REPUBLIC | HIST C1001</span><span>DANIEL GARZA, M.A.</span></footer>
+</div>
+</div>
+
+<script>
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('section.page'));
+  var items=[].slice.call(document.querySelectorAll('.toc>li'));
+  var KEY='rp_page_'+location.pathname;
+  var current=-1;
+  function show(i,targetId){
+    i=Math.max(0,Math.min(pages.length-1,i|0));
+    var changed=i!==current;
+    if(changed){
+      pages.forEach(function(p,n){p.classList.toggle('active',n===i)});
+      items.forEach(function(li,n){
+        li.classList.toggle('active',n===i);
+        var a=li.querySelector('.toc-part');
+        if(n===i)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+      });
+      current=i;
+      try{localStorage.setItem(KEY,String(i))}catch(e){}
+    }
+    var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+    var he=h&&document.getElementById(h);
+    if(!he||!pages[i].contains(he)){try{history.replaceState(null,'','#'+pages[i].id)}catch(e){}}
+    var el=targetId&&document.getElementById(targetId);
+    if(el)el.scrollIntoView({block:'start',behavior:changed?'instant':'smooth'});
+    else window.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  window.rpShow=show;
+  function route(){
+    var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+    var el=h&&document.getElementById(h);
+    var page=el&&el.closest('section.page');
+    if(page){show(pages.indexOf(page),el===page?null:h);return}
+    var saved=0;try{saved=parseInt(localStorage.getItem(KEY),10)||0}catch(e){}
+    show(saved);
+  }
+  window.addEventListener('hashchange',route);
+  function count(){
+    pages.forEach(function(p,n){
+      var t=[].slice.call(p.querySelectorAll('textarea[data-q]'));
+      var d=t.filter(function(x){return x.value.trim().length>=3}).length;
+      var c=items[n]&&items[n].querySelector('.cnt');
+      if(c)c.textContent=d+'/'+t.length;
+      if(items[n])items[n].classList.toggle('complete',t.length>0&&d===t.length);
+    });
+  }
+  window.rpCount=count;
+  var band=document.querySelector('.hero-band'),pic=document.querySelector('figure img');
+  if(band&&pic)band.style.setProperty('--hero-img','url("'+pic.src+'")');
+  if(band&&window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    band.addEventListener('pointermove',function(e){
+      var r=band.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      band.style.setProperty('--ry',((x-.5)*7).toFixed(2)+'deg');band.style.setProperty('--rx',((.5-y)*6).toFixed(2)+'deg');
+      band.style.setProperty('--mx',(x*100).toFixed(1)+'%');band.style.setProperty('--my',(y*100).toFixed(1)+'%');
+    });
+    band.addEventListener('pointerleave',function(){['--rx','--ry','--mx','--my'].forEach(function(k){band.style.removeProperty(k)})});
+  }
+  document.addEventListener('input',count);
+  route();
+  setTimeout(count,0);
+})();
+</script>
+<script>
+(function(){
+  var KEY_MODE=false;
+  var PACKET='SG_Unit_1_Colonies_Revolution_and_Republic';
+  var STORE='histc1001_sg_ir1_'+(KEY_MODE?'key':'student');
+  var qs=[].slice.call(document.querySelectorAll('textarea[data-q]'));
+  var cks=[].slice.call(document.querySelectorAll('input[data-c]'));
+  var metaIds=['f_first','f_last','f_period','f_date'];
+  var meta=metaIds.map(function(i){return document.getElementById(i)});
+  var first=document.getElementById('f_first'), last=document.getElementById('f_last');
+  var data={};
+  var $=function(i){return document.getElementById(i)};
+  function load(){try{data=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){data={}}}
+  function persist(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+  function msg(t,err){var m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}
+  function clean(n){return n.trim().replace(/\s+/g,'_').replace(/[^A-Za-z0-9_À-ɏ-]/g,'')}
+  function state(){
+    var answered=0;qs.forEach(function(t){var d=t.value.trim().length>=3;t.classList.toggle('done',d);if(d)answered++});
+    var checked=cks.filter(function(c){return c.checked}).length;
+    var named=first.value.trim()&&last.value.trim()&&$('f_period').value.trim();
+    var all=answered===qs.length&&checked===cks.length&&!!named;
+    return {answered:answered,checked:checked,named:!!named,all:all};
+  }
+  function syncMC(){
+    [].slice.call(document.querySelectorAll('.mcq')).forEach(function(g){
+      var ta=g.querySelector('textarea[data-q]');var v=(ta.value||'').charAt(0);
+      [].slice.call(g.querySelectorAll('input[type=radio]')).forEach(function(r){r.checked=(r.value===v)});
+    });
+  }
+  function refresh(){
+    syncMC();
+    [].slice.call(document.querySelectorAll('.mcq')).forEach(function(g){g.classList.toggle('done',g.querySelector('textarea').value.length>=3)});
+    var s=state(),tot=qs.length;
+    $('pct').textContent=s.answered+' of '+tot+' answered';
+    $('fill').style.width=(100*s.answered/tot)+'%';
+    var missing=[];
+    if(!s.named)missing.push('first name, last name, and period');
+    if(s.answered<tot)missing.push((tot-s.answered)+' unanswered box'+(tot-s.answered===1?'':'es'));
+    if(s.checked<cks.length)missing.push('CER checklist');
+    $('status').textContent=s.all?'Everything is complete. You can submit now.':'Still needed: '+missing.join(', ')+'.';
+    $('finishBtn').disabled=!s.all;
+  }
+  function snapshot(){
+    var o={packet:PACKET,course:'HIST C1001',version:1,saved:new Date().toISOString(),
+      student:{first:first.value.trim(),last:last.value.trim(),period:$('f_period').value.trim(),date:KEY_MODE?'':$('f_date').value.trim()},
+      answers:{},checklist:{}};
+    qs.forEach(function(t){o.answers[t.id]=t.value});
+    cks.forEach(function(c){o.checklist[c.id]=c.checked});
+    return o;
+  }
+  function download(name,obj){
+    var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  }
+  function who(){return (clean(last.value)||'Last')+'_'+(clean(first.value)||'First')}
+  function apply(o){
+    var st=o.student||{};
+    first.value=st.first||'';last.value=st.last||'';$('f_period').value=st.period||'';$('f_date').value=(o.completed?st.date:'')||'';
+    qs.forEach(function(t){t.value=(o.answers&&o.answers[t.id])||''});
+    cks.forEach(function(c){c.checked=!!(o.checklist&&o.checklist[c.id])});
+    sync();
+  }
+  function sync(){
+    metaIds.forEach(function(id,i){data[id]=meta[i].value});
+    qs.forEach(function(t){data[t.id]=t.value});
+    cks.forEach(function(c){data[c.id]=c.checked});
+    persist();refresh();if(window.rpCount)rpCount();
+  }
+  load();
+  meta.forEach(function(m){if(data[m.id])m.value=data[m.id];m.addEventListener('input',function(){m.classList.remove('bad');sync()})});
+  qs.forEach(function(t){if(data[t.id])t.value=data[t.id];t.addEventListener('input',sync)});
+  cks.forEach(function(c){if(data[c.id])c.checked=true;c.addEventListener('change',sync)});
+
+  $('saveBtn').addEventListener('click',function(){
+    if(!first.value.trim()||!last.value.trim()||!$('f_period').value.trim()){
+      [first,last,$('f_period')].forEach(function(f){if(!f.value.trim())f.classList.add('bad')});
+      msg('Type your first name, last name, and period at the top before saving.',true);(window.rpShow&&rpShow(0)),first.scrollIntoView({block:'center'});return}
+    download(who()+'-'+PACKET+'-PROGRESS.json',snapshot());
+    msg('Progress saved. Keep that file. Use Load Progress later to continue. Do not upload it to Canvas until you are finished.');
+  });
+  $('loadBtn').addEventListener('click',function(){$('loadFile').click()});
+  $('loadFile').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;
+    var r=new FileReader();
+    r.onload=function(){
+      try{
+        var o=JSON.parse(r.result);
+        if(!o||o.packet!==PACKET||typeof o.answers!=='object')throw new Error('wrong');
+        apply(o);msg('Progress loaded. Pick up where you left off.');
+      }catch(err){msg('That file is not a saved progress file for this assignment. Choose the .json file you saved from this assignment.',true)}
+      e.target.value='';
+    };
+    r.onerror=function(){msg('Could not read that file. Try again.',true)};
+    r.readAsText(f);
+  });
+  $('finishBtn').addEventListener('click',function(){
+    var s=state();
+    if(!s.all){refresh();return}
+    var now=new Date();$('f_date').value=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});sync();
+    var o=snapshot();o.completed=true;o.submitted=now.toISOString();
+    download(who()+'-'+PACKET+'.json',o);
+    msg('Finished! Your file "'+who()+'-'+PACKET+'.json" downloaded. Upload that file to Canvas.');
+  });
+  $('reset').addEventListener('click',function(){
+    if(!confirm('Clear everything you typed? This cannot be undone.'))return;
+    qs.forEach(function(t){t.value=''});cks.forEach(function(c){c.checked=false});meta.forEach(function(m){m.value=''});
+    data={};sync();
+  });
+  [].slice.call(document.querySelectorAll('.mcq input[type=radio]')).forEach(function(r){
+    r.addEventListener('change',function(){
+      var ta=r.closest('.mcq').querySelector('textarea[data-q]');
+      ta.value=r.value+'. '+r.getAttribute('data-t');
+      ta.dispatchEvent(new Event('input',{bubbles:true}));
+    });
+  });
+  [].forEach.call(document.querySelectorAll('figure'),function(fig){var im=fig.querySelector('img');if(im)im.addEventListener('click',function(){fig.classList.toggle('zoom')})});
+  if(KEY_MODE)$('actions').style.display='none';
+  refresh();if(window.rpCount)rpCount();
+})();
+</script>
+</body>
+</html>

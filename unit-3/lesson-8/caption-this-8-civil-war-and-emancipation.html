@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Caption This 8 - Civil War and Emancipation</title><style>table.g{display:block;overflow-x:auto;max-width:100%}
+:root{--p:#162A45;--bg:#F1F4F8;--a:#355C7D;--g:#9B2C2C;--hi:#D9A0A0;--s:#6F1F1F;--v:#2E6B3E;--t:#162A45;--card:#fff;--line:#e6d6c2;--mut:#5d4a45;--bad:#b03a2e;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.hero{background:#162A45;color:#F1F4F8;padding:30px 16px 24px;border-bottom:6px solid #9B2C2C}
+.hero .in{max-width:880px;margin:0 auto}
+.eyebrow{font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.18em;color:#D9A0A0}
+.hero h1{margin:.35em 0 .2em;font-size:clamp(28px,5vw,40px);line-height:1.15}
+.hero .sub{font-style:italic;color:#D9A0A0}
+.flag{display:inline-block;margin-top:12px;background:#355C7D;color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.08em;padding:6px 10px;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.cq{border-left:6px solid var(--a)}
+.lab{font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+h2{font-size:24px;margin:28px 0 6px;color:var(--p)}
+h3{margin:.2em 0 .4em;font-size:21px}
+.how ol,.how ul{margin:.4em 0;padding-left:1.3em}
+label{font:600 14px Arial,Helvetica,sans-serif;display:block;margin:12px 0 4px}
+input[type=text],input[type=number],textarea,select{width:100%;font:16px/1.5 Arial,Helvetica,sans-serif;padding:9px 10px;border:1.5px solid var(--line);border-radius:7px;background:#fffdf9;color:#222}
+textarea{min-height:80px;resize:vertical}
+input[readonly]{background:#efe9da}
+.bad{border-color:var(--bad)!important;background:#fdeceb!important}
+.names{display:grid;grid-template-columns:1fr 1fr 110px 150px;gap:10px}
+@media(max-width:620px){.names{grid-template-columns:1fr 1fr}}
+.meter{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--a);transition:width .3s}
+.mtext{font:600 14px Arial,sans-serif;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--line);border-radius:10px;padding:16px 18px;margin:22px 0}
+.card.done{border-left-color:var(--p)}
+.chip{display:inline-block;background:var(--p);color:#fff;font:700 13px Arial,sans-serif;padding:3px 10px;border-radius:20px;margin-right:8px}
+.cnum{font:700 13px Arial,sans-serif;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.src{font:13px/1.45 Arial,sans-serif;color:var(--mut)}
+.help{font:14.5px/1.5 Arial,sans-serif;background:#D9A0A055;padding:8px 12px;border-radius:6px;margin:8px 0}
+.note{font:14px/1.5 Arial,sans-serif;color:var(--mut)}
+blockquote{margin:12px 0;padding:12px 16px;background:#F5F1E6;color:#2b1616;border-left:5px solid var(--g);border-radius:0 8px 8px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;margin:9px 0;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;font:17px/1.5 Georgia,serif;color:var(--t);cursor:pointer}
+.opt .L{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--p);color:#fff;font:800 16px Arial,sans-serif;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.opt:hover:not(:disabled){border-color:var(--a)}
+.opt[aria-pressed=true]{border-color:var(--g);background:#FBF3DE}
+.opt.ruled{opacity:.55;text-decoration:line-through;border-style:dashed}
+.opt.lie{border-color:var(--s);background:#FBF3DE}
+.opt:disabled{cursor:default}
+.msg{font:600 15px Arial,sans-serif;margin:8px 0;padding:8px 12px;border-radius:7px;display:none}
+.msg.show{display:block}.msg.ok{background:#E7F2E6;color:#1f4f28}.msg.err{background:#FDECEA;color:#8c1d18}.msg.info{background:#E8EEF4;color:#0B2239}
+.step{margin:14px 0 0;padding:14px 16px;border-radius:12px;background:#D9A0A030;border:1px solid #9B2C2C70}
+.step b.n{display:block;font:800 12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--s);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:620px){.two{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px;align-items:center}
+button.b{font:700 15px Arial,sans-serif;padding:12px 16px;border-radius:8px;border:0;cursor:pointer;background:var(--p);color:#fff}
+button.b.alt{background:#fff;color:var(--p);border:2px solid var(--p)}
+button.b.fin{background:var(--a)}
+button.b:disabled{background:#b9aaa5;color:#eee;cursor:not-allowed}
+button.b:focus-visible,.opt:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #355C7D88;outline-offset:2px}
+#status{font:600 15px Arial,sans-serif;margin:8px 0}#status.err{color:var(--bad)}#status.ok{color:var(--v)}
+#todo{font:14px Arial,sans-serif;color:var(--mut)}
+.wc{font:600 13.5px Arial,sans-serif;color:var(--mut);margin-top:3px}
+.checks label{font-weight:400;display:flex;gap:10px;align-items:flex-start;font-size:15.5px;margin:8px 0}
+.checks input{width:20px;height:20px;margin-top:2px;flex:0 0 auto}
+.key{background:#D9A0A055;border:1px solid var(--g);border-radius:8px;padding:10px 12px;margin-top:10px;font:15.5px/1.5 Arial,sans-serif}
+.key p{margin:.4em 0}
+.badge{display:inline-block;font:700 12.5px Arial,sans-serif;color:#fff;padding:3px 9px;border-radius:5px;margin-right:6px;vertical-align:middle}
+.badge.t{background:var(--v)}.badge.l{background:var(--s)}.badge.i{background:var(--a)}
+table.g{border-collapse:collapse;width:100%;font:14.5px/1.45 Arial,sans-serif;margin:8px 0}
+table.g th,table.g td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+table.g th{background:var(--p);color:#fff}
+footer{margin-top:36px;padding:16px;background:#162A45;color:#D9A0A0;font:700 12.5px Arial,sans-serif;letter-spacing:.08em;text-align:center}
+@media print{.meter,.btns{display:none}body{background:#fff}.card{break-inside:avoid}}
+</style></head><body><header class="hero"><div class="in"><div class="eyebrow">1861-1865</div><h1>Caption This, Civil War and Emancipation</h1><div class="sub">Civil War and Emancipation · Chapter 14</div><div><span class="flag">COLLEGE-LEVEL ACTIVITY</span></div></div></header><main class="wrap"><div class="box cq"><div class="lab">Central Question:</div><p style="margin:.3em 0;font-size:19px"><b>Why did the Union defeat the Confederacy, and how did emancipation, life behind the lines, and the military turning points of 1863–1864 change the nation that emerged in 1865?</b></p></div><div class="box how"><div class="lab">How this works</div><ol><li>Read Norton Chapter 14 first.</li>
+<li>For each image, do the analysis before the caption. The caption is the last and smallest part.</li>
+<li>Captions can be clever, but keep them respectful: joke about the sources, the claims, or the situation, never about real people or groups of people, and never about enslavement or violence against Indigenous peoples.</li>
+<li>Use Save Progress any time; press Finished when the meter says everything is done.</li></ol><p class="note">Lesson Info 8 · Norton Chapter 14, Civil War and Emancipation (pp. 615–676)</p></div><div class="box"><div class="names"><div><label for="first">First name</label><input type="text" id="first" data-id="first" autocomplete="given-name"></div><div><label for="last">Last name</label><input type="text" id="last" data-id="last" autocomplete="family-name"></div><div><label for="period">Period</label><input type="text" id="period" data-id="period"></div><div><label for="date">Date</label><input type="text" id="date" readonly placeholder="fills in at Finished"></div></div></div><div class="meter"><div class="mtext" id="mt"></div><div class="bar"><i id="mb"></i></div></div><section class="card" id="card-i1"><div class="cnum">Image 1 of 5 · Lesson Source Set 8, Ch. 14 P2</div><h3>Butler&#x27;s &#x27;Contraband&#x27; Letter</h3>
+<div class="step"><b class="n">Find the image</b>Open your Norton ebook to <b>Lesson Source Set 8, Ch. 14 P2</b> and find <b>the page headed Benjamin Butler&#x27;s &#x27;Contraband&#x27; Letter</b>. Look at it closely before you write. For reference, it shows: A printed source page headed Benjamin Butler&#x27;s &#x27;Contraband&#x27; Letter, with a context box and an excerpt from Butler&#x27;s letter of May 27, 1861.</div>
+<label for="i1_who">Source: who made it, when, and for whom? Use Norton and what you see. (15+ words)</label><textarea id="i1_who" data-id="i1_who"></textarea><div class="wc" id="w1-i1"></div>
+<label for="i1_pur">Purpose and point of view: what is this image trying to make viewers think? (15+ words)</label><textarea id="i1_pur" data-id="i1_pur"></textarea><div class="wc" id="w2-i1"></div>
+<label for="i1_out">Counter-Argument: what does Norton say that this image leaves out or contradicts? (20+ words)</label><textarea id="i1_out" data-id="i1_out"></textarea><div class="wc" id="w3-i1"></div>
+<div class="two"><div><label for="i1_term">Best key term for this image</label><select id="i1_term" data-id="i1_term"><option value="">Choose one…</option><option>contrabands</option><option>Anaconda Plan</option><option>Battle of Antietam</option><option>Emancipation Proclamation</option><option>Militia Act</option><option>Battle of Vicksburg</option><option>Battle of Gettysburg</option><option>election of 1864</option><option>March to the Sea</option><option>Thirteenth Amendment</option><option>Women&#x27;s Loyal National League</option><option>Black enlistment</option></select></div>
+<div><label for="i1_pg">Norton page for that term</label><input type="number" min="615" max="678" id="i1_pg" data-id="i1_pg"></div></div>
+<label for="i1_con">Connect the image to Norton using that term (15+ words)</label><textarea id="i1_con" data-id="i1_con" style="min-height:64px"></textarea><div class="wc" id="w4-i1"></div>
+<div class="step"><b class="n">Now caption it</b><div class="two"><div><label for="i1_style">Caption style</label><select id="i1_style" data-id="i1_style"><option value="">Choose one…</option><option>Newspaper headline</option><option>Museum label</option><option>Text message</option><option>Book title</option><option>Slogan</option></select></div>
+<div><label for="i1_cap">Your caption (4 to 40 words)</label><input type="text" id="i1_cap" data-id="i1_cap"></div></div><div class="wc" id="w5-i1"></div></div></section><section class="card" id="card-i2"><div class="cnum">Image 2 of 5 · Lesson Source Set 8, Ch. 14 P23</div><h3>The Emancipation Proclamation</h3>
+<div class="step"><b class="n">Find the image</b>Open your Norton ebook to <b>Lesson Source Set 8, Ch. 14 P23</b> and find <b>the page headed Emancipation Proclamation</b>. Look at it closely before you write. For reference, it shows: A printed source page headed Emancipation Proclamation, with a context box and an excerpt from Lincoln&#x27;s proclamation of January 1, 1863.</div>
+<label for="i2_who">Source: who made it, when, and for whom? Use Norton and what you see. (15+ words)</label><textarea id="i2_who" data-id="i2_who"></textarea><div class="wc" id="w1-i2"></div>
+<label for="i2_pur">Purpose and point of view: what is this image trying to make viewers think? (15+ words)</label><textarea id="i2_pur" data-id="i2_pur"></textarea><div class="wc" id="w2-i2"></div>
+<label for="i2_out">Counter-Argument: what does Norton say that this image leaves out or contradicts? (20+ words)</label><textarea id="i2_out" data-id="i2_out"></textarea><div class="wc" id="w3-i2"></div>
+<div class="two"><div><label for="i2_term">Best key term for this image</label><select id="i2_term" data-id="i2_term"><option value="">Choose one…</option><option>contrabands</option><option>Anaconda Plan</option><option>Battle of Antietam</option><option>Emancipation Proclamation</option><option>Militia Act</option><option>Battle of Vicksburg</option><option>Battle of Gettysburg</option><option>election of 1864</option><option>March to the Sea</option><option>Thirteenth Amendment</option><option>Women&#x27;s Loyal National League</option><option>Black enlistment</option></select></div>
+<div><label for="i2_pg">Norton page for that term</label><input type="number" min="615" max="678" id="i2_pg" data-id="i2_pg"></div></div>
+<label for="i2_con">Connect the image to Norton using that term (15+ words)</label><textarea id="i2_con" data-id="i2_con" style="min-height:64px"></textarea><div class="wc" id="w4-i2"></div>
+<div class="step"><b class="n">Now caption it</b><div class="two"><div><label for="i2_style">Caption style</label><select id="i2_style" data-id="i2_style"><option value="">Choose one…</option><option>Newspaper headline</option><option>Museum label</option><option>Text message</option><option>Book title</option><option>Slogan</option></select></div>
+<div><label for="i2_cap">Your caption (4 to 40 words)</label><input type="text" id="i2_cap" data-id="i2_cap"></div></div><div class="wc" id="w5-i2"></div></div></section><section class="card" id="card-i3"><div class="cnum">Image 3 of 5 · Lesson Source Set 8, Ch. 14 P46</div><h3>A Black Corporal Demands Equal Pay</h3>
+<div class="step"><b class="n">Find the image</b>Open your Norton ebook to <b>Lesson Source Set 8, Ch. 14 P46</b> and find <b>the page headed A Black Corporal Demands Equal Pay</b>. Look at it closely before you write. For reference, it shows: A printed source page headed A Black Corporal Demands Equal Pay, with a context box and an excerpt from James Henry Gooding&#x27;s letter to Lincoln.</div>
+<label for="i3_who">Source: who made it, when, and for whom? Use Norton and what you see. (15+ words)</label><textarea id="i3_who" data-id="i3_who"></textarea><div class="wc" id="w1-i3"></div>
+<label for="i3_pur">Purpose and point of view: what is this image trying to make viewers think? (15+ words)</label><textarea id="i3_pur" data-id="i3_pur"></textarea><div class="wc" id="w2-i3"></div>
+<label for="i3_out">Counter-Argument: what does Norton say that this image leaves out or contradicts? (20+ words)</label><textarea id="i3_out" data-id="i3_out"></textarea><div class="wc" id="w3-i3"></div>
+<div class="two"><div><label for="i3_term">Best key term for this image</label><select id="i3_term" data-id="i3_term"><option value="">Choose one…</option><option>contrabands</option><option>Anaconda Plan</option><option>Battle of Antietam</option><option>Emancipation Proclamation</option><option>Militia Act</option><option>Battle of Vicksburg</option><option>Battle of Gettysburg</option><option>election of 1864</option><option>March to the Sea</option><option>Thirteenth Amendment</option><option>Women&#x27;s Loyal National League</option><option>Black enlistment</option></select></div>
+<div><label for="i3_pg">Norton page for that term</label><input type="number" min="615" max="678" id="i3_pg" data-id="i3_pg"></div></div>
+<label for="i3_con">Connect the image to Norton using that term (15+ words)</label><textarea id="i3_con" data-id="i3_con" style="min-height:64px"></textarea><div class="wc" id="w4-i3"></div>
+<div class="step"><b class="n">Now caption it</b><div class="two"><div><label for="i3_style">Caption style</label><select id="i3_style" data-id="i3_style"><option value="">Choose one…</option><option>Newspaper headline</option><option>Museum label</option><option>Text message</option><option>Book title</option><option>Slogan</option></select></div>
+<div><label for="i3_cap">Your caption (4 to 40 words)</label><input type="text" id="i3_cap" data-id="i3_cap"></div></div><div class="wc" id="w5-i3"></div></div></section><section class="card" id="card-i4"><div class="cnum">Image 4 of 5 · Lesson Source Set 8, Ch. 14 P48 + P86</div><h3>Freedom Redefined</h3>
+<div class="step"><b class="n">Find the image</b>Open your Norton ebook to <b>Lesson Source Set 8, Ch. 14 P48 + P86</b> and find <b>the page headed Freedom Redefined</b>. Look at it closely before you write. For reference, it shows: A printed source page headed Freedom Redefined, with a context box and two excerpts: Lincoln&#x27;s Gettysburg Address and the Thirteenth Amendment.</div>
+<label for="i4_who">Source: who made it, when, and for whom? Use Norton and what you see. (15+ words)</label><textarea id="i4_who" data-id="i4_who"></textarea><div class="wc" id="w1-i4"></div>
+<label for="i4_pur">Purpose and point of view: what is this image trying to make viewers think? (15+ words)</label><textarea id="i4_pur" data-id="i4_pur"></textarea><div class="wc" id="w2-i4"></div>
+<label for="i4_out">Counter-Argument: what does Norton say that this image leaves out or contradicts? (20+ words)</label><textarea id="i4_out" data-id="i4_out"></textarea><div class="wc" id="w3-i4"></div>
+<div class="two"><div><label for="i4_term">Best key term for this image</label><select id="i4_term" data-id="i4_term"><option value="">Choose one…</option><option>contrabands</option><option>Anaconda Plan</option><option>Battle of Antietam</option><option>Emancipation Proclamation</option><option>Militia Act</option><option>Battle of Vicksburg</option><option>Battle of Gettysburg</option><option>election of 1864</option><option>March to the Sea</option><option>Thirteenth Amendment</option><option>Women&#x27;s Loyal National League</option><option>Black enlistment</option></select></div>
+<div><label for="i4_pg">Norton page for that term</label><input type="number" min="615" max="678" id="i4_pg" data-id="i4_pg"></div></div>
+<label for="i4_con">Connect the image to Norton using that term (15+ words)</label><textarea id="i4_con" data-id="i4_con" style="min-height:64px"></textarea><div class="wc" id="w4-i4"></div>
+<div class="step"><b class="n">Now caption it</b><div class="two"><div><label for="i4_style">Caption style</label><select id="i4_style" data-id="i4_style"><option value="">Choose one…</option><option>Newspaper headline</option><option>Museum label</option><option>Text message</option><option>Book title</option><option>Slogan</option></select></div>
+<div><label for="i4_cap">Your caption (4 to 40 words)</label><input type="text" id="i4_cap" data-id="i4_cap"></div></div><div class="wc" id="w5-i4"></div></div></section><section class="card" id="card-i5"><div class="cnum">Image 5 of 5 · Lesson Source Set 8, Ch. 14 P75</div><h3>Sherman&#x27;s March to the Sea</h3>
+<div class="step"><b class="n">Find the image</b>Open your Norton ebook to <b>Lesson Source Set 8, Ch. 14 P75</b> and find <b>the page headed Sherman&#x27;s March to the Sea</b>. Look at it closely before you write. For reference, it shows: A printed source page headed Sherman&#x27;s March to the Sea, with a context box and an excerpt from Special Field Orders No. 120.</div>
+<label for="i5_who">Source: who made it, when, and for whom? Use Norton and what you see. (15+ words)</label><textarea id="i5_who" data-id="i5_who"></textarea><div class="wc" id="w1-i5"></div>
+<label for="i5_pur">Purpose and point of view: what is this image trying to make viewers think? (15+ words)</label><textarea id="i5_pur" data-id="i5_pur"></textarea><div class="wc" id="w2-i5"></div>
+<label for="i5_out">Counter-Argument: what does Norton say that this image leaves out or contradicts? (20+ words)</label><textarea id="i5_out" data-id="i5_out"></textarea><div class="wc" id="w3-i5"></div>
+<div class="two"><div><label for="i5_term">Best key term for this image</label><select id="i5_term" data-id="i5_term"><option value="">Choose one…</option><option>contrabands</option><option>Anaconda Plan</option><option>Battle of Antietam</option><option>Emancipation Proclamation</option><option>Militia Act</option><option>Battle of Vicksburg</option><option>Battle of Gettysburg</option><option>election of 1864</option><option>March to the Sea</option><option>Thirteenth Amendment</option><option>Women&#x27;s Loyal National League</option><option>Black enlistment</option></select></div>
+<div><label for="i5_pg">Norton page for that term</label><input type="number" min="615" max="678" id="i5_pg" data-id="i5_pg"></div></div>
+<label for="i5_con">Connect the image to Norton using that term (15+ words)</label><textarea id="i5_con" data-id="i5_con" style="min-height:64px"></textarea><div class="wc" id="w4-i5"></div>
+<div class="step"><b class="n">Now caption it</b><div class="two"><div><label for="i5_style">Caption style</label><select id="i5_style" data-id="i5_style"><option value="">Choose one…</option><option>Newspaper headline</option><option>Museum label</option><option>Text message</option><option>Book title</option><option>Slogan</option></select></div>
+<div><label for="i5_cap">Your caption (4 to 40 words)</label><input type="text" id="i5_cap" data-id="i5_cap"></div></div><div class="wc" id="w5-i5"></div></div></section><section class="card" id="card-fin"><div class="cnum">Compare the images</div><div class="help">In 50+ words: choose two of the five images. Which is the more reliable evidence about what the colonies were really like, and why? Think about who made it and what it was for. Cite Norton pages.</div>
+<textarea id="fin" data-id="fin" style="min-height:130px"></textarea><div class="wc" id="w-fin"></div></section><div class="btns"><button type="button" class="b" id="save">Save Progress</button><button type="button" class="b alt" id="loadBtn">Load Progress</button><input type="file" id="loadFile" accept=".json,application/json" hidden><button type="button" class="b fin" id="finish" disabled>Finished — Download File to Submit</button></div><div id="status" role="status" aria-live="polite"></div><div id="todo"></div></main><footer>UNIT 3 · A HOUSE DIVIDED AND REBUILT | HIST C1001 | DANIEL GARZA, M.A.</footer><script>
+(function(){
+var PACKET="C1001_L8_Caption_This_Ch14", STORE="c1001_l8_cap_ch14", COURSE="HIST C1001";
+var $=function(id){return document.getElementById(id)};
+var ST={};
+function fields(){return Array.prototype.slice.call(document.querySelectorAll('[data-id]'))}
+function words(t){t=(t||'').trim();return t?t.split(/\s+/).length:0}
+function val(id){var e=$(id);return e?(e.value||'').trim():''}
+function N(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function H(s){var h1=0xdeadbeef,h2=0x41c6ce57;for(var i=0,ch;i<s.length;i++){ch=s.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}
+ h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+ h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+ return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+function pageOK(id){var v=parseInt(val(id),10);return !isNaN(v)&&v>=615&&v<=678}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function msg(t,cls){var s=$('status');s.textContent=t;s.className=cls||''}
+
+var IDS=["i1", "i2", "i3", "i4", "i5"];
+function wk(a){return (' '+a).trim()}
+function ok(i){return words(val(i+'_who'))>=15&&words(val(i+'_pur'))>=15&&words(val(i+'_out'))>=20&&val(i+'_term')&&pageOK(i+'_pg')&&words(val(i+'_con'))>=15&&val(i+'_style')&&words(val(i+'_cap'))>=4&&words(val(i+'_cap'))<=40}
+function missing(){var m=[];IDS.forEach(function(i,k){if(!ok(i))m.push('image '+(k+1)+' (all boxes)')});if(words(val('fin'))<50)m.push('compare the images (50+ words)');return m}
+function render(){var done=0;
+ IDS.forEach(function(i){var specs=[['who',15,1],['pur',15,2],['out',20,3],['con',15,4]];
+  specs.forEach(function(s){var n=words(val(i+'_'+s[0]));$('w'+s[2]+'-'+i).textContent=n+' words (need '+s[1]+')'});
+  var c=words(val(i+'_cap'));$('w5-'+i).textContent=c+' words (4 to 40)';
+  var pg=$(i+'_pg');pg.classList.toggle('bad',!!pg.value&&!pageOK(i+'_pg'));
+  var g=!!ok(i);$('card-'+i).classList.toggle('done',g);if(g)done++});
+ var n=words(val('fin'));$('w-fin').textContent=n+' words (need 50)';var f=n>=50;$('card-fin').classList.toggle('done',f);if(f)done++;
+ $('mt').textContent=done+' of 6 parts complete';$('mb').style.width=(done/6*100)+'%';
+ var m=missing();$('finish').disabled=m.length>0;$('todo').textContent=m.length?'Still to do: '+m.join('; ')+'.':'Everything is done. Press Finished.'}
+function summary(){var r={};IDS.forEach(function(i){r[i]={complete:!!ok(i)}});return r}
+
+function collect(done){
+  var a={},ch={};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')ch[id]=e.checked;else if(['first','last','period'].indexOf(id)<0)a[id]=e.value});
+  return {packet:PACKET,course:COURSE,version:1,saved:new Date().toISOString(),completed:!!done,
+    student:{first:val('first'),last:val('last'),period:val('period'),date:$('date').value||''},
+    state:JSON.parse(JSON.stringify(ST)),answers:a,checks:ch,summary:summary()};
+}
+function apply(d){
+  ST=JSON.parse(JSON.stringify(d.state||{}));
+  if(typeof restore==='function')restore();
+  var s=d.student||{};$('first').value=s.first||'';$('last').value=s.last||'';$('period').value=s.period||'';$('date').value=s.date||'';
+  var a=d.answers||{},ch=d.checks||{};
+  fields().forEach(function(e){var id=e.dataset.id;if(e.type==='checkbox')e.checked=!!ch[id];else if(id in a)e.value=a[id]});
+  render();
+}
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(collect(false)))}catch(e){}}
+function fname(){return (val('last')+'_'+val('first')).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9_\-]+/g,'_')}
+function download(name,obj){
+  var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});var u=URL.createObjectURL(blob);
+  var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(u);a.remove()},1500);
+}
+function needNames(){
+  var bad=false;['first','last','period'].forEach(function(id){var e=$(id);var b=!e.value.trim();e.classList.toggle('bad',b);if(b)bad=true});
+  return bad;
+}
+window.__refresh=function(){render();persist()};
+document.addEventListener('input',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){if(t.classList.contains('bad')&&t.value.trim())t.classList.remove('bad');render();persist()}});
+document.addEventListener('change',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.id){render();persist()}});
+$('save').addEventListener('click',function(){
+  if(needNames()){msg('Type your first name, last name, and period before you save.','err');return}
+  var f=fname()+'-'+PACKET+'-PROGRESS.json';download(f,collect(false));
+  msg('Saved '+f+'. Keep that file. Use Load Progress later. Do not upload it to Canvas until you are finished.','ok');
+});
+$('loadBtn').addEventListener('click',function(){$('loadFile').value='';$('loadFile').click()});
+$('loadFile').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);if(!d||d.packet!==PACKET)throw 0;apply(d);persist();msg('Progress loaded. Pick up where you left off.','ok')}
+    catch(e){msg('That file is not a saved file from this assignment. Choose the file that ends in -'+PACKET+'-PROGRESS.json.','err')}};
+  r.readAsText(f);
+});
+$('finish').addEventListener('click',function(){
+  if(missing().length){msg('Not finished yet. Read the line below to see what is missing.','err');render();return}
+  var d=new Date();$('date').value=(d.getMonth()+1)+'/'+d.getDate()+'/'+d.getFullYear();
+  var f=fname()+'-'+PACKET+'.json';download(f,collect(true));persist();
+  msg('Finished! Your file '+f+' downloaded. Upload that file to Canvas.','ok');
+});
+try{var raw=localStorage.getItem(STORE);if(raw){var d0=JSON.parse(raw);if(d0&&d0.packet===PACKET)apply(d0)}}catch(e){}
+if(typeof init==='function')init();
+render();
+})();
+</script></body></html>
