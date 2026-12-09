@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Check 5 &middot; Jacksonian Democracy and the Limits of White Male Citizenship</title>
+<style>
+:root{--bg:#6F2A2A;--ink:#FCF3E8;--rose:#C98A4A;--teal:#B24A32;--hl:#E8C994;--hl-ink:#E8C994;
+  --glass:rgba(255,255,255,.075);--glass2:rgba(255,255,255,.12);--edge:rgba(234,246,244,.22);--box:#F6FBFA;--boxink:#3A1F26;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;--sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(42vmax 42vmax at 8% 4%,rgba(201,138,74,.55),transparent 70%),
+ radial-gradient(40vmax 40vmax at 98% 26%,rgba(178,74,50,.45),transparent 70%),
+ radial-gradient(46vmax 40vmax at 70% 104%,rgba(201,138,74,.40),transparent 70%),
+ radial-gradient(30vmax 30vmax at 12% 90%,rgba(178,74,50,.30),transparent 70%)}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px 60px}
+.hero{padding:28px 0 0}
+.band{position:relative;overflow:hidden;border-radius:16px;padding:32px 34px 28px;background:linear-gradient(110deg,rgba(0,0,0,.22),rgba(178,74,50,.35));border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 40px -16px rgba(0,0,0,.5)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--hl-ink)}
+h1{font:700 clamp(32px,5vw,46px)/1.08 var(--serif);margin:.2em 0 .2em;color:#fff}
+.sub{margin:0;font-size:17px;font-weight:500;color:var(--ink)}
+.num{position:absolute;right:20px;bottom:-34px;font:700 190px/1 var(--serif);color:#fff;opacity:.12;pointer-events:none;user-select:none}
+.meta{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0 0;padding:16px 18px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;backdrop-filter:blur(14px)}
+.meta label{flex:1 1 170px;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--hl-ink)}
+input[type=text]{display:block;width:100%;margin-top:5px;padding:9px 11px;border:1px solid rgba(255,255,255,.4);border-radius:8px;background:var(--box);color:var(--boxink);font:inherit;font-size:16px}
+.meta input[readonly]{background:rgba(255,255,255,.55);cursor:not-allowed}
+input:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(232,201,148,.7)}
+input.bad{border-color:#FFB4A9;box-shadow:0 0 0 3px rgba(255,140,120,.55)}
+.howto{margin:18px 0 6px;padding:14px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;font-size:16px}
+.howto p{margin:.3em 0}
+.howto b{color:#fff}
+.bar{position:sticky;top:0;z-index:5;margin:14px -14px 0;padding:10px 14px;background:rgba(79,30,30,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--edge);border-radius:0 0 14px 14px}
+.bar .row{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.track{flex:1;height:8px;border-radius:6px;background:rgba(255,255,255,.18);overflow:hidden}
+.fill{height:100%;width:0;background:var(--hl);transition:width .3s}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jump a{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--edge);background:var(--glass)}
+.jump a.ok{background:var(--teal);border-color:var(--hl)}
+.parthead{margin:34px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--edge)}
+.parthead .k{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink)}
+.parthead .n{font-size:15px;margin-top:2px}
+.card{margin:18px 0;padding:22px 24px;background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 40px -18px rgba(0,0,0,.45);scroll-margin-top:110px}
+.fqtag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;color:#fff;background:var(--teal);padding:5px 10px 4px;border-radius:999px}
+.fqpg{font-size:13px;color:var(--hl-ink);margin-left:8px;font-weight:600}
+.fq{font:600 21px/1.35 var(--serif);color:#fff;margin:10px 0 6px}
+.item{margin:16px 0 0;padding:14px 16px;background:rgba(0,0,0,.14);border:1px solid rgba(234,246,244,.14);border-radius:12px}
+.qtext{font-weight:600;margin:0 0 8px}
+.qtext .qn{color:var(--hl-ink);margin-right:6px}
+.ch{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;margin:4px 0;border-radius:9px;border:1px solid transparent;cursor:pointer}
+.ch:hover{background:rgba(255,255,255,.07)}
+.ch input{position:absolute;opacity:0;pointer-events:none}
+.ch .lt{flex:0 0 26px;height:26px;border-radius:50%;border:1.5px solid var(--hl);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--hl-ink)}
+.ch.sel{background:rgba(178,74,50,.55);border-color:var(--hl)}
+.ch.sel .lt{background:var(--hl);color:#6F2A2A;border-color:var(--hl)}
+.ch:focus-within{box-shadow:0 0 0 3px rgba(232,201,148,.7)}
+.pg{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--hl-ink)}
+.pg input{width:120px;display:inline-block;margin:0;padding:6px 9px;font-size:15px}
+.sum .starter{font:italic 18px/1.5 var(--serif);color:#fff;margin:0 0 8px}
+.sumlab{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink);margin-bottom:4px}
+textarea{width:100%;min-height:84px;padding:10px 12px;border:1px solid rgba(255,255,255,.4);border-radius:10px;background:var(--box);color:var(--boxink);font:inherit;font-size:16.5px;line-height:1.5;resize:vertical}
+.key{margin-top:10px;padding:8px 12px;border-left:4px solid var(--hl);border-radius:6px;background:rgba(232,201,148,.16);font-size:15px}
+.key b{color:#fff}
+.ch.right{background:rgba(178,74,50,.7);border-color:var(--hl)}
+.ch.right .lt{background:var(--hl);color:#6F2A2A}
+.finish{text-align:center;margin:28px 0 0;padding:22px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:16px}
+.status{font-size:15px;font-weight:600;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{border:1px solid var(--hl);background:rgba(255,255,255,.08);color:var(--ink);padding:7px 14px;border-radius:8px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.16)}
+.btn.primary{background:var(--teal);color:#fff}
+.btn.primary:disabled{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:rgba(234,246,244,.6);cursor:not-allowed}
+.btn:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.msg{display:none;margin:12px auto 0;padding:10px 14px;border-radius:8px;background:rgba(178,74,50,.55);border:1px solid var(--hl);font-weight:600;max-width:620px}
+.msg.err{background:rgba(160,40,40,.45);border-color:#FFB4A9}
+.link{background:none;border:0;color:var(--hl-ink);text-decoration:underline;cursor:pointer;font:inherit;font-size:13.5px;margin-top:14px}
+footer{margin-top:34px;padding-top:10px;border-top:1px solid var(--edge);font-size:12px;letter-spacing:.05em;color:var(--hl-ink);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+table.sc{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+table.sc th,table.sc td{border-bottom:1px solid var(--edge);padding:7px 8px;text-align:left;vertical-align:top}
+table.sc th{color:var(--hl-ink);font-size:12px;letter-spacing:.1em}
+table.sc td.x{color:#FFC9BF}
+details.sx summary{cursor:pointer;color:var(--hl-ink)}
+details.sx div{margin:6px 0;color:var(--ink)}
+@media (max-width:620px){.band{padding:24px 20px}.num{font-size:130px;bottom:-22px}.card{padding:16px}.fq{font-size:19px}}
+@media print{body{background:#fff;color:#000}body::before{display:none}.bar,.finish,.btn{display:none!important}
+ .card,.band,.meta,.howto,.item{background:none!important;border-color:#999!important;color:#000;box-shadow:none;backdrop-filter:none}
+ h1,.fq,.sum .starter,.eyebrow,.sub,.qtext .qn,.pg,.sumlab{color:#000!important}.ch .lt{color:#000;border-color:#000}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="band"><div class="eyebrow">1828&ndash;1840</div>
+  <h1>Reading Check 5</h1>
+  <p class="sub">Jacksonian Democracy and the Limits of White Male Citizenship</p><div class="num">5</div></div>
+  <div class="meta">
+    <label>FIRST NAME *<input id="f_first" type="text" autocomplete="given-name"></label>
+    <label>LAST NAME *<input id="f_last" type="text" autocomplete="family-name"></label>
+    <label>PERIOD *<input id="f_period" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 3"></label>
+    <label>DATE (fills in when you finish)<input id="f_date" type="text" readonly tabindex="-1" placeholder="Automatic"></label>
+  </div>
+</header>
+<div class="howto"><p><b>How to do this reading check.</b> It covers the five Focus Questions for Lesson 5. It should take about 25 minutes once you have done the reading.</p>
+<p>&bull; For each question, choose the best answer, then type the <b>textbook page</b> where you found it.</p>
+<p>&bull; For each <b>Think It Through</b>, answer in 2&ndash;4 sentences in your own words, using specific evidence from the chapter, and type the page your evidence comes from.</p>
+<p>&bull; Click <b>Save Progress</b> at the bottom if you need to stop. When everything is filled in, click <b>Finished</b> and upload the file it gives you to Canvas.</p></div>
+<div class="bar"><div class="row"><span id="pct">0 of 20 complete</span><div class="track"><div class="fill" id="fill"></div></div><button class="btn" onclick="window.print()">Print</button></div><div class="jump"><a href="#fq1" data-j="1">FQ 1</a><a href="#fq2" data-j="2">FQ 2</a><a href="#fq3" data-j="3">FQ 3</a><a href="#fq4" data-j="4">FQ 4</a><a href="#fq5" data-j="5">FQ 5</a></div></div>
+<div class="parthead"><div class="k">PART A</div><div class="n">Chapter 10 &middot; Jacksonian Democracy, Nullification, and Removal &middot; pp. 426&ndash;446</div></div>
+<section class="card" id="fq1" data-fq="1">
+<span class="fqtag">FOCUS QUESTION 1</span><span class="fqpg">Chapter 10 &middot; pp. 426&ndash;432</span>
+<p class="fq">How did democracy expand and contract in this new political era?</p>
+<div class="item" data-item="fq1_q1"><p class="qtext"><span class="qn">1.1</span>How did politics become more democratic during the Jacksonian era?</p>
+<label class="ch"><input type="radio" name="fq1_q1" value="A"><span class="lt">A</span><span class="ct">More landless White men gained the right to vote and hold office, and parties began choosing presidential candidates at national nominating conventions</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="B"><span class="lt">B</span><span class="ct">Women and free Black men gained the right to vote in every state</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="C"><span class="lt">C</span><span class="ct">Senators began to be elected directly by the people</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="D"><span class="lt">D</span><span class="ct">The Electoral College was abolished</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q1" id="fq1_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.1"></div>
+</div>
+<div class="item" data-item="fq1_q2"><p class="qtext"><span class="qn">1.2</span>What was the &ldquo;spoils system&rdquo;?</p>
+<label class="ch"><input type="radio" name="fq1_q2" value="A"><span class="lt">A</span><span class="ct">A plan to sell western land to pay the national debt</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="B"><span class="lt">B</span><span class="ct">A system for distributing tariff money to the states</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="C"><span class="lt">C</span><span class="ct">Jackson&rsquo;s &ldquo;rotation in office,&rdquo; replacing federal officials with his own supporters, not all of whom were qualified</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="D"><span class="lt">D</span><span class="ct">A way of rewarding soldiers with land</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q2" id="fq1_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.2"></div>
+</div>
+<div class="item" data-item="fq1_q3"><p class="qtext"><span class="qn">1.3</span>Who was left out of Jacksonian democracy?</p>
+<label class="ch"><input type="radio" name="fq1_q3" value="A"><span class="lt">A</span><span class="ct">Wealthy merchants in the cities</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="B"><span class="lt">B</span><span class="ct">African Americans, Indigenous Americans, and women, who were denied political and civil rights</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="C"><span class="lt">C</span><span class="ct">Farmers in the West</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="D"><span class="lt">D</span><span class="ct">Recent immigrants from Ireland and Germany</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q3" id="fq1_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.3"></div>
+</div>
+<div class="item sum" data-item="fq1_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Jacksonian democracy both expanded and contracted American democracy. Explain how it widened political participation, and for whom democracy shrank or stayed closed.</p>
+<textarea id="fq1_sum" data-sum="fq1_sum" aria-label="Think It Through answer for Focus Question 1"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_sum" id="fq1_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 1 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq2" data-fq="2">
+<span class="fqtag">FOCUS QUESTION 2</span><span class="fqpg">Chapter 10 &middot; pp. 432&ndash;437</span>
+<p class="fq">How did Jackson respond to the nullification crisis?</p>
+<div class="item" data-item="fq2_q1"><p class="qtext"><span class="qn">2.1</span>Why did John C. Calhoun and many South Carolinians oppose the Tariff of 1828?</p>
+<label class="ch"><input type="radio" name="fq2_q1" value="A"><span class="lt">A</span><span class="ct">They wanted higher taxes on imported cloth</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="B"><span class="lt">B</span><span class="ct">They thought it would end slavery immediately</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="C"><span class="lt">C</span><span class="ct">They believed it helped western farmers too much</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="D"><span class="lt">D</span><span class="ct">They believed it favored New England manufacturers, raised prices on imports, and cut British demand for southern cotton</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q1" id="fq2_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.1"></div>
+</div>
+<div class="item" data-item="fq2_q2"><p class="qtext"><span class="qn">2.2</span>What did Daniel Webster argue in the Webster-Hayne debate (1830)?</p>
+<label class="ch"><input type="radio" name="fq2_q2" value="A"><span class="lt">A</span><span class="ct">That states could ignore any federal law they disliked</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="B"><span class="lt">B</span><span class="ct">That if states could nullify federal laws, the Union would be a &ldquo;rope of sand&rdquo;: &ldquo;Liberty and Union, now and forever, one and inseparable&rdquo;</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="C"><span class="lt">C</span><span class="ct">That South Carolina should leave the Union</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="D"><span class="lt">D</span><span class="ct">That tariffs should be abolished</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q2" id="fq2_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.2"></div>
+</div>
+<div class="item" data-item="fq2_q3"><p class="qtext"><span class="qn">2.3</span>How was the nullification crisis resolved in 1833?</p>
+<label class="ch"><input type="radio" name="fq2_q3" value="A"><span class="lt">A</span><span class="ct">Congress passed both the Force Bill and Henry Clay&rsquo;s compromise tariff, and South Carolina repealed its nullification of the tariffs</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="B"><span class="lt">B</span><span class="ct">South Carolina left the Union for a year</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="C"><span class="lt">C</span><span class="ct">Jackson removed the tariff entirely</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="D"><span class="lt">D</span><span class="ct">The Supreme Court declared nullification legal</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q3" id="fq2_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.3"></div>
+</div>
+<div class="item sum" data-item="fq2_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Who &ldquo;won&rdquo; the nullification crisis? Evaluate Jackson&rsquo;s response, and explain what issue the crisis left unresolved.</p>
+<textarea id="fq2_sum" data-sum="fq2_sum" aria-label="Think It Through answer for Focus Question 2"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_sum" id="fq2_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 2 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq3" data-fq="3">
+<span class="fqtag">FOCUS QUESTION 3</span><span class="fqpg">Chapter 10 &middot; pp. 437&ndash;446</span>
+<p class="fq">What was Jackson&rsquo;s legacy regarding the status of Indigenous people in American society?</p>
+<div class="item" data-item="fq3_q1"><p class="qtext"><span class="qn">3.1</span>What did the Indian Removal Act (1830) authorize?</p>
+<label class="ch"><input type="radio" name="fq3_q1" value="A"><span class="lt">A</span><span class="ct">Citizenship for all Indigenous people east of the Mississippi</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="B"><span class="lt">B</span><span class="ct">New treaties guaranteeing Indigenous lands in Georgia</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="C"><span class="lt">C</span><span class="ct">The president to ignore earlier treaties and force nearly 100,000 Indigenous people in the East and South to move west of the Mississippi River</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="D"><span class="lt">D</span><span class="ct">Payment for Cherokee gold mines</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q1" id="fq3_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.1"></div>
+</div>
+<div class="item" data-item="fq3_q2"><p class="qtext"><span class="qn">3.2</span>What did the Supreme Court rule in <i>Worcester v. Georgia</i> (1832)?</p>
+<label class="ch"><input type="radio" name="fq3_q2" value="A"><span class="lt">A</span><span class="ct">That Georgia could seize all Cherokee land</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="B"><span class="lt">B</span><span class="ct">That the Cherokee were citizens of Georgia</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="C"><span class="lt">C</span><span class="ct">That missionaries could not live with the Cherokee</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="D"><span class="lt">D</span><span class="ct">That the Cherokee Nation was a distinct political community where Georgia law had no force, though Jackson still forced removal</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q2" id="fq3_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.2"></div>
+</div>
+<div class="item" data-item="fq3_q3"><p class="qtext"><span class="qn">3.3</span>What was the Trail of Tears?</p>
+<label class="ch"><input type="radio" name="fq3_q3" value="A"><span class="lt">A</span><span class="ct">The forced removal in 1838&ndash;1839 of about 17,000 Cherokee on an 800-mile march to present-day Oklahoma, during which thousands died</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="B"><span class="lt">B</span><span class="ct">A trade route used by fur traders</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="C"><span class="lt">C</span><span class="ct">The Seminole retreat into the Everglades</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="D"><span class="lt">D</span><span class="ct">The route Black Hawk took back to Illinois</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q3" id="fq3_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.3"></div>
+</div>
+<div class="item sum" data-item="fq3_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Jackson called Indian removal a &ldquo;wise and humane policy.&rdquo; Using evidence of how Indigenous nations responded, evaluate that claim.</p>
+<textarea id="fq3_sum" data-sum="fq3_sum" aria-label="Think It Through answer for Focus Question 3"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_sum" id="fq3_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 3 Think It Through answer"></div>
+</div></section>
+<div class="parthead"><div class="k">PART B</div><div class="n">Chapter 10 &middot; The Bank War, the Whigs, and Jackson&rsquo;s Legacy &middot; pp. 448&ndash;457</div></div>
+<section class="card" id="fq4" data-fq="4">
+<span class="fqtag">FOCUS QUESTION 4</span><span class="fqpg">Chapter 10 &middot; pp. 448&ndash;456</span>
+<p class="fq">What brought about the economic depression of the late 1830s and the emergence of the Whig Party?</p>
+<div class="item" data-item="fq4_q1"><p class="qtext"><span class="qn">4.1</span>What did Jackson do after he vetoed the recharter of the Second Bank of the United States?</p>
+<label class="ch"><input type="radio" name="fq4_q1" value="A"><span class="lt">A</span><span class="ct">He asked Congress to create a new national bank</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="B"><span class="lt">B</span><span class="ct">He moved federal deposits from the national bank into state &ldquo;pet banks,&rdquo; and the Senate censured him</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="C"><span class="lt">C</span><span class="ct">He resigned as president</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="D"><span class="lt">D</span><span class="ct">He made Nicholas Biddle secretary of the Treasury</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q1" id="fq4_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.1"></div>
+</div>
+<div class="item" data-item="fq4_q2"><p class="qtext"><span class="qn">4.2</span>What was the Specie Circular (1836)?</p>
+<label class="ch"><input type="radio" name="fq4_q2" value="A"><span class="lt">A</span><span class="ct">A law creating paper money</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="B"><span class="lt">B</span><span class="ct">A plan to give tariff money to the states</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="C"><span class="lt">C</span><span class="ct">An order requiring gold or silver coins for land purchases by speculators, which strained gold supplies and helped bring on the Panic of 1837</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="D"><span class="lt">D</span><span class="ct">A treaty with Britain about trade</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q2" id="fq4_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.2"></div>
+</div>
+<div class="item" data-item="fq4_q3"><p class="qtext"><span class="qn">4.3</span>Who formed the Whig Party?</p>
+<label class="ch"><input type="radio" name="fq4_q3" value="A"><span class="lt">A</span><span class="ct">Jackson&rsquo;s closest supporters</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="B"><span class="lt">B</span><span class="ct">Southern planters who wanted to leave the Union</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="C"><span class="lt">C</span><span class="ct">Former Federalists from New England only</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="D"><span class="lt">D</span><span class="ct">Opponents of &ldquo;King Andrew I&rdquo;&mdash;National Republicans like Clay, Webster, and Adams, along with Anti-Masons and some Democrats&mdash;who supported the American System</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q3" id="fq4_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.3"></div>
+</div>
+<div class="item sum" data-item="fq4_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Was the Panic of 1837 caused more by Jackson&rsquo;s policies or by forces outside his control? Weigh both, then explain how the depression helped the Whigs win in 1840.</p>
+<textarea id="fq4_sum" data-sum="fq4_sum" aria-label="Think It Through answer for Focus Question 4"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_sum" id="fq4_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 4 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq5" data-fq="5">
+<span class="fqtag">FOCUS QUESTION 5</span><span class="fqpg">Chapter 10 &middot; pp. 426&ndash;457</span>
+<p class="fq">What were the strengths and weaknesses of Jackson&rsquo;s presidency?</p>
+<div class="item" data-item="fq5_q1"><p class="qtext"><span class="qn">5.1</span>Which accomplishment did Jackson celebrate in January 1835?</p>
+<label class="ch"><input type="radio" name="fq5_q1" value="A"><span class="lt">A</span><span class="ct">The federal government had paid off the national debt</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="B"><span class="lt">B</span><span class="ct">Congress had recharted the national bank</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="C"><span class="lt">C</span><span class="ct">Slavery had been banned in the territories</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="D"><span class="lt">D</span><span class="ct">Texas had joined the Union</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q1" id="fq5_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.1"></div>
+</div>
+<div class="item" data-item="fq5_q2"><p class="qtext"><span class="qn">5.2</span>How did Jackson respond when abolitionists mailed anti-slavery pamphlets to the South?</p>
+<label class="ch"><input type="radio" name="fq5_q2" value="A"><span class="lt">A</span><span class="ct">He protected the abolitionists&rsquo; right to use the mail</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="B"><span class="lt">B</span><span class="ct">He invited abolitionists to the White House</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="C"><span class="lt">C</span><span class="ct">He freed his own enslaved people</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="D"><span class="lt">D</span><span class="ct">He asked Congress for a federal censorship law and did not enforce Congress&rsquo;s protection of the mail, letting southern post offices censor it</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q2" id="fq5_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.2"></div>
+</div>
+<div class="item" data-item="fq5_q3"><p class="qtext"><span class="qn">5.3</span>Why did critics call Jackson &ldquo;King Andrew I&rdquo;?</p>
+<label class="ch"><input type="radio" name="fq5_q3" value="A"><span class="lt">A</span><span class="ct">He was born into British royalty</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="B"><span class="lt">B</span><span class="ct">They believed he used vetoes and executive power like a monarch, defying Congress</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="C"><span class="lt">C</span><span class="ct">He refused to run for a second term</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="D"><span class="lt">D</span><span class="ct">He wanted to make Washington, D.C., a kingdom</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q3" id="fq5_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.3"></div>
+</div>
+<div class="item sum" data-item="fq5_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">The book says Jackson was &ldquo;both the instrument of democracy and its enemy.&rdquo; Do you agree? Weigh his strengths against his weaknesses and include a Counter-Argument.</p>
+<textarea id="fq5_sum" data-sum="fq5_sum" aria-label="Think It Through answer for Focus Question 5"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_sum" id="fq5_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 5 Think It Through answer"></div>
+</div></section>
+<div class="finish" id="actions">
+  <div class="status" id="status"></div>
+  <div class="btns">
+    <button class="btn" id="saveBtn">Save Progress</button>
+    <button class="btn" id="loadBtn">Load Progress</button>
+    <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    <button class="btn primary" id="finishBtn" disabled>Finished &mdash; Download File to Submit</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <button class="link" id="reset">Clear all my answers</button>
+</div>
+<footer><span>UNIT 2 &middot; AN EXPANDING NATION | HIST C1001</span><span>DANIEL GARZA, M.A.</span></footer>
+</div>
+<script>
+(function(){
+  var PACKET='RC_5_Jacksonian_Democracy_and_the_Limits_of_White_Male_Citizenship', STORE='c1001_rc05_student', TOTAL=20;
+  var $=function(i){return document.getElementById(i)};
+  var items=[].slice.call(document.querySelectorAll('[data-item]'));
+  var first=$('f_first'), last=$('f_last'), period=$('f_period'), dateF=$('f_date');
+  var data={};
+  function load(){try{data=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){data={}}}
+  function persist(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+  function msg(t,err){var m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}
+  function clean(n){return n.trim().replace(/\s+/g,'_').replace(/[^A-Za-z0-9_À-ɏ-]/g,'')}
+  function choice(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.value:''}
+  function choiceText(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.parentNode.querySelector('.ct').textContent:''}
+  function pageOk(v){return /\d/.test(v)}
+  function itemDone(el){
+    var id=el.getAttribute('data-item'), pg=$(id+'_pg').value.trim();
+    if(id.slice(-4)==='_sum'){var t=$(id).value.trim();return t.split(/\s+/).filter(Boolean).length>=20&&pageOk(pg)}
+    return !!choice(id)&&pageOk(pg);
+  }
+  function state(){
+    var done=items.filter(itemDone).length;
+    var named=!!(first.value.trim()&&last.value.trim()&&period.value.trim());
+    return {done:done,named:named,all:done===TOTAL&&named};
+  }
+  function refresh(){
+    var s=state();
+    $('pct').textContent=s.done+' of '+TOTAL+' complete';
+    $('fill').style.width=(100*s.done/TOTAL)+'%';
+    [].forEach.call(document.querySelectorAll('[data-j]'),function(a){
+      var n=a.getAttribute('data-j');var its=[].slice.call(document.querySelectorAll('#fq'+n+' [data-item]'));
+      a.classList.toggle('ok',its.every(itemDone));});
+    var miss=[];
+    if(!s.named)miss.push('first name, last name, and period');
+    if(s.done<TOTAL){
+      var left=items.filter(function(e){return !itemDone(e)}).map(function(e){return e.querySelector('.qn')?e.querySelector('.qn').textContent:('Think It Through '+e.getAttribute('data-item').charAt(2))});
+      miss.push((TOTAL-s.done)+' unfinished ('+left.slice(0,6).join(', ')+(left.length>6?', …':'')+')');
+    }
+    $('status').textContent=s.all?'Everything is complete. You can submit now.':'Still needed: '+miss.join('; ')+'. Each question needs an answer and a page number, and each Think It Through needs a full answer (2\u20134 sentences).';
+    $('finishBtn').disabled=!s.all;
+  }
+  function paint(){[].forEach.call(document.querySelectorAll('.ch'),function(l){l.classList.toggle('sel',l.querySelector('input').checked)})}
+  function collect(){
+    var a={};
+    items.forEach(function(el){var id=el.getAttribute('data-item');
+      if(id.slice(-4)==='_sum')a[id]={text:$(id).value,page:$(id+'_pg').value.trim()};
+      else a[id]={choice:choice(id),text:choiceText(id),page:$(id+'_pg').value.trim()};});
+    return a;
+  }
+  function snapshot(){
+    return {packet:PACKET,course:'HIST C1001',version:1,saved:new Date().toISOString(),
+      student:{first:first.value.trim(),last:last.value.trim(),period:period.value.trim(),date:dateF.value.trim()},
+      answers:collect()};
+  }
+  function sync(){
+    data={f_first:first.value,f_last:last.value,f_period:period.value,f_date:dateF.value,answers:collect()};
+    persist();paint();refresh();
+  }
+  function apply(o){
+    var st=o.student||{};first.value=st.first||'';last.value=st.last||'';period.value=st.period||'';dateF.value=(o.completed?st.date:'')||'';
+    var a=o.answers||{};
+    items.forEach(function(el){var id=el.getAttribute('data-item'),v=a[id]||{};
+      $(id+'_pg').value=v.page||'';
+      if(id.slice(-4)==='_sum')$(id).value=v.text||'';
+      else [].forEach.call(document.querySelectorAll('input[name="'+id+'"]'),function(r){r.checked=(r.value===v.choice)});});
+    sync();
+  }
+  function download(name,obj){
+    var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  }
+  function who(){return (clean(last.value)||'Last')+'_'+(clean(first.value)||'First')}
+  load();
+  if(data.answers)apply({student:{first:data.f_first,last:data.f_last,period:data.f_period},answers:data.answers});
+  document.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('bad');sync()});
+  document.addEventListener('change',sync);
+  $('saveBtn').addEventListener('click',function(){
+    if(!first.value.trim()||!last.value.trim()||!period.value.trim()){
+      [first,last,period].forEach(function(f){if(!f.value.trim())f.classList.add('bad')});
+      msg('Type your first name, last name, and period at the top before saving.',true);first.scrollIntoView({block:'center'});return}
+    download(who()+'-'+PACKET+'-PROGRESS.json',snapshot());
+    msg('Progress saved. Keep that file and use Load Progress later to continue. Do not upload it to Canvas until you are finished.');
+  });
+  $('loadBtn').addEventListener('click',function(){$('loadFile').click()});
+  $('loadFile').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;var r=new FileReader();
+    r.onload=function(){try{var o=JSON.parse(r.result);if(!o||o.packet!==PACKET||typeof o.answers!=='object')throw 0;apply(o);msg('Progress loaded. Pick up where you left off.')}
+      catch(err){msg('That file is not a saved progress file for this reading check. Choose the .json file you saved from this assignment.',true)}e.target.value=''};
+    r.onerror=function(){msg('Could not read that file. Try again.',true)};r.readAsText(f);
+  });
+  $('finishBtn').addEventListener('click',function(){
+    if(!state().all){refresh();return}
+    var now=new Date();dateF.value=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});sync();
+    var o=snapshot();o.completed=true;o.submitted=now.toISOString();
+    download(who()+'-'+PACKET+'.json',o);
+    msg('Finished! Your file "'+who()+'-'+PACKET+'.json" downloaded. Upload that file to Canvas.');
+  });
+  $('reset').addEventListener('click',function(){
+    if(!confirm('Clear everything you typed and chose? This cannot be undone.'))return;
+    [].forEach.call(document.querySelectorAll('input[type=text],textarea'),function(t){t.value=''});
+    [].forEach.call(document.querySelectorAll('input[type=radio]'),function(r){r.checked=false});
+    sync();
+  });
+  paint();refresh();
+})();
+</script>
+</body>
+</html>

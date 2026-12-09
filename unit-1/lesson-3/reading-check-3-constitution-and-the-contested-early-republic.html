@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Check 3 &middot; Constitution and the Contested Early Republic</title>
+<style>
+:root{--bg:#123F4A;--ink:#EEF4F2;--rose:#B9843E;--teal:#276978;--hl:#E2BE86;--hl-ink:#E2BE86;
+  --glass:rgba(255,255,255,.075);--glass2:rgba(255,255,255,.12);--edge:rgba(234,246,244,.22);--box:#F6FBFA;--boxink:#3A1F26;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;--sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(42vmax 42vmax at 8% 4%,rgba(185,132,62,.55),transparent 70%),
+ radial-gradient(40vmax 40vmax at 98% 26%,rgba(39,105,120,.45),transparent 70%),
+ radial-gradient(46vmax 40vmax at 70% 104%,rgba(185,132,62,.40),transparent 70%),
+ radial-gradient(30vmax 30vmax at 12% 90%,rgba(39,105,120,.30),transparent 70%)}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px 60px}
+.hero{padding:28px 0 0}
+.band{position:relative;overflow:hidden;border-radius:16px;padding:32px 34px 28px;background:linear-gradient(110deg,rgba(0,0,0,.22),rgba(39,105,120,.35));border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 40px -16px rgba(0,0,0,.5)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--hl-ink)}
+h1{font:700 clamp(32px,5vw,46px)/1.08 var(--serif);margin:.2em 0 .2em;color:#fff}
+.sub{margin:0;font-size:17px;font-weight:500;color:var(--ink)}
+.num{position:absolute;right:20px;bottom:-34px;font:700 190px/1 var(--serif);color:#fff;opacity:.12;pointer-events:none;user-select:none}
+.meta{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0 0;padding:16px 18px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;backdrop-filter:blur(14px)}
+.meta label{flex:1 1 170px;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--hl-ink)}
+input[type=text]{display:block;width:100%;margin-top:5px;padding:9px 11px;border:1px solid rgba(255,255,255,.4);border-radius:8px;background:var(--box);color:var(--boxink);font:inherit;font-size:16px}
+.meta input[readonly]{background:rgba(255,255,255,.55);cursor:not-allowed}
+input:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(226,190,134,.7)}
+input.bad{border-color:#FFB4A9;box-shadow:0 0 0 3px rgba(255,140,120,.55)}
+.howto{margin:18px 0 6px;padding:14px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;font-size:16px}
+.howto p{margin:.3em 0}
+.howto b{color:#fff}
+.bar{position:sticky;top:0;z-index:5;margin:14px -14px 0;padding:10px 14px;background:rgba(12,46,54,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--edge);border-radius:0 0 14px 14px}
+.bar .row{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.track{flex:1;height:8px;border-radius:6px;background:rgba(255,255,255,.18);overflow:hidden}
+.fill{height:100%;width:0;background:var(--hl);transition:width .3s}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jump a{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--edge);background:var(--glass)}
+.jump a.ok{background:var(--teal);border-color:var(--hl)}
+.parthead{margin:34px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--edge)}
+.parthead .k{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink)}
+.parthead .n{font-size:15px;margin-top:2px}
+.card{margin:18px 0;padding:22px 24px;background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 40px -18px rgba(0,0,0,.45);scroll-margin-top:110px}
+.fqtag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;color:#fff;background:var(--teal);padding:5px 10px 4px;border-radius:999px}
+.fqpg{font-size:13px;color:var(--hl-ink);margin-left:8px;font-weight:600}
+.fq{font:600 21px/1.35 var(--serif);color:#fff;margin:10px 0 6px}
+.item{margin:16px 0 0;padding:14px 16px;background:rgba(0,0,0,.14);border:1px solid rgba(234,246,244,.14);border-radius:12px}
+.qtext{font-weight:600;margin:0 0 8px}
+.qtext .qn{color:var(--hl-ink);margin-right:6px}
+.ch{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;margin:4px 0;border-radius:9px;border:1px solid transparent;cursor:pointer}
+.ch:hover{background:rgba(255,255,255,.07)}
+.ch input{position:absolute;opacity:0;pointer-events:none}
+.ch .lt{flex:0 0 26px;height:26px;border-radius:50%;border:1.5px solid var(--hl);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--hl-ink)}
+.ch.sel{background:rgba(39,105,120,.55);border-color:var(--hl)}
+.ch.sel .lt{background:var(--hl);color:#123F4A;border-color:var(--hl)}
+.ch:focus-within{box-shadow:0 0 0 3px rgba(226,190,134,.7)}
+.pg{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--hl-ink)}
+.pg input{width:120px;display:inline-block;margin:0;padding:6px 9px;font-size:15px}
+.sum .starter{font:italic 18px/1.5 var(--serif);color:#fff;margin:0 0 8px}
+.sumlab{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink);margin-bottom:4px}
+textarea{width:100%;min-height:84px;padding:10px 12px;border:1px solid rgba(255,255,255,.4);border-radius:10px;background:var(--box);color:var(--boxink);font:inherit;font-size:16.5px;line-height:1.5;resize:vertical}
+.key{margin-top:10px;padding:8px 12px;border-left:4px solid var(--hl);border-radius:6px;background:rgba(226,190,134,.16);font-size:15px}
+.key b{color:#fff}
+.ch.right{background:rgba(39,105,120,.7);border-color:var(--hl)}
+.ch.right .lt{background:var(--hl);color:#123F4A}
+.finish{text-align:center;margin:28px 0 0;padding:22px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:16px}
+.status{font-size:15px;font-weight:600;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{border:1px solid var(--hl);background:rgba(255,255,255,.08);color:var(--ink);padding:7px 14px;border-radius:8px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.16)}
+.btn.primary{background:var(--teal);color:#fff}
+.btn.primary:disabled{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:rgba(234,246,244,.6);cursor:not-allowed}
+.btn:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.msg{display:none;margin:12px auto 0;padding:10px 14px;border-radius:8px;background:rgba(39,105,120,.55);border:1px solid var(--hl);font-weight:600;max-width:620px}
+.msg.err{background:rgba(160,40,40,.45);border-color:#FFB4A9}
+.link{background:none;border:0;color:var(--hl-ink);text-decoration:underline;cursor:pointer;font:inherit;font-size:13.5px;margin-top:14px}
+footer{margin-top:34px;padding-top:10px;border-top:1px solid var(--edge);font-size:12px;letter-spacing:.05em;color:var(--hl-ink);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+table.sc{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+table.sc th,table.sc td{border-bottom:1px solid var(--edge);padding:7px 8px;text-align:left;vertical-align:top}
+table.sc th{color:var(--hl-ink);font-size:12px;letter-spacing:.1em}
+table.sc td.x{color:#FFC9BF}
+details.sx summary{cursor:pointer;color:var(--hl-ink)}
+details.sx div{margin:6px 0;color:var(--ink)}
+@media (max-width:620px){.band{padding:24px 20px}.num{font-size:130px;bottom:-22px}.card{padding:16px}.fq{font-size:19px}}
+@media print{body{background:#fff;color:#000}body::before{display:none}.bar,.finish,.btn{display:none!important}
+ .card,.band,.meta,.howto,.item{background:none!important;border-color:#999!important;color:#000;box-shadow:none;backdrop-filter:none}
+ h1,.fq,.sum .starter,.eyebrow,.sub,.qtext .qn,.pg,.sumlab{color:#000!important}.ch .lt{color:#000;border-color:#000}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="band"><div class="eyebrow">1781&ndash;1815</div>
+  <h1>Reading Check 3</h1>
+  <p class="sub">Constitution and the Contested Early Republic</p><div class="num">3</div></div>
+  <div class="meta">
+    <label>FIRST NAME *<input id="f_first" type="text" autocomplete="given-name"></label>
+    <label>LAST NAME *<input id="f_last" type="text" autocomplete="family-name"></label>
+    <label>PERIOD *<input id="f_period" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 3"></label>
+    <label>DATE (fills in when you finish)<input id="f_date" type="text" readonly tabindex="-1" placeholder="Automatic"></label>
+  </div>
+</header>
+<div class="howto"><p><b>How to do this reading check.</b> It covers the seven Focus Questions for Lesson 3. It should take about 35 minutes once you have done the reading.</p>
+<p>&bull; For each question, choose the best answer, then type the <b>textbook page</b> where you found it.</p>
+<p>&bull; For each <b>Think It Through</b>, answer in 2&ndash;4 sentences in your own words, using specific evidence from the chapter, and type the page your evidence comes from.</p>
+<p>&bull; Click <b>Save Progress</b> at the bottom if you need to stop. When everything is filled in, click <b>Finished</b> and upload the file it gives you to Canvas.</p></div>
+<div class="bar"><div class="row"><span id="pct">0 of 28 complete</span><div class="track"><div class="fill" id="fill"></div></div><button class="btn" onclick="window.print()">Print</button></div><div class="jump"><a href="#fq1" data-j="1">FQ 1</a><a href="#fq2" data-j="2">FQ 2</a><a href="#fq3" data-j="3">FQ 3</a><a href="#fq4" data-j="4">FQ 4</a><a href="#fq5" data-j="5">FQ 5</a><a href="#fq6" data-j="6">FQ 6</a><a href="#fq7" data-j="7">FQ 7</a></div></div>
+<div class="parthead"><div class="k">PART A</div><div class="n">Chapter 6 &middot; The Confederation, the Constitution, and the Federalist Era &middot; pp. 253&ndash;300</div></div>
+<section class="card" id="fq1" data-fq="1">
+<span class="fqtag">FOCUS QUESTION 1</span><span class="fqpg">Chapter 6 &middot; pp. 253&ndash;261</span>
+<p class="fq">What were the strengths and weaknesses of the Articles of Confederation? How did they prompt the creation of a new U.S. constitution in 1787?</p>
+<div class="item" data-item="fq1_q1"><p class="qtext"><span class="qn">1.1</span>Which was a major weakness of the government under the Articles of Confederation?</p>
+<label class="ch"><input type="radio" name="fq1_q1" value="A"><span class="lt">A</span><span class="ct">The president had too much power</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="B"><span class="lt">B</span><span class="ct">Large states controlled Congress</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="C"><span class="lt">C</span><span class="ct">Congress could not impose taxes or regulate trade, and it had no executive branch or national courts</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="D"><span class="lt">D</span><span class="ct">The national courts overruled the states too often</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q1" id="fq1_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.1"></div>
+</div>
+<div class="item" data-item="fq1_q2"><p class="qtext"><span class="qn">1.2</span>What did the Northwest Ordinance of 1787 establish?</p>
+<label class="ch"><input type="radio" name="fq1_q2" value="A"><span class="lt">A</span><span class="ct">That new territories would eventually become equal states, and that slavery would be banned north of the Ohio River</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="B"><span class="lt">B</span><span class="ct">That all western land would belong to Virginia</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="C"><span class="lt">C</span><span class="ct">That Indigenous nations would govern the Ohio valley</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="D"><span class="lt">D</span><span class="ct">That slavery would be allowed in every new territory</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q2" id="fq1_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.2"></div>
+</div>
+<div class="item" data-item="fq1_q3"><p class="qtext"><span class="qn">1.3</span>Why did Shays&rsquo;s Rebellion (1786&ndash;1787) alarm national leaders?</p>
+<label class="ch"><input type="radio" name="fq1_q3" value="A"><span class="lt">A</span><span class="ct">It was led by British agents trying to retake the colonies</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="B"><span class="lt">B</span><span class="ct">It showed that the army was too large</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="C"><span class="lt">C</span><span class="ct">It forced Congress to move to New York City</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="D"><span class="lt">D</span><span class="ct">Indebted Massachusetts farmers took up arms against taxes and court seizures, convincing leaders like Washington that a stronger national government was needed</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q3" id="fq1_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.3"></div>
+</div>
+<div class="item sum" data-item="fq1_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">The book says the Articles of Confederation were a &ldquo;struggling but necessary&rdquo; government. Weigh their real accomplishments against their weaknesses, and explain why many leaders decided by 1787 that they had to be replaced.</p>
+<textarea id="fq1_sum" data-sum="fq1_sum" aria-label="Think It Through answer for Focus Question 1"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_sum" id="fq1_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 1 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq2" data-fq="2">
+<span class="fqtag">FOCUS QUESTION 2</span><span class="fqpg">Chapter 6 &middot; pp. 261&ndash;271</span>
+<p class="fq">What political innovations did the 1787 Constitutional Convention develop for the new nation?</p>
+<div class="item" data-item="fq2_q1"><p class="qtext"><span class="qn">2.1</span>What was the Great Compromise?</p>
+<label class="ch"><input type="radio" name="fq2_q1" value="A"><span class="lt">A</span><span class="ct">An agreement to end the slave trade immediately</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="B"><span class="lt">B</span><span class="ct">Representation in the House would be based on population, while each state would have two members in the Senate</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="C"><span class="lt">C</span><span class="ct">A plan to let the states keep the power to print money</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="D"><span class="lt">D</span><span class="ct">An agreement to have three presidents at once</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q1" id="fq2_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.1"></div>
+</div>
+<div class="item" data-item="fq2_q2"><p class="qtext"><span class="qn">2.2</span>Why did the framers create the Electoral College?</p>
+<label class="ch"><input type="radio" name="fq2_q2" value="A"><span class="lt">A</span><span class="ct">To let the Supreme Court choose the president</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="B"><span class="lt">B</span><span class="ct">To give each state one equal vote for president</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="C"><span class="lt">C</span><span class="ct">To allow only Congress to pick the president</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="D"><span class="lt">D</span><span class="ct">As a compromise between those who wanted Congress to choose the president and those who wanted a direct vote by qualified citizens</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q2" id="fq2_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.2"></div>
+</div>
+<div class="item" data-item="fq2_q3"><p class="qtext"><span class="qn">2.3</span>What was the Three-Fifths Compromise?</p>
+<label class="ch"><input type="radio" name="fq2_q3" value="A"><span class="lt">A</span><span class="ct">Three-fifths of enslaved people would be counted in a state&rsquo;s population when assigning seats in the House of Representatives</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="B"><span class="lt">B</span><span class="ct">Three-fifths of the states would be needed to ratify the Constitution</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="C"><span class="lt">C</span><span class="ct">Three-fifths of Congress could override a veto</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="D"><span class="lt">D</span><span class="ct">Enslaved people would be freed after three-fifths of their lives</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q3" id="fq2_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.3"></div>
+</div>
+<div class="item sum" data-item="fq2_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Identify two of the Constitution&rsquo;s most important innovations, explain how each was meant to prevent tyranny, and then explain whom the Constitution left out.</p>
+<textarea id="fq2_sum" data-sum="fq2_sum" aria-label="Think It Through answer for Focus Question 2"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_sum" id="fq2_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 2 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq3" data-fq="3">
+<span class="fqtag">FOCUS QUESTION 3</span><span class="fqpg">Chapter 6 &middot; pp. 271&ndash;278</span>
+<p class="fq">What were the major debates surrounding ratification of the Constitution, and why did they arise? How were they resolved?</p>
+<div class="item" data-item="fq3_q1"><p class="qtext"><span class="qn">3.1</span>What was the anti-Federalists&rsquo; main criticism of the proposed Constitution?</p>
+<label class="ch"><input type="radio" name="fq3_q1" value="A"><span class="lt">A</span><span class="ct">It had no bill of rights to protect individuals and the states from a powerful national government</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="B"><span class="lt">B</span><span class="ct">It gave the states too much power</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="C"><span class="lt">C</span><span class="ct">It did not create a strong enough president</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="D"><span class="lt">D</span><span class="ct">It allowed women to vote</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q1" id="fq3_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.1"></div>
+</div>
+<div class="item" data-item="fq3_q2"><p class="qtext"><span class="qn">3.2</span>What did James Madison argue in <i>Federalist</i> No. 10?</p>
+<label class="ch"><input type="radio" name="fq3_q2" value="A"><span class="lt">A</span><span class="ct">That the United States should return to the Articles</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="B"><span class="lt">B</span><span class="ct">That a king was needed to keep order</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="C"><span class="lt">C</span><span class="ct">That a large and diverse republic would make it hard for any single faction to form a majority and take control</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="D"><span class="lt">D</span><span class="ct">That only small republics could survive</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q2" id="fq3_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.2"></div>
+</div>
+<div class="item" data-item="fq3_q3"><p class="qtext"><span class="qn">3.3</span>How were opponents in key states like Virginia and New York finally won over?</p>
+<label class="ch"><input type="radio" name="fq3_q3" value="A"><span class="lt">A</span><span class="ct">By moving the capital to their states</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="B"><span class="lt">B</span><span class="ct">By an agreement to add a bill of rights, which became the first ten amendments in 1791</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="C"><span class="lt">C</span><span class="ct">By giving them extra seats in the Senate</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="D"><span class="lt">D</span><span class="ct">By promising to end slavery</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q3" id="fq3_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.3"></div>
+</div>
+<div class="item sum" data-item="fq3_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Both Federalists and anti-Federalists wanted to prevent tyranny. Explain how their fears differed, and evaluate whether adding the Bill of Rights fully answered the anti-Federalists&rsquo; concerns.</p>
+<textarea id="fq3_sum" data-sum="fq3_sum" aria-label="Think It Through answer for Focus Question 3"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_sum" id="fq3_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 3 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq4" data-fq="4">
+<span class="fqtag">FOCUS QUESTION 4</span><span class="fqpg">Chapter 6 &middot; pp. 276&ndash;300</span>
+<p class="fq">In what ways did the Federalists&rsquo; vision for the United States differ from that of their Republican opponents during the 1790s?</p>
+<div class="item" data-item="fq4_q1"><p class="qtext"><span class="qn">4.1</span>What was Alexander Hamilton&rsquo;s plan for the Revolutionary War debts?</p>
+<label class="ch"><input type="radio" name="fq4_q1" value="A"><span class="lt">A</span><span class="ct">Refuse to pay them</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="B"><span class="lt">B</span><span class="ct">Let each state pay only its own debts</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="C"><span class="lt">C</span><span class="ct">Print enough paper money to cover them</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="D"><span class="lt">D</span><span class="ct">Have the federal government take over (&ldquo;assume&rdquo;) the states&rsquo; debts and sell bonds, giving investors a stake in the new government</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q1" id="fq4_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.1"></div>
+</div>
+<div class="item" data-item="fq4_q2"><p class="qtext"><span class="qn">4.2</span>Why did Jefferson and Madison oppose Hamilton&rsquo;s national bank?</p>
+<label class="ch"><input type="radio" name="fq4_q2" value="A"><span class="lt">A</span><span class="ct">They wanted the bank to be run by the states only</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="B"><span class="lt">B</span><span class="ct">They argued the Constitution did not give Congress the power to create a bank and that it would benefit a small circle of financiers</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="C"><span class="lt">C</span><span class="ct">They thought the bank should be in Virginia</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="D"><span class="lt">D</span><span class="ct">They believed the bank would hurt manufacturing</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q2" id="fq4_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.2"></div>
+</div>
+<div class="item" data-item="fq4_q3"><p class="qtext"><span class="qn">4.3</span>What were the Alien and Sedition Acts of 1798?</p>
+<label class="ch"><input type="radio" name="fq4_q3" value="A"><span class="lt">A</span><span class="ct">Laws that welcomed French immigrants</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="B"><span class="lt">B</span><span class="ct">Laws that created the Bank of the United States</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="C"><span class="lt">C</span><span class="ct">Federalist laws that limited the freedom of immigrants and made it a crime to publicly criticize the government</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="D"><span class="lt">D</span><span class="ct">Laws that ended the undeclared naval war with France</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q3" id="fq4_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.3"></div>
+</div>
+<div class="item sum" data-item="fq4_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Compare the Federalists&rsquo; and the Republicans&rsquo; visions for the United States in the 1790s. Which vision do you think better fit the country at that time? Include a Counter-Argument.</p>
+<textarea id="fq4_sum" data-sum="fq4_sum" aria-label="Think It Through answer for Focus Question 4"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_sum" id="fq4_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 4 Think It Through answer"></div>
+</div></section>
+<div class="parthead"><div class="k">PART B</div><div class="n">Chapter 7 &middot; Jefferson, Madison, and the War of 1812 &middot; pp. 308&ndash;350</div></div>
+<section class="card" id="fq5" data-fq="5">
+<span class="fqtag">FOCUS QUESTION 5</span><span class="fqpg">Chapter 7 &middot; pp. 308&ndash;327</span>
+<p class="fq">What were the major domestic political developments during Thomas Jefferson&rsquo;s presidency?</p>
+<div class="item" data-item="fq5_q1"><p class="qtext"><span class="qn">5.1</span>What did the Supreme Court establish in <i>Marbury v. Madison</i> (1803)?</p>
+<label class="ch"><input type="radio" name="fq5_q1" value="A"><span class="lt">A</span><span class="ct">Judicial review: the Court&rsquo;s power to decide whether acts of Congress and the president are constitutional</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="B"><span class="lt">B</span><span class="ct">That the president can remove any judge</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="C"><span class="lt">C</span><span class="ct">That states can ignore federal laws</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="D"><span class="lt">D</span><span class="ct">That the Louisiana Purchase was unconstitutional</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q1" id="fq5_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.1"></div>
+</div>
+<div class="item" data-item="fq5_q2"><p class="qtext"><span class="qn">5.2</span>How did Jefferson change federal economic policy?</p>
+<label class="ch"><input type="radio" name="fq5_q2" value="A"><span class="lt">A</span><span class="ct">He abolished the national bank immediately</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="B"><span class="lt">B</span><span class="ct">He raised taxes to build a large navy</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="C"><span class="lt">C</span><span class="ct">He doubled the size of the army</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="D"><span class="lt">D</span><span class="ct">He cut the federal budget and the military, fired tax collectors, and repealed the whiskey tax to pay down the national debt</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q2" id="fq5_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.2"></div>
+</div>
+<div class="item" data-item="fq5_q3"><p class="qtext"><span class="qn">5.3</span>Why did Napol&eacute;on sell the entire Louisiana Territory to the United States in 1803?</p>
+<label class="ch"><input type="radio" name="fq5_q3" value="A"><span class="lt">A</span><span class="ct">Spain forced him to sell</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="B"><span class="lt">B</span><span class="ct">After losing thousands of soldiers in the Haitian Revolution, he decided to cut his losses and use the money for his coming war with Britain</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="C"><span class="lt">C</span><span class="ct">The United States threatened to invade France</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="D"><span class="lt">D</span><span class="ct">Indigenous nations sold their claims to him first</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q3" id="fq5_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.3"></div>
+</div>
+<div class="item sum" data-item="fq5_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Jefferson came into office promising a smaller federal government and strict reading of the Constitution. Did his actions as president match those principles? Use specific evidence.</p>
+<textarea id="fq5_sum" data-sum="fq5_sum" aria-label="Think It Through answer for Focus Question 5"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_sum" id="fq5_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 5 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq6" data-fq="6">
+<span class="fqtag">FOCUS QUESTION 6</span><span class="fqpg">Chapter 7 &middot; pp. 327&ndash;333</span>
+<p class="fq">How did foreign events affect the United States during the Jefferson and Madison administrations?</p>
+<div class="item" data-item="fq6_q1"><p class="qtext"><span class="qn">6.1</span>What was impressment?</p>
+<label class="ch"><input type="radio" name="fq6_q1" value="A"><span class="lt">A</span><span class="ct">Taxing imported British goods</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="B"><span class="lt">B</span><span class="ct">Paying ransom to the Barbary pirates</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="C"><span class="lt">C</span><span class="ct">British warships stopping American ships and forcing sailors they claimed were British into the Royal Navy</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="D"><span class="lt">D</span><span class="ct">Drafting American men into the U.S. Army</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q1" id="fq6_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.1"></div>
+</div>
+<div class="item" data-item="fq6_q2"><p class="qtext"><span class="qn">6.2</span>What was the result of Jefferson&rsquo;s Embargo Act (1807)?</p>
+<label class="ch"><input type="radio" name="fq6_q2" value="A"><span class="lt">A</span><span class="ct">It devastated the U.S. economy, cutting exports from $48 million to $9 million, while Britain and France kept violating American rights</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="B"><span class="lt">B</span><span class="ct">It forced Britain to end impressment</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="C"><span class="lt">C</span><span class="ct">It made New England&rsquo;s ports richer than ever</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="D"><span class="lt">D</span><span class="ct">It led France to declare war on Britain</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q2" id="fq6_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.2"></div>
+</div>
+<div class="item" data-item="fq6_q3"><p class="qtext"><span class="qn">6.3</span>Why did Madison ask Congress to declare war on Great Britain in 1812?</p>
+<label class="ch"><input type="radio" name="fq6_q3" value="A"><span class="lt">A</span><span class="ct">Britain had invaded New Orleans</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="B"><span class="lt">B</span><span class="ct">France demanded that the United States fight Britain</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="C"><span class="lt">C</span><span class="ct">Britain refused to sell its Canadian colonies</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="D"><span class="lt">D</span><span class="ct">Britain kept seizing American ships and impressing sailors and supported Indigenous attacks on the western frontier</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q3" id="fq6_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.3"></div>
+</div>
+<div class="item sum" data-item="fq6_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Jefferson and Madison tried &ldquo;peaceable coercion&rdquo; before going to war. Why did that policy fail, and was war in 1812 the right choice? Include a Counter-Argument.</p>
+<textarea id="fq6_sum" data-sum="fq6_sum" aria-label="Think It Through answer for Focus Question 6"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_sum" id="fq6_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 6 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq7" data-fq="7">
+<span class="fqtag">FOCUS QUESTION 7</span><span class="fqpg">Chapter 7 &middot; pp. 345&ndash;350</span>
+<p class="fq">What were the most significant outcomes of the War of 1812, and why were they important?</p>
+<div class="item" data-item="fq7_q1"><p class="qtext"><span class="qn">7.1</span>What did the Treaty of Ghent (1814) do?</p>
+<label class="ch"><input type="radio" name="fq7_q1" value="A"><span class="lt">A</span><span class="ct">It gave Canada to the United States</span></label>
+<label class="ch"><input type="radio" name="fq7_q1" value="B"><span class="lt">B</span><span class="ct">It returned prisoners and restored the prewar boundaries, and Britain pledged to stop supporting Indigenous attacks around the Great Lakes</span></label>
+<label class="ch"><input type="radio" name="fq7_q1" value="C"><span class="lt">C</span><span class="ct">It forced the United States to pay for the burning of Washington</span></label>
+<label class="ch"><input type="radio" name="fq7_q1" value="D"><span class="lt">D</span><span class="ct">It ended slavery in the United States</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_q1" id="fq7_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 7.1"></div>
+</div>
+<div class="item" data-item="fq7_q2"><p class="qtext"><span class="qn">7.2</span>How did the Hartford Convention (1814&ndash;1815) affect the Federalist Party?</p>
+<label class="ch"><input type="radio" name="fq7_q2" value="A"><span class="lt">A</span><span class="ct">It made the Federalists the majority party</span></label>
+<label class="ch"><input type="radio" name="fq7_q2" value="B"><span class="lt">B</span><span class="ct">It led to a Federalist president in 1816</span></label>
+<label class="ch"><input type="radio" name="fq7_q2" value="C"><span class="lt">C</span><span class="ct">New England Federalists proposed amendments and threatened secession just as the nation celebrated victory, and the party never recovered from the charge of disloyalty</span></label>
+<label class="ch"><input type="radio" name="fq7_q2" value="D"><span class="lt">D</span><span class="ct">It united Federalists and Republicans</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_q2" id="fq7_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 7.2"></div>
+</div>
+<div class="item" data-item="fq7_q3"><p class="qtext"><span class="qn">7.3</span>What effect did the war have on Indigenous nations east of the Mississippi?</p>
+<label class="ch"><input type="radio" name="fq7_q3" value="A"><span class="lt">A</span><span class="ct">It was devastating: after Tecumseh&rsquo;s death, resistance weakened, the British abandoned their allies, and settlers poured onto their lands</span></label>
+<label class="ch"><input type="radio" name="fq7_q3" value="B"><span class="lt">B</span><span class="ct">It gave them back the lands lost in the Revolution</span></label>
+<label class="ch"><input type="radio" name="fq7_q3" value="C"><span class="lt">C</span><span class="ct">It created an independent Indigenous state in Ohio</span></label>
+<label class="ch"><input type="radio" name="fq7_q3" value="D"><span class="lt">D</span><span class="ct">It had almost no effect on them</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_q3" id="fq7_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 7.3"></div>
+</div>
+<div class="item sum" data-item="fq7_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">The War of 1812 ended with no clear military victor. Why, then, did many Americans see it as a &ldquo;second war of independence&rdquo;? Explain two of its most important outcomes and who paid the highest price.</p>
+<textarea id="fq7_sum" data-sum="fq7_sum" aria-label="Think It Through answer for Focus Question 7"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_sum" id="fq7_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 7 Think It Through answer"></div>
+</div></section>
+<div class="finish" id="actions">
+  <div class="status" id="status"></div>
+  <div class="btns">
+    <button class="btn" id="saveBtn">Save Progress</button>
+    <button class="btn" id="loadBtn">Load Progress</button>
+    <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    <button class="btn primary" id="finishBtn" disabled>Finished &mdash; Download File to Submit</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <button class="link" id="reset">Clear all my answers</button>
+</div>
+<footer><span>UNIT 1 &middot; COLONIES REVOLUTION AND REPUBLIC | HIST C1001</span><span>DANIEL GARZA, M.A.</span></footer>
+</div>
+<script>
+(function(){
+  var PACKET='RC_3_Constitution_and_the_Contested_Early_Republic', STORE='c1001_rc03_student', TOTAL=28;
+  var $=function(i){return document.getElementById(i)};
+  var items=[].slice.call(document.querySelectorAll('[data-item]'));
+  var first=$('f_first'), last=$('f_last'), period=$('f_period'), dateF=$('f_date');
+  var data={};
+  function load(){try{data=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){data={}}}
+  function persist(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+  function msg(t,err){var m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}
+  function clean(n){return n.trim().replace(/\s+/g,'_').replace(/[^A-Za-z0-9_À-ɏ-]/g,'')}
+  function choice(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.value:''}
+  function choiceText(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.parentNode.querySelector('.ct').textContent:''}
+  function pageOk(v){return /\d/.test(v)}
+  function itemDone(el){
+    var id=el.getAttribute('data-item'), pg=$(id+'_pg').value.trim();
+    if(id.slice(-4)==='_sum'){var t=$(id).value.trim();return t.split(/\s+/).filter(Boolean).length>=20&&pageOk(pg)}
+    return !!choice(id)&&pageOk(pg);
+  }
+  function state(){
+    var done=items.filter(itemDone).length;
+    var named=!!(first.value.trim()&&last.value.trim()&&period.value.trim());
+    return {done:done,named:named,all:done===TOTAL&&named};
+  }
+  function refresh(){
+    var s=state();
+    $('pct').textContent=s.done+' of '+TOTAL+' complete';
+    $('fill').style.width=(100*s.done/TOTAL)+'%';
+    [].forEach.call(document.querySelectorAll('[data-j]'),function(a){
+      var n=a.getAttribute('data-j');var its=[].slice.call(document.querySelectorAll('#fq'+n+' [data-item]'));
+      a.classList.toggle('ok',its.every(itemDone));});
+    var miss=[];
+    if(!s.named)miss.push('first name, last name, and period');
+    if(s.done<TOTAL){
+      var left=items.filter(function(e){return !itemDone(e)}).map(function(e){return e.querySelector('.qn')?e.querySelector('.qn').textContent:('Think It Through '+e.getAttribute('data-item').charAt(2))});
+      miss.push((TOTAL-s.done)+' unfinished ('+left.slice(0,6).join(', ')+(left.length>6?', …':'')+')');
+    }
+    $('status').textContent=s.all?'Everything is complete. You can submit now.':'Still needed: '+miss.join('; ')+'. Each question needs an answer and a page number, and each Think It Through needs a full answer (2\u20134 sentences).';
+    $('finishBtn').disabled=!s.all;
+  }
+  function paint(){[].forEach.call(document.querySelectorAll('.ch'),function(l){l.classList.toggle('sel',l.querySelector('input').checked)})}
+  function collect(){
+    var a={};
+    items.forEach(function(el){var id=el.getAttribute('data-item');
+      if(id.slice(-4)==='_sum')a[id]={text:$(id).value,page:$(id+'_pg').value.trim()};
+      else a[id]={choice:choice(id),text:choiceText(id),page:$(id+'_pg').value.trim()};});
+    return a;
+  }
+  function snapshot(){
+    return {packet:PACKET,course:'HIST C1001',version:1,saved:new Date().toISOString(),
+      student:{first:first.value.trim(),last:last.value.trim(),period:period.value.trim(),date:dateF.value.trim()},
+      answers:collect()};
+  }
+  function sync(){
+    data={f_first:first.value,f_last:last.value,f_period:period.value,f_date:dateF.value,answers:collect()};
+    persist();paint();refresh();
+  }
+  function apply(o){
+    var st=o.student||{};first.value=st.first||'';last.value=st.last||'';period.value=st.period||'';dateF.value=(o.completed?st.date:'')||'';
+    var a=o.answers||{};
+    items.forEach(function(el){var id=el.getAttribute('data-item'),v=a[id]||{};
+      $(id+'_pg').value=v.page||'';
+      if(id.slice(-4)==='_sum')$(id).value=v.text||'';
+      else [].forEach.call(document.querySelectorAll('input[name="'+id+'"]'),function(r){r.checked=(r.value===v.choice)});});
+    sync();
+  }
+  function download(name,obj){
+    var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  }
+  function who(){return (clean(last.value)||'Last')+'_'+(clean(first.value)||'First')}
+  load();
+  if(data.answers)apply({student:{first:data.f_first,last:data.f_last,period:data.f_period},answers:data.answers});
+  document.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('bad');sync()});
+  document.addEventListener('change',sync);
+  $('saveBtn').addEventListener('click',function(){
+    if(!first.value.trim()||!last.value.trim()||!period.value.trim()){
+      [first,last,period].forEach(function(f){if(!f.value.trim())f.classList.add('bad')});
+      msg('Type your first name, last name, and period at the top before saving.',true);first.scrollIntoView({block:'center'});return}
+    download(who()+'-'+PACKET+'-PROGRESS.json',snapshot());
+    msg('Progress saved. Keep that file and use Load Progress later to continue. Do not upload it to Canvas until you are finished.');
+  });
+  $('loadBtn').addEventListener('click',function(){$('loadFile').click()});
+  $('loadFile').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;var r=new FileReader();
+    r.onload=function(){try{var o=JSON.parse(r.result);if(!o||o.packet!==PACKET||typeof o.answers!=='object')throw 0;apply(o);msg('Progress loaded. Pick up where you left off.')}
+      catch(err){msg('That file is not a saved progress file for this reading check. Choose the .json file you saved from this assignment.',true)}e.target.value=''};
+    r.onerror=function(){msg('Could not read that file. Try again.',true)};r.readAsText(f);
+  });
+  $('finishBtn').addEventListener('click',function(){
+    if(!state().all){refresh();return}
+    var now=new Date();dateF.value=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});sync();
+    var o=snapshot();o.completed=true;o.submitted=now.toISOString();
+    download(who()+'-'+PACKET+'.json',o);
+    msg('Finished! Your file "'+who()+'-'+PACKET+'.json" downloaded. Upload that file to Canvas.');
+  });
+  $('reset').addEventListener('click',function(){
+    if(!confirm('Clear everything you typed and chose? This cannot be undone.'))return;
+    [].forEach.call(document.querySelectorAll('input[type=text],textarea'),function(t){t.value=''});
+    [].forEach.call(document.querySelectorAll('input[type=radio]'),function(r){r.checked=false});
+    sync();
+  });
+  paint();refresh();
+})();
+</script>
+</body>
+</html>

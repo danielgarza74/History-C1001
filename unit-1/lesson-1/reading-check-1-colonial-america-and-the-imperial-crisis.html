@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Check 1 &middot; Colonial America and the Imperial Crisis</title>
+<style>
+:root{--bg:#0B2239;--ink:#F5F1E6;--rose:#B58A3C;--teal:#1E4661;--hl:#E2C981;--hl-ink:#E2C981;
+  --glass:rgba(255,255,255,.075);--glass2:rgba(255,255,255,.12);--edge:rgba(234,246,244,.22);--box:#F6FBFA;--boxink:#3A1F26;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;--sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(42vmax 42vmax at 8% 4%,rgba(181,138,60,.55),transparent 70%),
+ radial-gradient(40vmax 40vmax at 98% 26%,rgba(30,70,97,.45),transparent 70%),
+ radial-gradient(46vmax 40vmax at 70% 104%,rgba(181,138,60,.40),transparent 70%),
+ radial-gradient(30vmax 30vmax at 12% 90%,rgba(30,70,97,.30),transparent 70%)}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px 60px}
+.hero{padding:28px 0 0}
+.band{position:relative;overflow:hidden;border-radius:16px;padding:32px 34px 28px;background:linear-gradient(110deg,rgba(0,0,0,.22),rgba(30,70,97,.35));border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 40px -16px rgba(0,0,0,.5)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--hl-ink)}
+h1{font:700 clamp(32px,5vw,46px)/1.08 var(--serif);margin:.2em 0 .2em;color:#fff}
+.sub{margin:0;font-size:17px;font-weight:500;color:var(--ink)}
+.num{position:absolute;right:20px;bottom:-34px;font:700 190px/1 var(--serif);color:#fff;opacity:.12;pointer-events:none;user-select:none}
+.meta{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0 0;padding:16px 18px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;backdrop-filter:blur(14px)}
+.meta label{flex:1 1 170px;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--hl-ink)}
+input[type=text]{display:block;width:100%;margin-top:5px;padding:9px 11px;border:1px solid rgba(255,255,255,.4);border-radius:8px;background:var(--box);color:var(--boxink);font:inherit;font-size:16px}
+.meta input[readonly]{background:rgba(255,255,255,.55);cursor:not-allowed}
+input:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(226,201,129,.7)}
+input.bad{border-color:#FFB4A9;box-shadow:0 0 0 3px rgba(255,140,120,.55)}
+.howto{margin:18px 0 6px;padding:14px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;font-size:16px}
+.howto p{margin:.3em 0}
+.howto b{color:#fff}
+.bar{position:sticky;top:0;z-index:5;margin:14px -14px 0;padding:10px 14px;background:rgba(8,26,44,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--edge);border-radius:0 0 14px 14px}
+.bar .row{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.track{flex:1;height:8px;border-radius:6px;background:rgba(255,255,255,.18);overflow:hidden}
+.fill{height:100%;width:0;background:var(--hl);transition:width .3s}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jump a{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--edge);background:var(--glass)}
+.jump a.ok{background:var(--teal);border-color:var(--hl)}
+.parthead{margin:34px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--edge)}
+.parthead .k{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink)}
+.parthead .n{font-size:15px;margin-top:2px}
+.card{margin:18px 0;padding:22px 24px;background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 40px -18px rgba(0,0,0,.45);scroll-margin-top:110px}
+.fqtag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;color:#fff;background:var(--teal);padding:5px 10px 4px;border-radius:999px}
+.fqpg{font-size:13px;color:var(--hl-ink);margin-left:8px;font-weight:600}
+.fq{font:600 21px/1.35 var(--serif);color:#fff;margin:10px 0 6px}
+.item{margin:16px 0 0;padding:14px 16px;background:rgba(0,0,0,.14);border:1px solid rgba(234,246,244,.14);border-radius:12px}
+.qtext{font-weight:600;margin:0 0 8px}
+.qtext .qn{color:var(--hl-ink);margin-right:6px}
+.ch{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;margin:4px 0;border-radius:9px;border:1px solid transparent;cursor:pointer}
+.ch:hover{background:rgba(255,255,255,.07)}
+.ch input{position:absolute;opacity:0;pointer-events:none}
+.ch .lt{flex:0 0 26px;height:26px;border-radius:50%;border:1.5px solid var(--hl);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--hl-ink)}
+.ch.sel{background:rgba(30,70,97,.55);border-color:var(--hl)}
+.ch.sel .lt{background:var(--hl);color:#0B2239;border-color:var(--hl)}
+.ch:focus-within{box-shadow:0 0 0 3px rgba(226,201,129,.7)}
+.pg{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--hl-ink)}
+.pg input{width:120px;display:inline-block;margin:0;padding:6px 9px;font-size:15px}
+.sum .starter{font:italic 18px/1.5 var(--serif);color:#fff;margin:0 0 8px}
+.sumlab{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink);margin-bottom:4px}
+textarea{width:100%;min-height:84px;padding:10px 12px;border:1px solid rgba(255,255,255,.4);border-radius:10px;background:var(--box);color:var(--boxink);font:inherit;font-size:16.5px;line-height:1.5;resize:vertical}
+.key{margin-top:10px;padding:8px 12px;border-left:4px solid var(--hl);border-radius:6px;background:rgba(226,201,129,.16);font-size:15px}
+.key b{color:#fff}
+.ch.right{background:rgba(30,70,97,.7);border-color:var(--hl)}
+.ch.right .lt{background:var(--hl);color:#0B2239}
+.finish{text-align:center;margin:28px 0 0;padding:22px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:16px}
+.status{font-size:15px;font-weight:600;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{border:1px solid var(--hl);background:rgba(255,255,255,.08);color:var(--ink);padding:7px 14px;border-radius:8px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.16)}
+.btn.primary{background:var(--teal);color:#fff}
+.btn.primary:disabled{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:rgba(234,246,244,.6);cursor:not-allowed}
+.btn:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.msg{display:none;margin:12px auto 0;padding:10px 14px;border-radius:8px;background:rgba(30,70,97,.55);border:1px solid var(--hl);font-weight:600;max-width:620px}
+.msg.err{background:rgba(160,40,40,.45);border-color:#FFB4A9}
+.link{background:none;border:0;color:var(--hl-ink);text-decoration:underline;cursor:pointer;font:inherit;font-size:13.5px;margin-top:14px}
+footer{margin-top:34px;padding-top:10px;border-top:1px solid var(--edge);font-size:12px;letter-spacing:.05em;color:var(--hl-ink);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+table.sc{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+table.sc th,table.sc td{border-bottom:1px solid var(--edge);padding:7px 8px;text-align:left;vertical-align:top}
+table.sc th{color:var(--hl-ink);font-size:12px;letter-spacing:.1em}
+table.sc td.x{color:#FFC9BF}
+details.sx summary{cursor:pointer;color:var(--hl-ink)}
+details.sx div{margin:6px 0;color:var(--ink)}
+@media (max-width:620px){.band{padding:24px 20px}.num{font-size:130px;bottom:-22px}.card{padding:16px}.fq{font-size:19px}}
+@media print{body{background:#fff;color:#000}body::before{display:none}.bar,.finish,.btn{display:none!important}
+ .card,.band,.meta,.howto,.item{background:none!important;border-color:#999!important;color:#000;box-shadow:none;backdrop-filter:none}
+ h1,.fq,.sum .starter,.eyebrow,.sub,.qtext .qn,.pg,.sumlab{color:#000!important}.ch .lt{color:#000;border-color:#000}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="band"><div class="eyebrow">1603&ndash;1776</div>
+  <h1>Reading Check 1</h1>
+  <p class="sub">Colonial America and the Imperial Crisis</p><div class="num">1</div></div>
+  <div class="meta">
+    <label>FIRST NAME *<input id="f_first" type="text" autocomplete="given-name"></label>
+    <label>LAST NAME *<input id="f_last" type="text" autocomplete="family-name"></label>
+    <label>PERIOD *<input id="f_period" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 3"></label>
+    <label>DATE (fills in when you finish)<input id="f_date" type="text" readonly tabindex="-1" placeholder="Automatic"></label>
+  </div>
+</header>
+<div class="howto"><p><b>How to do this reading check.</b> It covers the eight Focus Questions for Lesson 1. It should take about 40 minutes once you have done the reading.</p>
+<p>&bull; For each question, choose the best answer, then type the <b>textbook page</b> where you found it.</p>
+<p>&bull; For each <b>Think It Through</b>, answer in 2&ndash;4 sentences in your own words, using specific evidence from the chapter, and type the page your evidence comes from.</p>
+<p>&bull; Click <b>Save Progress</b> at the bottom if you need to stop. When everything is filled in, click <b>Finished</b> and upload the file it gives you to Canvas.</p></div>
+<div class="bar"><div class="row"><span id="pct">0 of 32 complete</span><div class="track"><div class="fill" id="fill"></div></div><button class="btn" onclick="window.print()">Print</button></div><div class="jump"><a href="#fq1" data-j="1">FQ 1</a><a href="#fq2" data-j="2">FQ 2</a><a href="#fq3" data-j="3">FQ 3</a><a href="#fq4" data-j="4">FQ 4</a><a href="#fq5" data-j="5">FQ 5</a><a href="#fq6" data-j="6">FQ 6</a><a href="#fq7" data-j="7">FQ 7</a><a href="#fq8" data-j="8">FQ 8</a></div></div>
+<div class="parthead"><div class="k">PART A</div><div class="n">Chapters 2&ndash;3 &middot; Founding the Colonies, Colonial Society, Slavery, and Religion &middot; pp. 65&ndash;149</div></div>
+<section class="card" id="fq1" data-fq="1">
+<span class="fqtag">FOCUS QUESTION 1</span><span class="fqpg">Chapter 2 &middot; pp. 65&ndash;98</span>
+<p class="fq">What were the characteristics of the English colonies in the Chesapeake region, the Carolinas, the middle colonies&mdash;Pennsylvania, New York, New Jersey, and Delaware&mdash;and New England prior to 1700?</p>
+<div class="item" data-item="fq1_q1"><p class="qtext"><span class="qn">1.1</span>What finally made the Jamestown colony profitable?</p>
+<label class="ch"><input type="radio" name="fq1_q1" value="A"><span class="lt">A</span><span class="ct">Gold and silver mines near Chesapeake Bay</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="B"><span class="lt">B</span><span class="ct">Growing tobacco for export to England, which created demand for more land and more laborers</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="C"><span class="lt">C</span><span class="ct">Fishing for cod off the Virginia coast</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="D"><span class="lt">D</span><span class="ct">Trading guns to the Powhatan Confederacy</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q1" id="fq1_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.1"></div>
+</div>
+<div class="item" data-item="fq1_q2"><p class="qtext"><span class="qn">1.2</span>What was the Mayflower Compact (1620)?</p>
+<label class="ch"><input type="radio" name="fq1_q2" value="A"><span class="lt">A</span><span class="ct">A royal charter that gave Plymouth to the Virginia Company</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="B"><span class="lt">B</span><span class="ct">A peace treaty between the Pilgrims and the Wampanoag</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="C"><span class="lt">C</span><span class="ct">A law requiring every colonist to attend church</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="D"><span class="lt">D</span><span class="ct">An agreement by the Pilgrim men to form &ldquo;a civil body politic&rdquo; and govern themselves under &ldquo;just and civil laws&rdquo;</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q2" id="fq1_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.2"></div>
+</div>
+<div class="item" data-item="fq1_q3"><p class="qtext"><span class="qn">1.3</span>How did William Penn&rsquo;s Pennsylvania differ from the Puritans&rsquo; Massachusetts Bay?</p>
+<label class="ch"><input type="radio" name="fq1_q3" value="A"><span class="lt">A</span><span class="ct">Penn welcomed people of all faiths and nations as a &ldquo;holy experiment,&rdquo; while Puritan leaders punished people with other religious views</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="B"><span class="lt">B</span><span class="ct">Pennsylvania banned all religion, while Massachusetts allowed any faith</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="C"><span class="lt">C</span><span class="ct">Pennsylvania was settled mainly by single men looking for gold</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="D"><span class="lt">D</span><span class="ct">Penn took Indigenous land by force, while the Puritans bought it</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q3" id="fq1_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.3"></div>
+</div>
+<div class="item sum" data-item="fq1_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Choose two of the four regions (Chesapeake, New England, the Carolinas, the middle colonies). Compare how they developed before 1700 and explain what caused the biggest differences between them.</p>
+<textarea id="fq1_sum" data-sum="fq1_sum" aria-label="Think It Through answer for Focus Question 1"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_sum" id="fq1_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 1 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq2" data-fq="2">
+<span class="fqtag">FOCUS QUESTION 2</span><span class="fqpg">Chapter 2 &middot; pp. 66&ndash;107</span>
+<p class="fq">In what ways did English colonists and Native Americans respond to each other&rsquo;s presence?</p>
+<div class="item" data-item="fq2_q1"><p class="qtext"><span class="qn">2.1</span>What was Bacon&rsquo;s Rebellion (1676)?</p>
+<label class="ch"><input type="radio" name="fq2_q1" value="A"><span class="lt">A</span><span class="ct">A Powhatan attack that killed one-fourth of Virginia&rsquo;s settlers</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="B"><span class="lt">B</span><span class="ct">A revolt by Puritans against the king</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="C"><span class="lt">C</span><span class="ct">Landless freed servants and small farmers led by Nathaniel Bacon attacked Indigenous people, then turned on Governor Berkeley and the planter elite and burned Jamestown</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="D"><span class="lt">D</span><span class="ct">A slave revolt that headed toward Spanish Florida</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q1" id="fq2_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.1"></div>
+</div>
+<div class="item" data-item="fq2_q2"><p class="qtext"><span class="qn">2.2</span>What were the results of King Philip&rsquo;s War (1675&ndash;1678)?</p>
+<label class="ch"><input type="radio" name="fq2_q2" value="A"><span class="lt">A</span><span class="ct">It killed more people in proportion to the population than any American war since, cut New England&rsquo;s Indigenous population in half, and many captives were sold into slavery</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="B"><span class="lt">B</span><span class="ct">The Wampanoag drove the English out of New England</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="C"><span class="lt">C</span><span class="ct">It ended with a treaty that protected all Indigenous lands</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="D"><span class="lt">D</span><span class="ct">Few people died because the fighting lasted only a week</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q2" id="fq2_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.2"></div>
+</div>
+<div class="item" data-item="fq2_q3"><p class="qtext"><span class="qn">2.3</span>How did the Iroquois League deal with the European powers?</p>
+<label class="ch"><input type="radio" name="fq2_q3" value="A"><span class="lt">A</span><span class="ct">It joined the English in every war against France</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="B"><span class="lt">B</span><span class="ct">It was quickly destroyed by English settlers</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="C"><span class="lt">C</span><span class="ct">It converted to Christianity and moved to praying towns</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="D"><span class="lt">D</span><span class="ct">Its strong alliance forced Dutch and English traders to work with it, and after 1701 it stayed out of the English&ndash;French wars and played the two powers against each other</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q3" id="fq2_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.3"></div>
+</div>
+<div class="item sum" data-item="fq2_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">English colonists and Native Americans responded to each other through trade, alliance, conversion, and war. Why did their relations so often end in violence? Use specific evidence from at least two colonies.</p>
+<textarea id="fq2_sum" data-sum="fq2_sum" aria-label="Think It Through answer for Focus Question 2"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_sum" id="fq2_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 2 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq3" data-fq="3">
+<span class="fqtag">FOCUS QUESTION 3</span><span class="fqpg">Chapter 3 &middot; pp. 119&ndash;133</span>
+<p class="fq">What were the differences and similarities among the societies and economies of the southern, New England, and middle colonies? What was the role of indentured servants, enslaved Indigenous people, and enslaved Africans?</p>
+<div class="item" data-item="fq3_q1"><p class="qtext"><span class="qn">3.1</span>What was an indentured servant?</p>
+<label class="ch"><input type="radio" name="fq3_q1" value="A"><span class="lt">A</span><span class="ct">An enslaved African who could buy freedom after ten years</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="B"><span class="lt">B</span><span class="ct">A person who agreed to work for a set number of years, usually three to seven, in exchange for passage to America, and then received &ldquo;freedom dues&rdquo;</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="C"><span class="lt">C</span><span class="ct">A minister paid by colonial taxes</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="D"><span class="lt">D</span><span class="ct">A soldier who guarded the colonial frontier</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q1" id="fq3_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.1"></div>
+</div>
+<div class="item" data-item="fq3_q2"><p class="qtext"><span class="qn">3.2</span>What was the triangular trade?</p>
+<label class="ch"><input type="radio" name="fq3_q2" value="A"><span class="lt">A</span><span class="ct">Trade among the three largest colonial cities</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="B"><span class="lt">B</span><span class="ct">A system in which England, France, and Spain shared colonies</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="C"><span class="lt">C</span><span class="ct">New England merchants shipped rum to Africa in exchange for enslaved people, sold the captives in the Caribbean, and brought molasses home to make more rum</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="D"><span class="lt">D</span><span class="ct">Trade in furs among the Dutch, the Iroquois, and the French</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q2" id="fq3_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.2"></div>
+</div>
+<div class="item" data-item="fq3_q3"><p class="qtext"><span class="qn">3.3</span>How did the middle colonies differ from New England and the South?</p>
+<label class="ch"><input type="radio" name="fq3_q3" value="A"><span class="lt">A</span><span class="ct">They were the most ethnically and religiously diverse region, with Germans, Scots-Irish, Dutch, and many other groups</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="B"><span class="lt">B</span><span class="ct">They relied entirely on rice plantations</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="C"><span class="lt">C</span><span class="ct">They were controlled by a single Puritan church</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="D"><span class="lt">D</span><span class="ct">They had no trade with other colonies</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q3" id="fq3_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.3"></div>
+</div>
+<div class="item sum" data-item="fq3_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">How did unfree labor (indentured servants, enslaved Indigenous people, and enslaved Africans) shape the economies of the southern, New England, and middle colonies in different ways? Use specific evidence.</p>
+<textarea id="fq3_sum" data-sum="fq3_sum" aria-label="Think It Through answer for Focus Question 3"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_sum" id="fq3_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 3 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq4" data-fq="4">
+<span class="fqtag">FOCUS QUESTION 4</span><span class="fqpg">Chapter 3 &middot; pp. 129&ndash;140</span>
+<p class="fq">How did race-based chattel slavery develop during the seventeenth century, and in what ways did it impact the social and economic development of colonial America?</p>
+<div class="item" data-item="fq4_q1"><p class="qtext"><span class="qn">4.1</span>What did the John Punch case (1640) show?</p>
+<label class="ch"><input type="radio" name="fq4_q1" value="A"><span class="lt">A</span><span class="ct">That African servants were freed after seven years</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="B"><span class="lt">B</span><span class="ct">That colonial courts punished all runaways the same way</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="C"><span class="lt">C</span><span class="ct">That Virginia had already banned slavery</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="D"><span class="lt">D</span><span class="ct">When three runaway servants were caught, the two Europeans got a few extra years, but Punch, an African, was sentenced to serve for life</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q1" id="fq4_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.1"></div>
+</div>
+<div class="item" data-item="fq4_q2"><p class="qtext"><span class="qn">4.2</span>Why did colonists come to prefer enslaved Africans over indentured servants after 1700?</p>
+<label class="ch"><input type="radio" name="fq4_q2" value="A"><span class="lt">A</span><span class="ct">Enslaved Africans were paid higher wages</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="B"><span class="lt">B</span><span class="ct">Enslaved people were treated as property with no civil rights and were enslaved for life, and slave-trading companies made them cheaper</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="C"><span class="lt">C</span><span class="ct">Indentured servitude was banned by Parliament</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="D"><span class="lt">D</span><span class="ct">Enslaved Africans could vote for colonial assemblies</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q2" id="fq4_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.2"></div>
+</div>
+<div class="item" data-item="fq4_q3"><p class="qtext"><span class="qn">4.3</span>What was the Stono Rebellion (1739)?</p>
+<label class="ch"><input type="radio" name="fq4_q3" value="A"><span class="lt">A</span><span class="ct">A protest by indentured servants in Virginia</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="B"><span class="lt">B</span><span class="ct">A Pequot attack on Connecticut settlers</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="C"><span class="lt">C</span><span class="ct">The largest slave uprising of the colonial period, in which enslaved people in South Carolina seized weapons and fled toward Spanish Florida; it led to harsher slave codes</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="D"><span class="lt">D</span><span class="ct">A revolt in New York City that burned the governor&rsquo;s house</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q3" id="fq4_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.3"></div>
+</div>
+<div class="item sum" data-item="fq4_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">How did slavery change during the 1600s from a labor arrangement into a permanent, race-based system, and what effects did that change have on colonial society?</p>
+<textarea id="fq4_sum" data-sum="fq4_sum" aria-label="Think It Through answer for Focus Question 4"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_sum" id="fq4_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 4 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq5" data-fq="5">
+<span class="fqtag">FOCUS QUESTION 5</span><span class="fqpg">Chapter 3 &middot; pp. 140&ndash;149</span>
+<p class="fq">How did the Enlightenment and Great Awakening shape American religious thought during the colonial period?</p>
+<div class="item" data-item="fq5_q1"><p class="qtext"><span class="qn">5.1</span>What did Deists such as Benjamin Franklin and Thomas Jefferson believe?</p>
+<label class="ch"><input type="radio" name="fq5_q1" value="A"><span class="lt">A</span><span class="ct">God created the universe and its natural laws but no longer acted directly in the world, so people should improve society through reason</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="B"><span class="lt">B</span><span class="ct">God spoke directly to individuals through visions</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="C"><span class="lt">C</span><span class="ct">Only ministers could understand the Bible</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="D"><span class="lt">D</span><span class="ct">Science was the work of the devil</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q1" id="fq5_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.1"></div>
+</div>
+<div class="item" data-item="fq5_q2"><p class="qtext"><span class="qn">5.2</span>What was the Great Awakening?</p>
+<label class="ch"><input type="radio" name="fq5_q2" value="A"><span class="lt">A</span><span class="ct">A scientific movement led by Isaac Newton</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="B"><span class="lt">B</span><span class="ct">A law creating established churches in every colony</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="C"><span class="lt">C</span><span class="ct">A wave of emotional religious revivals in the 1730s and 1740s, led by preachers like Jonathan Edwards and George Whitefield, who urged Christians to be &ldquo;reborn&rdquo;</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="D"><span class="lt">D</span><span class="ct">A movement to end slavery in New England</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q2" id="fq5_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.2"></div>
+</div>
+<div class="item" data-item="fq5_q3"><p class="qtext"><span class="qn">5.3</span>How did the Great Awakening affect the established churches?</p>
+<label class="ch"><input type="radio" name="fq5_q3" value="A"><span class="lt">A</span><span class="ct">It made established churches stronger than ever</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="B"><span class="lt">B</span><span class="ct">It weakened the authority of established churches and their ministers, encouraged believers to use their own judgment, and spread new denominations like Baptists and Methodists</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="C"><span class="lt">C</span><span class="ct">It ended religious life in the colonies</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="D"><span class="lt">D</span><span class="ct">It brought all colonists into the Church of England</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q3" id="fq5_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.3"></div>
+</div>
+<div class="item sum" data-item="fq5_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">The Enlightenment stressed reason, and the Great Awakening stressed emotion. Explain how these opposite movements still pushed colonists toward similar ideas about authority and individual freedom.</p>
+<textarea id="fq5_sum" data-sum="fq5_sum" aria-label="Think It Through answer for Focus Question 5"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_sum" id="fq5_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 5 Think It Through answer"></div>
+</div></section>
+<div class="parthead"><div class="k">PART B</div><div class="n">Chapter 4 &middot; War, Empire, and Independence &middot; pp. 162&ndash;201</div></div>
+<section class="card" id="fq6" data-fq="6">
+<span class="fqtag">FOCUS QUESTION 6</span><span class="fqpg">Chapter 4 &middot; pp. 162&ndash;171</span>
+<p class="fq">How did the French and Indian War change relations among the European powers in North America?</p>
+<div class="item" data-item="fq6_q1"><p class="qtext"><span class="qn">6.1</span>What started the French and Indian War?</p>
+<label class="ch"><input type="radio" name="fq6_q1" value="A"><span class="lt">A</span><span class="ct">A dispute over fishing rights near Newfoundland</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="B"><span class="lt">B</span><span class="ct">France&rsquo;s attack on Boston</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="C"><span class="lt">C</span><span class="ct">Spain&rsquo;s invasion of Georgia</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="D"><span class="lt">D</span><span class="ct">British and French competition for the Ohio Valley, including a 1754 clash involving young George Washington</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q1" id="fq6_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.1"></div>
+</div>
+<div class="item" data-item="fq6_q2"><p class="qtext"><span class="qn">6.2</span>What was the Albany Plan of Union (1754)?</p>
+<label class="ch"><input type="radio" name="fq6_q2" value="A"><span class="lt">A</span><span class="ct">Benjamin Franklin&rsquo;s plan for the colonies to unite under a grand council and a president appointed by the king; it was rejected</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="B"><span class="lt">B</span><span class="ct">A treaty that ended the French and Indian War</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="C"><span class="lt">C</span><span class="ct">A plan to move all Indigenous people west of the Mississippi</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="D"><span class="lt">D</span><span class="ct">The first U.S. Constitution</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q2" id="fq6_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.2"></div>
+</div>
+<div class="item" data-item="fq6_q3"><p class="qtext"><span class="qn">6.3</span>What did the Treaty of Paris (1763) do?</p>
+<label class="ch"><input type="radio" name="fq6_q3" value="A"><span class="lt">A</span><span class="ct">It gave France control of the Ohio Valley</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="B"><span class="lt">B</span><span class="ct">It made the colonies independent</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="C"><span class="lt">C</span><span class="ct">It gave Britain France&rsquo;s lands east of the Mississippi, including Canada, plus Florida; Spain got Louisiana; and France was left with no territory on the continent</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="D"><span class="lt">D</span><span class="ct">It divided North America equally between Britain and France</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q3" id="fq6_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.3"></div>
+</div>
+<div class="item sum" data-item="fq6_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">How did the French and Indian War change the balance of power in North America, and why did Britain&rsquo;s victory create new problems with both Native Americans and the colonists?</p>
+<textarea id="fq6_sum" data-sum="fq6_sum" aria-label="Think It Through answer for Focus Question 6"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_sum" id="fq6_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 6 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq7" data-fq="7">
+<span class="fqtag">FOCUS QUESTION 7</span><span class="fqpg">Chapter 4 &middot; pp. 170&ndash;179</span>
+<p class="fq">How did the British tighten their control over the colonies after the French and Indian War, and how did the colonies respond?</p>
+<div class="item" data-item="fq7_q1"><p class="qtext"><span class="qn">7.1</span>Why did Prime Minister Grenville push new laws like the Sugar Act (1764)?</p>
+<label class="ch"><input type="radio" name="fq7_q1" value="A"><span class="lt">A</span><span class="ct">To punish the colonies for the Boston Tea Party</span></label>
+<label class="ch"><input type="radio" name="fq7_q1" value="B"><span class="lt">B</span><span class="ct">To raise money from the colonies to help pay war debts and the cost of British troops in America</span></label>
+<label class="ch"><input type="radio" name="fq7_q1" value="C"><span class="lt">C</span><span class="ct">To help colonial rum makers compete with France</span></label>
+<label class="ch"><input type="radio" name="fq7_q1" value="D"><span class="lt">D</span><span class="ct">To prepare for a war against Spain</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_q1" id="fq7_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 7.1"></div>
+</div>
+<div class="item" data-item="fq7_q2"><p class="qtext"><span class="qn">7.2</span>What did the Stamp Act (1765) require?</p>
+<label class="ch"><input type="radio" name="fq7_q2" value="A"><span class="lt">A</span><span class="ct">Colonists had to house British soldiers</span></label>
+<label class="ch"><input type="radio" name="fq7_q2" value="B"><span class="lt">B</span><span class="ct">Colonists could not settle west of the Appalachians</span></label>
+<label class="ch"><input type="radio" name="fq7_q2" value="C"><span class="lt">C</span><span class="ct">Colonists had to buy all their tea from the East India Company</span></label>
+<label class="ch"><input type="radio" name="fq7_q2" value="D"><span class="lt">D</span><span class="ct">Colonists had to buy paper with a government revenue stamp for newspapers, deeds, licenses, and even playing cards&mdash;Parliament&rsquo;s first direct tax on goods and services in the colonies</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_q2" id="fq7_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 7.2"></div>
+</div>
+<div class="item" data-item="fq7_q3"><p class="qtext"><span class="qn">7.3</span>How did colonists respond to the Stamp Act?</p>
+<label class="ch"><input type="radio" name="fq7_q3" value="A"><span class="lt">A</span><span class="ct">Through Sons of Liberty protests, boycotts that cut British imports by 40 percent, and the Stamp Act Congress; Parliament repealed the act in 1766</span></label>
+<label class="ch"><input type="radio" name="fq7_q3" value="B"><span class="lt">B</span><span class="ct">They paid the tax without complaint</span></label>
+<label class="ch"><input type="radio" name="fq7_q3" value="C"><span class="lt">C</span><span class="ct">They declared independence immediately</span></label>
+<label class="ch"><input type="radio" name="fq7_q3" value="D"><span class="lt">D</span><span class="ct">They asked France to send troops</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_q3" id="fq7_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 7.3"></div>
+</div>
+<div class="item sum" data-item="fq7_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">British leaders believed they were only asking the colonists to pay their fair share. Why did the colonists see the new laws as a threat to their rights rather than just higher taxes? Include a Counter-Argument.</p>
+<textarea id="fq7_sum" data-sum="fq7_sum" aria-label="Think It Through answer for Focus Question 7"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq7_sum" id="fq7_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 7 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq8" data-fq="8">
+<span class="fqtag">FOCUS QUESTION 8</span><span class="fqpg">Chapter 4 &middot; pp. 180&ndash;201</span>
+<p class="fq">What were the underlying factors in the events of the 1770s that led the colonists to declare their independence from Britain?</p>
+<div class="item" data-item="fq8_q1"><p class="qtext"><span class="qn">8.1</span>What were the Coercive (&ldquo;Intolerable&rdquo;) Acts of 1774?</p>
+<label class="ch"><input type="radio" name="fq8_q1" value="A"><span class="lt">A</span><span class="ct">Laws repealing the Townshend duties</span></label>
+<label class="ch"><input type="radio" name="fq8_q1" value="B"><span class="lt">B</span><span class="ct">Laws that gave the colonies seats in Parliament</span></label>
+<label class="ch"><input type="radio" name="fq8_q1" value="C"><span class="lt">C</span><span class="ct">Laws that punished Massachusetts for the Boston Tea Party by closing Boston Harbor, requiring quartering, ending its elected council, and banning town meetings</span></label>
+<label class="ch"><input type="radio" name="fq8_q1" value="D"><span class="lt">D</span><span class="ct">Laws that ended the slave trade</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq8_q1" id="fq8_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 8.1"></div>
+</div>
+<div class="item" data-item="fq8_q2"><p class="qtext"><span class="qn">8.2</span>What did Thomas Paine argue in <i>Common Sense</i> (1776)?</p>
+<label class="ch"><input type="radio" name="fq8_q2" value="A"><span class="lt">A</span><span class="ct">That colonists should apologize to Parliament</span></label>
+<label class="ch"><input type="radio" name="fq8_q2" value="B"><span class="lt">B</span><span class="ct">That King George III was to blame and Americans should abandon monarchy and declare independence</span></label>
+<label class="ch"><input type="radio" name="fq8_q2" value="C"><span class="lt">C</span><span class="ct">That the colonies should join France</span></label>
+<label class="ch"><input type="radio" name="fq8_q2" value="D"><span class="lt">D</span><span class="ct">That only Parliament, not the king, was at fault</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq8_q2" id="fq8_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 8.2"></div>
+</div>
+<div class="item" data-item="fq8_q3"><p class="qtext"><span class="qn">8.3</span>What contradiction did the Declaration of Independence reveal?</p>
+<label class="ch"><input type="radio" name="fq8_q3" value="A"><span class="lt">A</span><span class="ct">It was signed by only one colony</span></label>
+<label class="ch"><input type="radio" name="fq8_q3" value="B"><span class="lt">B</span><span class="ct">It gave women the right to vote but not men</span></label>
+<label class="ch"><input type="radio" name="fq8_q3" value="C"><span class="lt">C</span><span class="ct">It praised the king while declaring war on him</span></label>
+<label class="ch"><input type="radio" name="fq8_q3" value="D"><span class="lt">D</span><span class="ct">It declared that &ldquo;all men are created equal&rdquo; while slavery continued, and Congress cut Jefferson&rsquo;s passage blaming the king for slavery</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq8_q3" id="fq8_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 8.3"></div>
+</div>
+<div class="item sum" data-item="fq8_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Historians point to many causes of the Revolution: taxes, British troops, limits on western land, radical leaders like Sam Adams, and Britain&rsquo;s harsh response to protest. Which factor did the most to move colonists from protest to independence between 1770 and 1776? Defend your choice with specific evidence.</p>
+<textarea id="fq8_sum" data-sum="fq8_sum" aria-label="Think It Through answer for Focus Question 8"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq8_sum" id="fq8_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 8 Think It Through answer"></div>
+</div></section>
+<div class="finish" id="actions">
+  <div class="status" id="status"></div>
+  <div class="btns">
+    <button class="btn" id="saveBtn">Save Progress</button>
+    <button class="btn" id="loadBtn">Load Progress</button>
+    <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    <button class="btn primary" id="finishBtn" disabled>Finished &mdash; Download File to Submit</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <button class="link" id="reset">Clear all my answers</button>
+</div>
+<footer><span>UNIT 1 &middot; COLONIES REVOLUTION AND REPUBLIC | HIST C1001</span><span>DANIEL GARZA, M.A.</span></footer>
+</div>
+<script>
+(function(){
+  var PACKET='RC_1_Colonial_America_and_the_Imperial_Crisis', STORE='c1001_rc01_student', TOTAL=32;
+  var $=function(i){return document.getElementById(i)};
+  var items=[].slice.call(document.querySelectorAll('[data-item]'));
+  var first=$('f_first'), last=$('f_last'), period=$('f_period'), dateF=$('f_date');
+  var data={};
+  function load(){try{data=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){data={}}}
+  function persist(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+  function msg(t,err){var m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}
+  function clean(n){return n.trim().replace(/\s+/g,'_').replace(/[^A-Za-z0-9_À-ɏ-]/g,'')}
+  function choice(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.value:''}
+  function choiceText(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.parentNode.querySelector('.ct').textContent:''}
+  function pageOk(v){return /\d/.test(v)}
+  function itemDone(el){
+    var id=el.getAttribute('data-item'), pg=$(id+'_pg').value.trim();
+    if(id.slice(-4)==='_sum'){var t=$(id).value.trim();return t.split(/\s+/).filter(Boolean).length>=20&&pageOk(pg)}
+    return !!choice(id)&&pageOk(pg);
+  }
+  function state(){
+    var done=items.filter(itemDone).length;
+    var named=!!(first.value.trim()&&last.value.trim()&&period.value.trim());
+    return {done:done,named:named,all:done===TOTAL&&named};
+  }
+  function refresh(){
+    var s=state();
+    $('pct').textContent=s.done+' of '+TOTAL+' complete';
+    $('fill').style.width=(100*s.done/TOTAL)+'%';
+    [].forEach.call(document.querySelectorAll('[data-j]'),function(a){
+      var n=a.getAttribute('data-j');var its=[].slice.call(document.querySelectorAll('#fq'+n+' [data-item]'));
+      a.classList.toggle('ok',its.every(itemDone));});
+    var miss=[];
+    if(!s.named)miss.push('first name, last name, and period');
+    if(s.done<TOTAL){
+      var left=items.filter(function(e){return !itemDone(e)}).map(function(e){return e.querySelector('.qn')?e.querySelector('.qn').textContent:('Think It Through '+e.getAttribute('data-item').charAt(2))});
+      miss.push((TOTAL-s.done)+' unfinished ('+left.slice(0,6).join(', ')+(left.length>6?', …':'')+')');
+    }
+    $('status').textContent=s.all?'Everything is complete. You can submit now.':'Still needed: '+miss.join('; ')+'. Each question needs an answer and a page number, and each Think It Through needs a full answer (2\u20134 sentences).';
+    $('finishBtn').disabled=!s.all;
+  }
+  function paint(){[].forEach.call(document.querySelectorAll('.ch'),function(l){l.classList.toggle('sel',l.querySelector('input').checked)})}
+  function collect(){
+    var a={};
+    items.forEach(function(el){var id=el.getAttribute('data-item');
+      if(id.slice(-4)==='_sum')a[id]={text:$(id).value,page:$(id+'_pg').value.trim()};
+      else a[id]={choice:choice(id),text:choiceText(id),page:$(id+'_pg').value.trim()};});
+    return a;
+  }
+  function snapshot(){
+    return {packet:PACKET,course:'HIST C1001',version:1,saved:new Date().toISOString(),
+      student:{first:first.value.trim(),last:last.value.trim(),period:period.value.trim(),date:dateF.value.trim()},
+      answers:collect()};
+  }
+  function sync(){
+    data={f_first:first.value,f_last:last.value,f_period:period.value,f_date:dateF.value,answers:collect()};
+    persist();paint();refresh();
+  }
+  function apply(o){
+    var st=o.student||{};first.value=st.first||'';last.value=st.last||'';period.value=st.period||'';dateF.value=(o.completed?st.date:'')||'';
+    var a=o.answers||{};
+    items.forEach(function(el){var id=el.getAttribute('data-item'),v=a[id]||{};
+      $(id+'_pg').value=v.page||'';
+      if(id.slice(-4)==='_sum')$(id).value=v.text||'';
+      else [].forEach.call(document.querySelectorAll('input[name="'+id+'"]'),function(r){r.checked=(r.value===v.choice)});});
+    sync();
+  }
+  function download(name,obj){
+    var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  }
+  function who(){return (clean(last.value)||'Last')+'_'+(clean(first.value)||'First')}
+  load();
+  if(data.answers)apply({student:{first:data.f_first,last:data.f_last,period:data.f_period},answers:data.answers});
+  document.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('bad');sync()});
+  document.addEventListener('change',sync);
+  $('saveBtn').addEventListener('click',function(){
+    if(!first.value.trim()||!last.value.trim()||!period.value.trim()){
+      [first,last,period].forEach(function(f){if(!f.value.trim())f.classList.add('bad')});
+      msg('Type your first name, last name, and period at the top before saving.',true);first.scrollIntoView({block:'center'});return}
+    download(who()+'-'+PACKET+'-PROGRESS.json',snapshot());
+    msg('Progress saved. Keep that file and use Load Progress later to continue. Do not upload it to Canvas until you are finished.');
+  });
+  $('loadBtn').addEventListener('click',function(){$('loadFile').click()});
+  $('loadFile').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;var r=new FileReader();
+    r.onload=function(){try{var o=JSON.parse(r.result);if(!o||o.packet!==PACKET||typeof o.answers!=='object')throw 0;apply(o);msg('Progress loaded. Pick up where you left off.')}
+      catch(err){msg('That file is not a saved progress file for this reading check. Choose the .json file you saved from this assignment.',true)}e.target.value=''};
+    r.onerror=function(){msg('Could not read that file. Try again.',true)};r.readAsText(f);
+  });
+  $('finishBtn').addEventListener('click',function(){
+    if(!state().all){refresh();return}
+    var now=new Date();dateF.value=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});sync();
+    var o=snapshot();o.completed=true;o.submitted=now.toISOString();
+    download(who()+'-'+PACKET+'.json',o);
+    msg('Finished! Your file "'+who()+'-'+PACKET+'.json" downloaded. Upload that file to Canvas.');
+  });
+  $('reset').addEventListener('click',function(){
+    if(!confirm('Clear everything you typed and chose? This cannot be undone.'))return;
+    [].forEach.call(document.querySelectorAll('input[type=text],textarea'),function(t){t.value=''});
+    [].forEach.call(document.querySelectorAll('input[type=radio]'),function(r){r.checked=false});
+    sync();
+  });
+  paint();refresh();
+})();
+</script>
+</body>
+</html>

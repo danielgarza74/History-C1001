@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Check 4 &middot; The Market Revolution and Sectional Change</title>
+<style>
+:root{--bg:#7A2E1F;--ink:#FBF2E7;--rose:#D9A15C;--teal:#A8412B;--hl:#EAC896;--hl-ink:#EAC896;
+  --glass:rgba(255,255,255,.075);--glass2:rgba(255,255,255,.12);--edge:rgba(234,246,244,.22);--box:#F6FBFA;--boxink:#3A1F26;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;--sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(42vmax 42vmax at 8% 4%,rgba(217,161,92,.55),transparent 70%),
+ radial-gradient(40vmax 40vmax at 98% 26%,rgba(168,65,43,.45),transparent 70%),
+ radial-gradient(46vmax 40vmax at 70% 104%,rgba(217,161,92,.40),transparent 70%),
+ radial-gradient(30vmax 30vmax at 12% 90%,rgba(168,65,43,.30),transparent 70%)}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px 60px}
+.hero{padding:28px 0 0}
+.band{position:relative;overflow:hidden;border-radius:16px;padding:32px 34px 28px;background:linear-gradient(110deg,rgba(0,0,0,.22),rgba(168,65,43,.35));border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 40px -16px rgba(0,0,0,.5)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--hl-ink)}
+h1{font:700 clamp(32px,5vw,46px)/1.08 var(--serif);margin:.2em 0 .2em;color:#fff}
+.sub{margin:0;font-size:17px;font-weight:500;color:var(--ink)}
+.num{position:absolute;right:20px;bottom:-34px;font:700 190px/1 var(--serif);color:#fff;opacity:.12;pointer-events:none;user-select:none}
+.meta{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0 0;padding:16px 18px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;backdrop-filter:blur(14px)}
+.meta label{flex:1 1 170px;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--hl-ink)}
+input[type=text]{display:block;width:100%;margin-top:5px;padding:9px 11px;border:1px solid rgba(255,255,255,.4);border-radius:8px;background:var(--box);color:var(--boxink);font:inherit;font-size:16px}
+.meta input[readonly]{background:rgba(255,255,255,.55);cursor:not-allowed}
+input:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(234,200,150,.7)}
+input.bad{border-color:#FFB4A9;box-shadow:0 0 0 3px rgba(255,140,120,.55)}
+.howto{margin:18px 0 6px;padding:14px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:12px;font-size:16px}
+.howto p{margin:.3em 0}
+.howto b{color:#fff}
+.bar{position:sticky;top:0;z-index:5;margin:14px -14px 0;padding:10px 14px;background:rgba(87,33,22,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--edge);border-radius:0 0 14px 14px}
+.bar .row{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.track{flex:1;height:8px;border-radius:6px;background:rgba(255,255,255,.18);overflow:hidden}
+.fill{height:100%;width:0;background:var(--hl);transition:width .3s}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jump a{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--edge);background:var(--glass)}
+.jump a.ok{background:var(--teal);border-color:var(--hl)}
+.parthead{margin:34px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--edge)}
+.parthead .k{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink)}
+.parthead .n{font-size:15px;margin-top:2px}
+.card{margin:18px 0;padding:22px 24px;background:var(--glass);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 18px 40px -18px rgba(0,0,0,.45);scroll-margin-top:110px}
+.fqtag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;color:#fff;background:var(--teal);padding:5px 10px 4px;border-radius:999px}
+.fqpg{font-size:13px;color:var(--hl-ink);margin-left:8px;font-weight:600}
+.fq{font:600 21px/1.35 var(--serif);color:#fff;margin:10px 0 6px}
+.item{margin:16px 0 0;padding:14px 16px;background:rgba(0,0,0,.14);border:1px solid rgba(234,246,244,.14);border-radius:12px}
+.qtext{font-weight:600;margin:0 0 8px}
+.qtext .qn{color:var(--hl-ink);margin-right:6px}
+.ch{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;margin:4px 0;border-radius:9px;border:1px solid transparent;cursor:pointer}
+.ch:hover{background:rgba(255,255,255,.07)}
+.ch input{position:absolute;opacity:0;pointer-events:none}
+.ch .lt{flex:0 0 26px;height:26px;border-radius:50%;border:1.5px solid var(--hl);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--hl-ink)}
+.ch.sel{background:rgba(168,65,43,.55);border-color:var(--hl)}
+.ch.sel .lt{background:var(--hl);color:#7A2E1F;border-color:var(--hl)}
+.ch:focus-within{box-shadow:0 0 0 3px rgba(234,200,150,.7)}
+.pg{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--hl-ink)}
+.pg input{width:120px;display:inline-block;margin:0;padding:6px 9px;font-size:15px}
+.sum .starter{font:italic 18px/1.5 var(--serif);color:#fff;margin:0 0 8px}
+.sumlab{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--hl-ink);margin-bottom:4px}
+textarea{width:100%;min-height:84px;padding:10px 12px;border:1px solid rgba(255,255,255,.4);border-radius:10px;background:var(--box);color:var(--boxink);font:inherit;font-size:16.5px;line-height:1.5;resize:vertical}
+.key{margin-top:10px;padding:8px 12px;border-left:4px solid var(--hl);border-radius:6px;background:rgba(234,200,150,.16);font-size:15px}
+.key b{color:#fff}
+.ch.right{background:rgba(168,65,43,.7);border-color:var(--hl)}
+.ch.right .lt{background:var(--hl);color:#7A2E1F}
+.finish{text-align:center;margin:28px 0 0;padding:22px 20px;background:var(--glass);border:1px solid var(--edge);border-radius:16px}
+.status{font-size:15px;font-weight:600;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{border:1px solid var(--hl);background:rgba(255,255,255,.08);color:var(--ink);padding:7px 14px;border-radius:8px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.16)}
+.btn.primary{background:var(--teal);color:#fff}
+.btn.primary:disabled{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:rgba(234,246,244,.6);cursor:not-allowed}
+.btn:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.msg{display:none;margin:12px auto 0;padding:10px 14px;border-radius:8px;background:rgba(168,65,43,.55);border:1px solid var(--hl);font-weight:600;max-width:620px}
+.msg.err{background:rgba(160,40,40,.45);border-color:#FFB4A9}
+.link{background:none;border:0;color:var(--hl-ink);text-decoration:underline;cursor:pointer;font:inherit;font-size:13.5px;margin-top:14px}
+footer{margin-top:34px;padding-top:10px;border-top:1px solid var(--edge);font-size:12px;letter-spacing:.05em;color:var(--hl-ink);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+table.sc{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+table.sc th,table.sc td{border-bottom:1px solid var(--edge);padding:7px 8px;text-align:left;vertical-align:top}
+table.sc th{color:var(--hl-ink);font-size:12px;letter-spacing:.1em}
+table.sc td.x{color:#FFC9BF}
+details.sx summary{cursor:pointer;color:var(--hl-ink)}
+details.sx div{margin:6px 0;color:var(--ink)}
+@media (max-width:620px){.band{padding:24px 20px}.num{font-size:130px;bottom:-22px}.card{padding:16px}.fq{font-size:19px}}
+@media print{body{background:#fff;color:#000}body::before{display:none}.bar,.finish,.btn{display:none!important}
+ .card,.band,.meta,.howto,.item{background:none!important;border-color:#999!important;color:#000;box-shadow:none;backdrop-filter:none}
+ h1,.fq,.sum .starter,.eyebrow,.sub,.qtext .qn,.pg,.sumlab{color:#000!important}.ch .lt{color:#000;border-color:#000}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="band"><div class="eyebrow">1793&ndash;1854</div>
+  <h1>Reading Check 4</h1>
+  <p class="sub">The Market Revolution and Sectional Change</p><div class="num">4</div></div>
+  <div class="meta">
+    <label>FIRST NAME *<input id="f_first" type="text" autocomplete="given-name"></label>
+    <label>LAST NAME *<input id="f_last" type="text" autocomplete="family-name"></label>
+    <label>PERIOD *<input id="f_period" type="text" inputmode="numeric" maxlength="12" placeholder="e.g. 3"></label>
+    <label>DATE (fills in when you finish)<input id="f_date" type="text" readonly tabindex="-1" placeholder="Automatic"></label>
+  </div>
+</header>
+<div class="howto"><p><b>How to do this reading check.</b> It covers the six Focus Questions for Lesson 4. It should take about 30 minutes once you have done the reading.</p>
+<p>&bull; For each question, choose the best answer, then type the <b>textbook page</b> where you found it.</p>
+<p>&bull; For each <b>Think It Through</b>, answer in 2&ndash;4 sentences in your own words, using specific evidence from the chapter, and type the page your evidence comes from.</p>
+<p>&bull; Click <b>Save Progress</b> at the bottom if you need to stop. When everything is filled in, click <b>Finished</b> and upload the file it gives you to Canvas.</p></div>
+<div class="bar"><div class="row"><span id="pct">0 of 24 complete</span><div class="track"><div class="fill" id="fill"></div></div><button class="btn" onclick="window.print()">Print</button></div><div class="jump"><a href="#fq1" data-j="1">FQ 1</a><a href="#fq2" data-j="2">FQ 2</a><a href="#fq3" data-j="3">FQ 3</a><a href="#fq4" data-j="4">FQ 4</a><a href="#fq5" data-j="5">FQ 5</a><a href="#fq6" data-j="6">FQ 6</a></div></div>
+<div class="parthead"><div class="k">PART A</div><div class="n">Chapter 8 &middot; The Market Revolution &middot; pp. 358&ndash;391</div></div>
+<section class="card" id="fq1" data-fq="1">
+<span class="fqtag">FOCUS QUESTION 1</span><span class="fqpg">Chapter 8 &middot; pp. 358&ndash;367</span>
+<p class="fq">How did changes in transportation and communications alter the economic landscape during the first half of the nineteenth century?</p>
+<div class="item" data-item="fq1_q1"><p class="qtext"><span class="qn">1.1</span>What was the economic impact of the Erie Canal (1825)?</p>
+<label class="ch"><input type="radio" name="fq1_q1" value="A"><span class="lt">A</span><span class="ct">It connected the Mississippi River to the Gulf of Mexico</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="B"><span class="lt">B</span><span class="ct">It linked the Great Lakes and the Midwest to the Hudson River and New York City, cutting the cost of moving a ton of freight from $100 to $5</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="C"><span class="lt">C</span><span class="ct">It ended the need for roads in New York</span></label>
+<label class="ch"><input type="radio" name="fq1_q1" value="D"><span class="lt">D</span><span class="ct">It was a financial failure that never paid off its costs</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q1" id="fq1_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.1"></div>
+</div>
+<div class="item" data-item="fq1_q2"><p class="qtext"><span class="qn">1.2</span>Why did railroads quickly surpass canals and roads?</p>
+<label class="ch"><input type="radio" name="fq1_q2" value="A"><span class="lt">A</span><span class="ct">They were cheaper to build than any other form of transportation</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="B"><span class="lt">B</span><span class="ct">The federal government banned canal building</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="C"><span class="lt">C</span><span class="ct">They could only carry passengers, not freight</span></label>
+<label class="ch"><input type="radio" name="fq1_q2" value="D"><span class="lt">D</span><span class="ct">Trains carried more people and freight faster and more cheaply, and they ran year-round when canals froze and roads turned to mud</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q2" id="fq1_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.2"></div>
+</div>
+<div class="item" data-item="fq1_q3"><p class="qtext"><span class="qn">1.3</span>Why was the telegraph such an important advance?</p>
+<label class="ch"><input type="radio" name="fq1_q3" value="A"><span class="lt">A</span><span class="ct">After Morse&rsquo;s first message in 1844, telegraph lines spread so fast that by 1861 they spanned the continent and put the Pony Express out of business</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="B"><span class="lt">B</span><span class="ct">It let people send packages across the country overnight</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="C"><span class="lt">C</span><span class="ct">It replaced the need for newspapers</span></label>
+<label class="ch"><input type="radio" name="fq1_q3" value="D"><span class="lt">D</span><span class="ct">It was used only by the army during the War of 1812</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_q3" id="fq1_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 1.3"></div>
+</div>
+<div class="item sum" data-item="fq1_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">How did the transportation and communication revolutions change the American economy between 1800 and 1860? Explain who benefited and who paid a price.</p>
+<textarea id="fq1_sum" data-sum="fq1_sum" aria-label="Think It Through answer for Focus Question 1"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq1_sum" id="fq1_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 1 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq2" data-fq="2">
+<span class="fqtag">FOCUS QUESTION 2</span><span class="fqpg">Chapter 8 &middot; pp. 367&ndash;382</span>
+<p class="fq">How did industrial development impact the way people worked and lived?</p>
+<div class="item" data-item="fq2_q1"><p class="qtext"><span class="qn">2.1</span>What was the effect of Eli Whitney&rsquo;s cotton gin (1793)?</p>
+<label class="ch"><input type="radio" name="fq2_q1" value="A"><span class="lt">A</span><span class="ct">It ended the need for enslaved labor in the South</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="B"><span class="lt">B</span><span class="ct">It was used mainly to make wool cloth in New England</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="C"><span class="lt">C</span><span class="ct">It made growing cotton hugely profitable and spread plantation slavery across the South, as the enslaved population grew from about 700,000 to nearly 4 million</span></label>
+<label class="ch"><input type="radio" name="fq2_q1" value="D"><span class="lt">D</span><span class="ct">It made Whitney one of the richest men in America</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q1" id="fq2_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.1"></div>
+</div>
+<div class="item" data-item="fq2_q2"><p class="qtext"><span class="qn">2.2</span>What was the Lowell system?</p>
+<label class="ch"><input type="radio" name="fq2_q2" value="A"><span class="lt">A</span><span class="ct">Textile mills that hired young women from farm families, housed them in supervised boardinghouses, and promised moral discipline and education</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="B"><span class="lt">B</span><span class="ct">A plan to build railroads across Massachusetts</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="C"><span class="lt">C</span><span class="ct">A union of skilled shoemakers</span></label>
+<label class="ch"><input type="radio" name="fq2_q2" value="D"><span class="lt">D</span><span class="ct">A system of slave labor in northern factories</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q2" id="fq2_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.2"></div>
+</div>
+<div class="item" data-item="fq2_q3"><p class="qtext"><span class="qn">2.3</span>What happened as the Lowell mills became more profitable?</p>
+<label class="ch"><input type="radio" name="fq2_q3" value="A"><span class="lt">A</span><span class="ct">Owners raised wages and shortened the workday</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="B"><span class="lt">B</span><span class="ct">The mills closed and moved to the South</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="C"><span class="lt">C</span><span class="ct">Women workers were given the right to vote</span></label>
+<label class="ch"><input type="radio" name="fq2_q3" value="D"><span class="lt">D</span><span class="ct">Owners cut wages and sped up work; women went on strike in 1834 and 1836, and owners increasingly hired Irish immigrants</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_q3" id="fq2_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 2.3"></div>
+</div>
+<div class="item sum" data-item="fq2_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">How did industrialization change the way Americans worked and lived? Use evidence about at least two different groups (for example, mill women, enslaved people, immigrants, or middle-class families).</p>
+<textarea id="fq2_sum" data-sum="fq2_sum" aria-label="Think It Through answer for Focus Question 2"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq2_sum" id="fq2_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 2 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq3" data-fq="3">
+<span class="fqtag">FOCUS QUESTION 3</span><span class="fqpg">Chapter 8 &middot; pp. 386&ndash;391</span>
+<p class="fq">How did the expanding capitalist &ldquo;market economy&rdquo; impact the lives of workers, professionals, and women?</p>
+<div class="item" data-item="fq3_q1"><p class="qtext"><span class="qn">3.1</span>What did the Massachusetts court decide in <i>Commonwealth v. Hunt</i> (1842)?</p>
+<label class="ch"><input type="radio" name="fq3_q1" value="A"><span class="lt">A</span><span class="ct">That all labor unions were illegal conspiracies</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="B"><span class="lt">B</span><span class="ct">That forming a trade union was not illegal in itself and that union workers could strike</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="C"><span class="lt">C</span><span class="ct">That women could not join unions</span></label>
+<label class="ch"><input type="radio" name="fq3_q1" value="D"><span class="lt">D</span><span class="ct">That factories must close on Sundays</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q1" id="fq3_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.1"></div>
+</div>
+<div class="item" data-item="fq3_q2"><p class="qtext"><span class="qn">3.2</span>What was the National Trades&rsquo; Union (1834)?</p>
+<label class="ch"><input type="radio" name="fq3_q2" value="A"><span class="lt">A</span><span class="ct">A government agency that set wages</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="B"><span class="lt">B</span><span class="ct">A political party for factory owners</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="C"><span class="lt">C</span><span class="ct">An effort to join citywide trade unions into a stronger national association</span></label>
+<label class="ch"><input type="radio" name="fq3_q2" value="D"><span class="lt">D</span><span class="ct">A union only for teachers</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q2" id="fq3_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.2"></div>
+</div>
+<div class="item" data-item="fq3_q3"><p class="qtext"><span class="qn">3.3</span>Which professions were considered acceptable for women in the early 1800s?</p>
+<label class="ch"><input type="radio" name="fq3_q3" value="A"><span class="lt">A</span><span class="ct">Mainly nursing (including midwifery) and teaching, though a few, like Elizabeth Blackwell, broke into male-dominated fields such as medicine</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="B"><span class="lt">B</span><span class="ct">Law and engineering</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="C"><span class="lt">C</span><span class="ct">Banking and railroad management</span></label>
+<label class="ch"><input type="radio" name="fq3_q3" value="D"><span class="lt">D</span><span class="ct">None; women were banned from all paid work</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_q3" id="fq3_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 3.3"></div>
+</div>
+<div class="item sum" data-item="fq3_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">The book says the market economy spread the idea that everyone should have an &ldquo;equal opportunity&rdquo; to get ahead. How true was that promise for workers, for professionals, and for women?</p>
+<textarea id="fq3_sum" data-sum="fq3_sum" aria-label="Think It Through answer for Focus Question 3"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq3_sum" id="fq3_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 3 Think It Through answer"></div>
+</div></section>
+<div class="parthead"><div class="k">PART B</div><div class="n">Chapter 9 &middot; Nationalism and Sectionalism &middot; pp. 396&ndash;411</div></div>
+<section class="card" id="fq4" data-fq="4">
+<span class="fqtag">FOCUS QUESTION 4</span><span class="fqpg">Chapter 9 &middot; pp. 396&ndash;400</span>
+<p class="fq">How did the new spirit of nationalism that emerged after the War of 1812 affect economic policies and judicial decisions?</p>
+<div class="item" data-item="fq4_q1"><p class="qtext"><span class="qn">4.1</span>Why did President Madison support creating the Second Bank of the United States in 1816?</p>
+<label class="ch"><input type="radio" name="fq4_q1" value="A"><span class="lt">A</span><span class="ct">To pay for a new war with Britain</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="B"><span class="lt">B</span><span class="ct">To replace all state governments</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="C"><span class="lt">C</span><span class="ct">To fund Henry Clay&rsquo;s presidential campaign</span></label>
+<label class="ch"><input type="radio" name="fq4_q1" value="D"><span class="lt">D</span><span class="ct">After the first bank&rsquo;s charter expired, state banks had flooded the country with paper money of uncertain value, and a national bank could support a stable currency</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q1" id="fq4_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.1"></div>
+</div>
+<div class="item" data-item="fq4_q2"><p class="qtext"><span class="qn">4.2</span>What did the Supreme Court decide in <i>McCulloch v. Maryland</i> (1819)?</p>
+<label class="ch"><input type="radio" name="fq4_q2" value="A"><span class="lt">A</span><span class="ct">That the national bank was unconstitutional</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="B"><span class="lt">B</span><span class="ct">That Congress had the implied power to charter a national bank and that states could not tax it, because &ldquo;the power to tax involves the power to destroy&rdquo;</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="C"><span class="lt">C</span><span class="ct">That states could create their own national banks</span></label>
+<label class="ch"><input type="radio" name="fq4_q2" value="D"><span class="lt">D</span><span class="ct">That only Maryland could regulate banks</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q2" id="fq4_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.2"></div>
+</div>
+<div class="item" data-item="fq4_q3"><p class="qtext"><span class="qn">4.3</span>What did the Supreme Court establish in <i>Gibbons v. Ogden</i> (1824)?</p>
+<label class="ch"><input type="radio" name="fq4_q3" value="A"><span class="lt">A</span><span class="ct">That states could grant steamboat monopolies</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="B"><span class="lt">B</span><span class="ct">That colleges could not be chartered by states</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="C"><span class="lt">C</span><span class="ct">That the federal government is supreme in regulating interstate commerce</span></label>
+<label class="ch"><input type="radio" name="fq4_q3" value="D"><span class="lt">D</span><span class="ct">That tariffs were unconstitutional</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_q3" id="fq4_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 4.3"></div>
+</div>
+<div class="item sum" data-item="fq4_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">After the War of 1812, one observer said that &ldquo;the Republicans have out-Federalized Federalism.&rdquo; Explain how economic and judicial nationalism strengthened the federal government, and why critics like Jefferson objected.</p>
+<textarea id="fq4_sum" data-sum="fq4_sum" aria-label="Think It Through answer for Focus Question 4"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq4_sum" id="fq4_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 4 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq5" data-fq="5">
+<span class="fqtag">FOCUS QUESTION 5</span><span class="fqpg">Chapter 9 &middot; pp. 400&ndash;405</span>
+<p class="fq">How did Henry Clay&rsquo;s American System fuel the rise of sectional conflict?</p>
+<div class="item" data-item="fq5_q1"><p class="qtext"><span class="qn">5.1</span>What was Henry Clay&rsquo;s American System?</p>
+<label class="ch"><input type="radio" name="fq5_q1" value="A"><span class="lt">A</span><span class="ct">A plan combining high protective tariffs, federally funded internal improvements, and a strong national bank to tie the regions together</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="B"><span class="lt">B</span><span class="ct">A plan to end slavery gradually</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="C"><span class="lt">C</span><span class="ct">A treaty with Britain over the Great Lakes</span></label>
+<label class="ch"><input type="radio" name="fq5_q1" value="D"><span class="lt">D</span><span class="ct">A system of public schools</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q1" id="fq5_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.1"></div>
+</div>
+<div class="item" data-item="fq5_q2"><p class="qtext"><span class="qn">5.2</span>Why did many southerners and westerners object to the American System?</p>
+<label class="ch"><input type="radio" name="fq5_q2" value="A"><span class="lt">A</span><span class="ct">They wanted higher tariffs than Clay proposed</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="B"><span class="lt">B</span><span class="ct">They wanted the capital moved west</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="C"><span class="lt">C</span><span class="ct">They opposed all westward migration</span></label>
+<label class="ch"><input type="radio" name="fq5_q2" value="D"><span class="lt">D</span><span class="ct">Tariffs raised prices for farmers and helped northern manufacturers, and they feared the national bank would become a powerful &ldquo;monster&rdquo;</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q2" id="fq5_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.2"></div>
+</div>
+<div class="item" data-item="fq5_q3"><p class="qtext"><span class="qn">5.3</span>What did the Missouri Compromise (1820) do?</p>
+<label class="ch"><input type="radio" name="fq5_q3" value="A"><span class="lt">A</span><span class="ct">It banned slavery everywhere west of the Mississippi</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="B"><span class="lt">B</span><span class="ct">It admitted Missouri as a slave state and Maine as a free state and banned slavery in the rest of the Louisiana Purchase north of 36&deg;30&prime;</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="C"><span class="lt">C</span><span class="ct">It admitted Missouri as a free state</span></label>
+<label class="ch"><input type="radio" name="fq5_q3" value="D"><span class="lt">D</span><span class="ct">It ended the slave trade within the United States</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_q3" id="fq5_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 5.3"></div>
+</div>
+<div class="item sum" data-item="fq5_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">Clay hoped his American System would bind the nation together. Why did economic debates in this period instead deepen sectional divisions? Connect the economic debates to the crisis over Missouri.</p>
+<textarea id="fq5_sum" data-sum="fq5_sum" aria-label="Think It Through answer for Focus Question 5"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq5_sum" id="fq5_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 5 Think It Through answer"></div>
+</div></section>
+<section class="card" id="fq6" data-fq="6">
+<span class="fqtag">FOCUS QUESTION 6</span><span class="fqpg">Chapter 9 &middot; pp. 405&ndash;411</span>
+<p class="fq">How were the federal government&rsquo;s diplomatic accomplishments during James Monroe&rsquo;s presidency reflected in the policies expressed in the Monroe Doctrine?</p>
+<div class="item" data-item="fq6_q1"><p class="qtext"><span class="qn">6.1</span>What did the Convention of 1818 with Britain do?</p>
+<label class="ch"><input type="radio" name="fq6_q1" value="A"><span class="lt">A</span><span class="ct">It ended the War of 1812</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="B"><span class="lt">B</span><span class="ct">It gave Canada to the United States</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="C"><span class="lt">C</span><span class="ct">It set the northern boundary of the Louisiana Purchase at the 49th parallel to the Rockies and allowed joint U.S.&ndash;British occupation of Oregon</span></label>
+<label class="ch"><input type="radio" name="fq6_q1" value="D"><span class="lt">D</span><span class="ct">It banned British ships from American ports</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q1" id="fq6_q1_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.1"></div>
+</div>
+<div class="item" data-item="fq6_q2"><p class="qtext"><span class="qn">6.2</span>How did the United States gain Florida?</p>
+<label class="ch"><input type="radio" name="fq6_q2" value="A"><span class="lt">A</span><span class="ct">After Jackson invaded Spanish Florida in the First Seminole War, Spain signed the Transcontinental (Adams-On&iacute;s) Treaty of 1819, giving up Florida for $5 million</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="B"><span class="lt">B</span><span class="ct">Napol&eacute;on sold it along with Louisiana</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="C"><span class="lt">C</span><span class="ct">Britain traded it for Oregon</span></label>
+<label class="ch"><input type="radio" name="fq6_q2" value="D"><span class="lt">D</span><span class="ct">The Seminole sold it to Congress</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q2" id="fq6_q2_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.2"></div>
+</div>
+<div class="item" data-item="fq6_q3"><p class="qtext"><span class="qn">6.3</span>What did the Monroe Doctrine (1823) declare?</p>
+<label class="ch"><input type="radio" name="fq6_q3" value="A"><span class="lt">A</span><span class="ct">That the United States would help Spain regain its colonies</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="B"><span class="lt">B</span><span class="ct">That the United States would join European alliances</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="C"><span class="lt">C</span><span class="ct">That the United States would take over Cuba and Puerto Rico</span></label>
+<label class="ch"><input type="radio" name="fq6_q3" value="D"><span class="lt">D</span><span class="ct">That the Americas were closed to new European colonization and that the United States would oppose European interference in the hemisphere while staying out of Europe&rsquo;s affairs</span></label>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_q3" id="fq6_q3_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for question 6.3"></div>
+</div>
+<div class="item sum" data-item="fq6_sum"><div class="sumlab">THINK IT THROUGH &middot; ANSWER IN 2&ndash;4 SENTENCES</div><p class="starter">How did the diplomacy of the Monroe years prepare the way for the Monroe Doctrine? Was the Doctrine a sign of real American power? Include a Counter-Argument.</p>
+<textarea id="fq6_sum" data-sum="fq6_sum" aria-label="Think It Through answer for Focus Question 6"></textarea>
+<div class="pg"><span>TEXTBOOK PAGE</span><input type="text" class="page" data-page="fq6_sum" id="fq6_sum_pg" inputmode="numeric" maxlength="9" aria-label="Textbook page for the Focus Question 6 Think It Through answer"></div>
+</div></section>
+<div class="finish" id="actions">
+  <div class="status" id="status"></div>
+  <div class="btns">
+    <button class="btn" id="saveBtn">Save Progress</button>
+    <button class="btn" id="loadBtn">Load Progress</button>
+    <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    <button class="btn primary" id="finishBtn" disabled>Finished &mdash; Download File to Submit</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <button class="link" id="reset">Clear all my answers</button>
+</div>
+<footer><span>UNIT 2 &middot; AN EXPANDING NATION | HIST C1001</span><span>DANIEL GARZA, M.A.</span></footer>
+</div>
+<script>
+(function(){
+  var PACKET='RC_4_The_Market_Revolution_and_Sectional_Change', STORE='c1001_rc04_student', TOTAL=24;
+  var $=function(i){return document.getElementById(i)};
+  var items=[].slice.call(document.querySelectorAll('[data-item]'));
+  var first=$('f_first'), last=$('f_last'), period=$('f_period'), dateF=$('f_date');
+  var data={};
+  function load(){try{data=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){data={}}}
+  function persist(){try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+  function msg(t,err){var m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block'}
+  function clean(n){return n.trim().replace(/\s+/g,'_').replace(/[^A-Za-z0-9_À-ɏ-]/g,'')}
+  function choice(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.value:''}
+  function choiceText(id){var r=document.querySelector('input[name="'+id+'"]:checked');return r?r.parentNode.querySelector('.ct').textContent:''}
+  function pageOk(v){return /\d/.test(v)}
+  function itemDone(el){
+    var id=el.getAttribute('data-item'), pg=$(id+'_pg').value.trim();
+    if(id.slice(-4)==='_sum'){var t=$(id).value.trim();return t.split(/\s+/).filter(Boolean).length>=20&&pageOk(pg)}
+    return !!choice(id)&&pageOk(pg);
+  }
+  function state(){
+    var done=items.filter(itemDone).length;
+    var named=!!(first.value.trim()&&last.value.trim()&&period.value.trim());
+    return {done:done,named:named,all:done===TOTAL&&named};
+  }
+  function refresh(){
+    var s=state();
+    $('pct').textContent=s.done+' of '+TOTAL+' complete';
+    $('fill').style.width=(100*s.done/TOTAL)+'%';
+    [].forEach.call(document.querySelectorAll('[data-j]'),function(a){
+      var n=a.getAttribute('data-j');var its=[].slice.call(document.querySelectorAll('#fq'+n+' [data-item]'));
+      a.classList.toggle('ok',its.every(itemDone));});
+    var miss=[];
+    if(!s.named)miss.push('first name, last name, and period');
+    if(s.done<TOTAL){
+      var left=items.filter(function(e){return !itemDone(e)}).map(function(e){return e.querySelector('.qn')?e.querySelector('.qn').textContent:('Think It Through '+e.getAttribute('data-item').charAt(2))});
+      miss.push((TOTAL-s.done)+' unfinished ('+left.slice(0,6).join(', ')+(left.length>6?', …':'')+')');
+    }
+    $('status').textContent=s.all?'Everything is complete. You can submit now.':'Still needed: '+miss.join('; ')+'. Each question needs an answer and a page number, and each Think It Through needs a full answer (2\u20134 sentences).';
+    $('finishBtn').disabled=!s.all;
+  }
+  function paint(){[].forEach.call(document.querySelectorAll('.ch'),function(l){l.classList.toggle('sel',l.querySelector('input').checked)})}
+  function collect(){
+    var a={};
+    items.forEach(function(el){var id=el.getAttribute('data-item');
+      if(id.slice(-4)==='_sum')a[id]={text:$(id).value,page:$(id+'_pg').value.trim()};
+      else a[id]={choice:choice(id),text:choiceText(id),page:$(id+'_pg').value.trim()};});
+    return a;
+  }
+  function snapshot(){
+    return {packet:PACKET,course:'HIST C1001',version:1,saved:new Date().toISOString(),
+      student:{first:first.value.trim(),last:last.value.trim(),period:period.value.trim(),date:dateF.value.trim()},
+      answers:collect()};
+  }
+  function sync(){
+    data={f_first:first.value,f_last:last.value,f_period:period.value,f_date:dateF.value,answers:collect()};
+    persist();paint();refresh();
+  }
+  function apply(o){
+    var st=o.student||{};first.value=st.first||'';last.value=st.last||'';period.value=st.period||'';dateF.value=(o.completed?st.date:'')||'';
+    var a=o.answers||{};
+    items.forEach(function(el){var id=el.getAttribute('data-item'),v=a[id]||{};
+      $(id+'_pg').value=v.page||'';
+      if(id.slice(-4)==='_sum')$(id).value=v.text||'';
+      else [].forEach.call(document.querySelectorAll('input[name="'+id+'"]'),function(r){r.checked=(r.value===v.choice)});});
+    sync();
+  }
+  function download(name,obj){
+    var blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+    document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  }
+  function who(){return (clean(last.value)||'Last')+'_'+(clean(first.value)||'First')}
+  load();
+  if(data.answers)apply({student:{first:data.f_first,last:data.f_last,period:data.f_period},answers:data.answers});
+  document.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('bad');sync()});
+  document.addEventListener('change',sync);
+  $('saveBtn').addEventListener('click',function(){
+    if(!first.value.trim()||!last.value.trim()||!period.value.trim()){
+      [first,last,period].forEach(function(f){if(!f.value.trim())f.classList.add('bad')});
+      msg('Type your first name, last name, and period at the top before saving.',true);first.scrollIntoView({block:'center'});return}
+    download(who()+'-'+PACKET+'-PROGRESS.json',snapshot());
+    msg('Progress saved. Keep that file and use Load Progress later to continue. Do not upload it to Canvas until you are finished.');
+  });
+  $('loadBtn').addEventListener('click',function(){$('loadFile').click()});
+  $('loadFile').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;var r=new FileReader();
+    r.onload=function(){try{var o=JSON.parse(r.result);if(!o||o.packet!==PACKET||typeof o.answers!=='object')throw 0;apply(o);msg('Progress loaded. Pick up where you left off.')}
+      catch(err){msg('That file is not a saved progress file for this reading check. Choose the .json file you saved from this assignment.',true)}e.target.value=''};
+    r.onerror=function(){msg('Could not read that file. Try again.',true)};r.readAsText(f);
+  });
+  $('finishBtn').addEventListener('click',function(){
+    if(!state().all){refresh();return}
+    var now=new Date();dateF.value=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});sync();
+    var o=snapshot();o.completed=true;o.submitted=now.toISOString();
+    download(who()+'-'+PACKET+'.json',o);
+    msg('Finished! Your file "'+who()+'-'+PACKET+'.json" downloaded. Upload that file to Canvas.');
+  });
+  $('reset').addEventListener('click',function(){
+    if(!confirm('Clear everything you typed and chose? This cannot be undone.'))return;
+    [].forEach.call(document.querySelectorAll('input[type=text],textarea'),function(t){t.value=''});
+    [].forEach.call(document.querySelectorAll('input[type=radio]'),function(r){r.checked=false});
+    sync();
+  });
+  paint();refresh();
+})();
+</script>
+</body>
+</html>
