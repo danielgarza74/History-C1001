@@ -4,135 +4,406 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HIST C1001 · Course Resources</title>
+<meta name="description" content="HIST C1001, United States History to 1877: lectures, reading checks, activities, warm-ups, and review guides organized by unit and lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
 <style>
 :root{
-  --bg:#F5F1E6; --paper:#FCFBF8; --navy:#1E4661; --ink:#0B2239; --brown:#60563A;
-  --gold:#E2C981; --goldtext:#7C6F47; --rule:#D4D4CE; --line:#AAAFAF; --hover:#FBF7ED;
+  --ink:#14263A; --deep:#071829; --navy:#0B2239; --gold:#B58A3C; --hi:#E2C981;
+  --bg:#F7F4EC; --paper:#FFFFFF; --mut:#5B5445; --rule:#E2DCCB;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;
+  --sans:"Alegreya Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --flag-navy:#0B1F4B; --flag-blue:#3C3B6E; --flag-red:#B22234; --flag-gold:#E8B931;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Verdana,sans-serif}
-.wrap{max-width:1040px;margin:0 auto;padding:0 18px 60px}
-header.hero{padding:34px 0 16px;border-bottom:3px solid var(--gold)}
-.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--goldtext);text-transform:uppercase}
-h1{margin:.15em 0 .1em;font-size:34px;line-height:1.15;color:var(--navy)}
-.sub{margin:0;font-weight:600;color:var(--brown)}
-nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-nav.toc a{font-size:13px;font-weight:600;color:var(--navy);text-decoration:none;border:1px solid var(--navy);border-radius:6px;padding:4px 10px;background:var(--paper)}
-nav.toc a:hover,nav.toc a:focus{background:var(--navy);color:#fff}
-nav.toc input{margin-left:auto;flex:0 1 240px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit;font-size:14px}
-nav.toc input:focus,a:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
-section.unit{margin-top:34px;scroll-margin-top:60px}
-section.unit h2{font-size:24px;color:var(--navy);margin:0 0 12px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
-.tag{display:inline-block;background:var(--navy);color:#fff;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:5px;vertical-align:4px;margin-right:4px}
-.unitres{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:8px;padding:10px 16px;margin:0 0 16px}
-.unitres h3{margin:2px 0 4px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--goldtext)}
-.unitres ul.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px 16px}
-article.lesson{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:0 0 16px;scroll-margin-top:60px}
-article.lesson h3{margin:0 0 10px;font-size:19px;color:var(--navy)}
-.num{color:var(--goldtext);font-size:13px;letter-spacing:.1em;text-transform:uppercase;display:block;font-weight:700}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:4px 22px}
-h4{margin:6px 0 4px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brown);border-bottom:1px solid var(--rule);padding-bottom:3px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;color:#F5F1E6;background:var(--deep);overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 35%;filter:saturate(.85)}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(7,24,41,.55) 0%,rgba(7,24,41,.72) 55%,rgba(7,24,41,.97) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:64px;padding-bottom:40px}
+.eyebrow{font-size:13px;letter-spacing:.2em;font-weight:700;text-transform:uppercase;color:var(--hi);margin:0}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(38px,6vw,64px);line-height:1.04;margin:.18em 0 .2em;letter-spacing:-.01em;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero .lede{max-width:640px;font-size:19px;margin:0;color:#E9E3D3}
+.rule-gold{width:84px;height:3px;background:var(--hi);margin:22px 0 18px;border:0}
+.stats{display:flex;flex-wrap:wrap;gap:10px 30px;margin:0 0 34px;padding:0;list-style:none}
+.stats li{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#CFC6AE}
+.stats b{display:block;font-family:var(--serif);font-size:30px;letter-spacing:0;color:#fff;line-height:1.1}
+.hero-cap{position:absolute;right:16px;bottom:10px;z-index:1;font-size:11.5px;color:rgba(245,241,230,.6);font-style:italic}
+
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.door{display:flex;flex-direction:column;text-decoration:none;background:var(--paper);color:var(--ink);border-radius:10px;overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);border-top:5px solid var(--gold);transition:transform .2s,box-shadow .2s}
+.door:hover,.door:focus-visible{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.36)}
+.door-img{display:block;height:118px;background-size:cover;background-position:center;position:relative}
+.door-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,color-mix(in srgb,var(--deep) 55%,transparent))}
+.door-body{padding:12px 16px 16px;display:flex;flex-direction:column;gap:2px}
+.door-k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--blue,var(--gold))}
+.door-t{font-family:var(--serif);font-weight:800;font-size:21px;line-height:1.15;color:var(--navy)}
+.door-y{font-size:14px;color:var(--mut)}
+.door-final{--gold:var(--flag-red);--navy:var(--flag-navy);--blue:var(--flag-red);--mut:#4B5563;--deep:var(--flag-navy)}
+.door-flag{background:
+  repeating-linear-gradient(180deg,var(--flag-red) 0 13px,#fff 13px 26px)}
+.door-flag::before{content:"★ ★ ★";position:absolute;left:0;top:0;width:44%;height:66px;background:var(--flag-blue);color:#fff;
+  display:flex;align-items:center;justify-content:center;letter-spacing:.3em;font-size:15px}
+
+/* ---------- Sticky nav ---------- */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);box-shadow:0 1px 10px rgba(0,0,0,.04)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px}
+.nav .brand{font-family:var(--serif);font-weight:800;color:var(--navy);margin-right:10px;text-decoration:none;font-size:18px}
+.nav a.chip{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;font-weight:700;text-decoration:none;color:var(--c);
+  padding:5px 12px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--c) 35%,transparent);transition:background .15s,color .15s}
+.nav a.chip::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+.nav a.chip:hover,.nav a.chip:focus-visible,.nav a.chip.on{background:var(--c);color:#fff}
+.nav a.chip:hover::before,.nav a.chip.on::before{background:#fff}
+.search{margin-left:auto;position:relative;flex:0 1 270px}
+.search .ic{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:#8A8577;width:16px;height:16px}
+.search input{width:100%;padding:8px 12px 8px 34px;border:1px solid #CFC8B6;border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:15px}
+.search input:focus{outline:2px solid var(--navy);outline-offset:1px}
+
+/* ---------- Unit sections ---------- */
+.unit{background:var(--parch);padding:0 0 46px;scroll-margin-top:58px}
+.banner{position:relative;color:#fff;background-size:cover;background-position:center 30%;min-height:300px;display:flex;align-items:flex-end}
+.banner-in{max-width:1180px;width:100%;margin:0 auto;padding:56px 24px 34px}
+.banner-in > *{max-width:600px}
+.kicker{margin:0 0 6px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--hi);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pill{background:var(--hi);color:var(--deep);padding:3px 10px;border-radius:4px;letter-spacing:.12em}
+.banner h2,.final h2{font-family:var(--serif);font-weight:800;font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin:.1em 0 .25em;text-shadow:0 2px 14px rgba(0,0,0,.3)}
+.blurb{font-size:18px;margin:0 0 20px;color:rgba(255,255,255,.88)}
+.review{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:7px;font-weight:700;font-size:15.5px;text-decoration:none;transition:transform .15s,background .15s,color .15s}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px)}
+.btn-solid{background:var(--hi);color:var(--deep)}
+.btn-solid:hover,.btn-solid:focus-visible{background:#fff}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.75);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--deep)}
+.cap{position:absolute;right:14px;top:10px;font-size:11.5px;font-style:italic;color:rgba(255,255,255,.62)}
+
+.lessons{max-width:1180px;margin:-22px auto 0;padding:0 24px;position:relative;z-index:1;display:grid;gap:22px}
+.lesson{display:grid;grid-template-columns:250px 1fr;background:var(--paper);border-radius:12px;overflow:hidden;scroll-margin-top:70px;
+  box-shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px color-mix(in srgb,var(--navy) 12%,transparent);border:1px solid var(--rule)}
+.lesson-fig{margin:0;position:relative;background:var(--lc)}
+.lesson-fig{min-height:230px}
+.lesson-fig img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.9)}
+.lesson-fig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,color-mix(in srgb,var(--lc) 85%,transparent));pointer-events:none}
+.lesson-num{position:absolute;left:16px;bottom:14px;z-index:1;color:#fff;font-family:var(--serif);font-weight:800;font-size:54px;line-height:.9;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.lesson-num small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--hi);margin-bottom:4px}
+.lesson-main{padding:20px 26px 18px;border-top:5px solid var(--la)}
+.lesson h3{font-family:var(--serif);font-weight:800;font-size:25px;line-height:1.15;color:var(--lc);margin:0 0 14px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 26px}
+.grp h4{margin:0 0 6px;padding-bottom:6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);border-bottom:2px solid color-mix(in srgb,var(--la) 45%,transparent)}
 ul.links{list-style:none;margin:0;padding:0}
-ul.links a{display:block;padding:5px 8px;margin:0 -8px;border-radius:5px;text-decoration:none;color:var(--ink)}
-ul.links a:hover,ul.links a:focus{background:var(--hover)}
-.l{display:block;font-weight:700;color:var(--navy)}
-ul.links a:hover .l{text-decoration:underline}
-.d{display:block;font-size:13.5px;color:var(--brown)}
+ul.links a{display:flex;gap:10px;align-items:flex-start;padding:6px 8px;margin:0 -8px;border-radius:7px;text-decoration:none;transition:background .15s}
+ul.links a:hover,ul.links a:focus-visible{background:color-mix(in srgb,var(--la) 13%,#fff)}
+ul.links .ic{margin-top:1px;width:28px;height:28px;padding:5px;border-radius:50%;background:color-mix(in srgb,var(--lc) 9%,#fff);color:var(--lc);stroke-width:1.9}
+ul.links a:hover .ic{background:var(--lc);color:#fff}
+.t{display:flex;flex-direction:column;min-width:0}
+.l{font-weight:700;color:var(--lc);line-height:1.25;padding-top:4px}
+.d{font-size:14.5px;color:var(--mut);line-height:1.3}
+
+/* ---------- Final ---------- */
+.final{position:relative;color:#fff;text-align:center;scroll-margin-top:58px;
+  background:linear-gradient(135deg,var(--flag-navy) 0%,var(--flag-blue) 100%);overflow:hidden}
+.final::before{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:repeating-linear-gradient(90deg,var(--flag-red) 0 60px,#fff 60px 120px)}
+.final-in{max-width:760px;margin:0 auto;padding:64px 24px 70px}
+.final-stars{color:var(--flag-gold);letter-spacing:.6em;font-size:18px;margin-bottom:10px}
+.final .kicker{justify-content:center;color:var(--flag-gold)}
+.final .review{justify-content:center}
+.final .btn-solid{background:var(--flag-gold);color:var(--flag-navy)}
+.final .btn-solid:hover{background:#fff}
+
+/* ---------- Footer ---------- */
+footer{background:#0E1622;color:#B8BCC6;font-size:14px;padding:34px 0 40px}
+footer h5{margin:0 0 8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#E2C981}
+footer .fgrid{display:grid;grid-template-columns:1fr 2fr;gap:30px}
+footer ul{margin:0;padding:0;list-style:none;columns:2;column-gap:28px}
+footer li{break-inside:avoid;margin:0 0 6px;line-height:1.35}
+footer li a{color:#DCDFE5;text-decoration:none}
+footer li a:hover{text-decoration:underline}
+footer li span{color:#8B919D;font-size:12.5px}
+footer p{margin:0 0 6px}
+
 .hide{display:none!important}
-#none{margin:24px 0;color:var(--brown);font-style:italic}
-footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-size:13px;color:var(--brown)}
-@media print{nav.toc{display:none}article.lesson,.unitres{break-inside:avoid}}
+#none{max-width:1180px;margin:40px auto;padding:0 24px;font-size:18px;color:var(--mut);font-style:italic}
+
+@media (max-width:900px){
+  .lesson{grid-template-columns:1fr}
+  .lesson-fig{min-height:200px}
+  .lesson-fig img{object-position:center 12%}
+  .cols{grid-template-columns:1fr 1fr}
+  footer .fgrid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .cols{grid-template-columns:1fr}
+  .search{flex-basis:100%;margin-left:0}
+  .nav .brand{display:none}
+  .nav .wrap{gap:6px;padding-top:8px;padding-bottom:8px}
+  .nav a.chip{padding:4px 10px;font-size:13.5px}
+  .search input{padding-top:6px;padding-bottom:6px}
+  .hero .wrap{padding-top:40px}
+  footer ul{columns:1}
+  .banner{min-height:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.nav,.hero .doors{display:none}.lesson{break-inside:avoid;box-shadow:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-lecture" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M16 7l3 3M18.5 4.5l2 2"/></symbol>
+  <symbol id="i-domino" viewBox="0 0 24 24"><rect x="3" y="7" width="6" height="13" rx="1" transform="rotate(-18 6 13.5)"/><rect x="10" y="5" width="6" height="13" rx="1" transform="rotate(-8 13 11.5)"/><rect x="17" y="4" width="5" height="13" rx="1"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m3 8 3 3 5-6M14 14l6 6M20 14l-6 6M3 19h7"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24"><path d="M12 21v-7l-6-6M12 14l6-6M3 8V3h5M21 8V3h-5"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+</svg>
+
 <header class="hero">
-  <div class="eyebrow">HIST C1001 · Daniel Garza, M.A.</div>
-  <h1>United States History to 1877</h1>
-  <p class="sub">Course Resources: every lecture, reading check, activity, warm-up, and review guide, organized by unit and lesson.</p>
+  <div class="hero-bg" style="background-image:url('assets/img/hero.jpg')" role="img" aria-label="Washington crossing the Delaware River with his troops in a boat among ice floes"></div>
+  <div class="wrap">
+    <p class="eyebrow">HIST C1001 · Daniel Garza, M.A.</p>
+    <h1>United States History<br>to 1877</h1>
+    <p class="lede">Course resources for every lesson: lectures, reading checks, historical thinking exercises, review activities, warm-ups, and exam study guides.</p>
+    <hr class="rule-gold">
+    <ul class="stats"><li><b>3</b>Units</li><li><b>9</b>Lessons</li><li><b>127</b>Resources</li></ul>
+    <nav class="doors" aria-label="Units">
+<a class="door" href="#unit-1" style="--deep:#071829;--navy:#0B2239;--blue:#1E4661;--gold:#B58A3C;--hi:#E2C981;--parch:#F5F1E6;--paper:#FCFBF8;--rule:#DED6C2;--mut:#60563A">
+  <span class="door-img" style="background-image:url('assets/img/unit1.jpg')" role="img" aria-label="The Committee of Five presenting the Declaration of Independence to Congress"></span>
+  <span class="door-body"><span class="door-k">Unit 1 · Lessons 1–3</span>
+  <span class="door-t">Colonies, Revolution, and Republic</span><span class="door-y">c. 1607 – 1815</span></span></a>
+<a class="door" href="#unit-2" style="--deep:#521F15;--navy:#7A2E1F;--blue:#A8412B;--gold:#D9A15C;--hi:#EAC896;--parch:#FBF2E7;--paper:#FEFBF8;--rule:#E9D7CB;--mut:#8A5333">
+  <span class="door-img" style="background-image:url('assets/img/unit2.jpg')" role="img" aria-label="Crowd of voters gathered at a Missouri polling place on election day"></span>
+  <span class="door-body"><span class="door-k">Unit 2 · Lessons 4–6</span>
+  <span class="door-t">An Expanding Nation</span><span class="door-y">c. 1815 – 1860</span></span></a>
+<a class="door" href="#unit-3" style="--deep:#13243A;--navy:#1D3557;--blue:#427697;--gold:#A33A3A;--hi:#E8A6A6;--parch:#EDF2F7;--paper:#FAFBFD;--rule:#D0D8E1;--mut:#4A5568">
+  <span class="door-img" style="background-image:url('assets/img/unit3.jpg')" role="img" aria-label="Union and Confederate troops clashing at the Battle of Gettysburg"></span>
+  <span class="door-body"><span class="door-k">Unit 3 · Lessons 7–9</span>
+  <span class="door-t">A House Divided and Rebuilt</span><span class="door-y">c. 1846 – 1877</span></span></a>
+<a class="door door-final" href="#final"><span class="door-img door-flag" aria-hidden="true"></span>
+  <span class="door-body"><span class="door-k">Cumulative</span><span class="door-t">Final Exam Review</span><span class="door-y">Units 1–3</span></span></a>
+    </nav>
+  </div>
+  <span class="hero-cap">Leutze, Washington Crossing the Delaware (1851)</span>
 </header>
-<nav class="toc" aria-label="Jump to section">
-  <a href="#unit-1">Unit 1</a><a href="#unit-2">Unit 2</a><a href="#unit-3">Unit 3</a><a href="#final">Final Exam</a>
-  <input type="search" id="q" placeholder="Search resources…" aria-label="Search resources">
+
+<nav class="nav" aria-label="Jump to section">
+  <div class="wrap">
+    <a class="brand" href="#top" onclick="window.scrollTo({top:0});return false;">HIST C1001</a>
+    <a class="chip" href="#unit-1" style="--c:#1E4661">Unit 1</a>
+    <a class="chip" href="#unit-2" style="--c:#A8412B">Unit 2</a>
+    <a class="chip" href="#unit-3" style="--c:#427697">Unit 3</a>
+    <a class="chip" href="#final" style="--c:#B22234">Final Exam</a>
+    <label class="search"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+      <input type="search" id="q" placeholder="Search resources…" aria-label="Search resources"></label>
+  </div>
 </nav>
+
 <main>
-<section class="unit" id="unit-1"><h2><span class="tag">Unit 1</span> Colonies, Revolution, and Republic</h2>
-<div class="unitres"><h3>Unit Review</h3><ul class="links"><li><a href="unit-1/republic-or-ruin-unit-1.html"><span class="l">Republic or Ruin: Decision Game</span></a></li><li><a href="unit-1/unit-1-exam-study-guide-lessons-1-3.html"><span class="l">Unit Exam Study Guide</span><span class="d">Colonies, Revolution, and Republic</span></a></li></ul></div>
-<article class="lesson" id="lesson-1"><h3><span class="num">Lesson 1</span> Colonial America and the Imperial Crisis</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-1/lesson-1/reading-check-1-colonial-america-and-the-imperial-crisis.html"><span class="l">Reading Check</span></a></li><li><a href="unit-1/lesson-1/thinking-like-a-historian-1-colonial-america.html"><span class="l">Thinking Like a Historian</span><span class="d">Three Debates, Three Sets of Evidence</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-1/lesson-1/escape-room-1-english-colonies.html"><span class="l">Escape Room</span></a></li><li><a href="unit-1/lesson-1/cause-and-effect-dominos-1-english-colonies.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-1/lesson-1/caption-this-1-english-colonies.html"><span class="l">Caption This</span></a></li><li><a href="unit-1/lesson-1/two-truths-and-a-lie-1-english-colonies.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-1/lesson-1/would-you-rather-1-english-colonies.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-1-join-or-die.html"><span class="l">Warm-Up 1.1</span><span class="d">Join, or Die</span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-2-colonial-milestones.html"><span class="l">Warm-Up 1.2</span><span class="d">Colonial Milestones</span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-3-the-middle-passage.html"><span class="l">Warm-Up 1.3</span><span class="d">The Middle Passage</span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-4-empire-and-economy.html"><span class="l">Warm-Up 1.4</span><span class="d">Empire and Economy</span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-5-who-said-it.html"><span class="l">Warm-Up 1.5</span><span class="d">Who Said It?</span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-6-tea-taxes-and-resistance.html"><span class="l">Warm-Up 1.6</span><span class="d">Tea, Taxes, and Resistance</span></a></li></ul></div>
-</div></article>
-<article class="lesson" id="lesson-2"><h3><span class="num">Lesson 2</span> Revolution and the Meaning of Independence</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-1/lesson-2/reading-check-2-revolution-and-the-meaning-of-independence.html"><span class="l">Reading Check</span></a></li><li><a href="unit-1/lesson-2/thinking-like-a-historian-2-meaning-of-independence.html"><span class="l">Thinking Like a Historian</span><span class="d">How Revolutionary Was the American Revolution?</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-1/lesson-2/escape-room-2-meaning-of-independence.html"><span class="l">Escape Room</span></a></li><li><a href="unit-1/lesson-2/cause-and-effect-dominos-2-meaning-of-independence.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-1/lesson-2/caption-this-2-meaning-of-independence.html"><span class="l">Caption This</span></a></li><li><a href="unit-1/lesson-2/two-truths-and-a-lie-2-meaning-of-independence.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-1/lesson-2/would-you-rather-2-meaning-of-independence.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-1-turning-point-at-saratoga.html"><span class="l">Warm-Up 2.1</span><span class="d">Turning Point at Saratoga</span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-2-road-to-victory.html"><span class="l">Warm-Up 2.2</span><span class="d">Road to Victory</span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-3-making-peace.html"><span class="l">Warm-Up 2.3</span><span class="d">Making Peace</span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-4-republic-and-reform.html"><span class="l">Warm-Up 2.4</span><span class="d">Civil War, Republic, and Reform</span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-5-who-said-it.html"><span class="l">Warm-Up 2.5</span><span class="d">Who Said It?</span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-6-how-revolutionary.html"><span class="l">Warm-Up 2.6</span><span class="d">How Revolutionary?</span></a></li></ul></div>
-</div></article>
-<article class="lesson" id="lesson-3"><h3><span class="num">Lesson 3</span> Constitution and the Contested Early Republic</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-1/lesson-3/reading-check-3-constitution-and-the-contested-early-republic.html"><span class="l">Reading Check</span></a></li><li><a href="unit-1/lesson-3/thinking-like-a-historian-3-early-republic.html"><span class="l">Thinking Like a Historian</span><span class="d">Two Debates About the Founders</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-1/lesson-3/escape-room-3-early-republic.html"><span class="l">Escape Room</span></a></li><li><a href="unit-1/lesson-3/cause-and-effect-dominos-3-early-republic.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-1/lesson-3/caption-this-3-early-republic.html"><span class="l">Caption This</span></a></li><li><a href="unit-1/lesson-3/two-truths-and-a-lie-3-early-republic.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-1/lesson-3/would-you-rather-3-early-republic.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-1-a-government-that-struggled.html"><span class="l">Warm-Up 3.1</span><span class="d">A Government That Struggled</span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-2-we-the-people.html"><span class="l">Warm-Up 3.2</span><span class="d">We the People</span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-3-parties-collide.html"><span class="l">Warm-Up 3.3</span><span class="d">Parties Collide</span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-4-ratification-to-expansion.html"><span class="l">Warm-Up 3.4</span><span class="d">From Ratification to Expansion</span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-5-embargo.html"><span class="l">Warm-Up 3.5</span><span class="d">Embargo!</span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-6-who-said-it.html"><span class="l">Warm-Up 3.6</span><span class="d">Who Said It?</span></a></li></ul></div>
-</div></article>
+<section class="unit" id="unit-1" style="--deep:#071829;--navy:#0B2239;--blue:#1E4661;--gold:#B58A3C;--hi:#E2C981;--parch:#F5F1E6;--paper:#FCFBF8;--rule:#DED6C2;--mut:#60563A">
+  <header class="banner" style="background-image:linear-gradient(90deg,var(--deep) 0%,color-mix(in srgb,var(--deep) 88%,transparent) 38%,color-mix(in srgb,var(--deep) 25%,transparent) 100%),url('assets/img/unit1.jpg')">
+    <div class="banner-in">
+      <p class="kicker"><span class="pill">Unit 1</span> Lessons 1–3 · c. 1607 – 1815</p>
+      <h2>Colonies, Revolution, and Republic</h2>
+      <p class="blurb">From English colonization and the imperial crisis through independence, the Constitution, and the contested early republic.</p>
+      <div class="review"><a class="btn btn-solid" href="unit-1/unit-1-exam-study-guide-lessons-1-3.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Unit Exam Study Guide</a><a class="btn btn-ghost" href="unit-1/republic-or-ruin-unit-1.html"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>Republic or Ruin: Decision Game</a></div>
+    </div>
+    <span class="cap">Trumbull, Declaration of Independence (1819)</span>
+  </header>
+  <div class="lessons"><article class="lesson" id="lesson-1" style="--lc:#0B2239;--la:#B58A3C">
+  <figure class="lesson-fig"><img src="assets/img/lesson1.jpg" alt="Colonists dumping tea into Boston Harbor as a crowd cheers" loading="lazy" title="Nathaniel Currier, The Destruction of Tea at Boston Harbor, 1846">
+    <span class="lesson-num"><small>Lesson</small>1</span></figure>
+  <div class="lesson-main">
+    <h3>Colonial America and the Imperial Crisis</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-1/lesson-1/reading-check-1-colonial-america-and-the-imperial-crisis.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-1/lesson-1/thinking-like-a-historian-1-colonial-america.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Three Debates, Three Sets of Evidence</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-1/lesson-1/escape-room-1-english-colonies.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-1/lesson-1/cause-and-effect-dominos-1-english-colonies.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-1/lesson-1/caption-this-1-english-colonies.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-1/lesson-1/two-truths-and-a-lie-1-english-colonies.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-1/lesson-1/would-you-rather-1-english-colonies.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-1-join-or-die.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 1.1</span><span class="d">Join, or Die</span></span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-2-colonial-milestones.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 1.2</span><span class="d">Colonial Milestones</span></span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-3-the-middle-passage.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 1.3</span><span class="d">The Middle Passage</span></span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-4-empire-and-economy.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 1.4</span><span class="d">Empire and Economy</span></span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-5-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 1.5</span><span class="d">Who Said It?</span></span></a></li><li><a href="unit-1/lesson-1/warm-ups/warm-up-1-6-tea-taxes-and-resistance.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 1.6</span><span class="d">Tea, Taxes, and Resistance</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article><article class="lesson" id="lesson-2" style="--lc:#163A5F;--la:#A7463C">
+  <figure class="lesson-fig"><img src="assets/img/lesson2.jpg" alt="British General Burgoyne surrendering to American General Gates at Saratoga" loading="lazy" title="Surrender of General Burgoyne at Saratoga, engraving after John Trumbull">
+    <span class="lesson-num"><small>Lesson</small>2</span></figure>
+  <div class="lesson-main">
+    <h3>Revolution and the Meaning of Independence</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-1/lesson-2/reading-check-2-revolution-and-the-meaning-of-independence.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-1/lesson-2/thinking-like-a-historian-2-meaning-of-independence.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">How Revolutionary Was the American Revolution?</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-1/lesson-2/escape-room-2-meaning-of-independence.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-1/lesson-2/cause-and-effect-dominos-2-meaning-of-independence.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-1/lesson-2/caption-this-2-meaning-of-independence.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-1/lesson-2/two-truths-and-a-lie-2-meaning-of-independence.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-1/lesson-2/would-you-rather-2-meaning-of-independence.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-1-turning-point-at-saratoga.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 2.1</span><span class="d">Turning Point at Saratoga</span></span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-2-road-to-victory.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 2.2</span><span class="d">Road to Victory</span></span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-3-making-peace.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 2.3</span><span class="d">Making Peace</span></span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-4-republic-and-reform.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 2.4</span><span class="d">Civil War, Republic, and Reform</span></span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-5-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 2.5</span><span class="d">Who Said It?</span></span></a></li><li><a href="unit-1/lesson-2/warm-ups/warm-up-2-6-how-revolutionary.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 2.6</span><span class="d">How Revolutionary?</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article><article class="lesson" id="lesson-3" style="--lc:#123F4A;--la:#B9843E">
+  <figure class="lesson-fig"><img src="assets/img/lesson3.jpg" alt="George Washington presiding over the Constitutional Convention" loading="lazy" title="Junius Brutus Stearns, Washington as Statesman at the Constitutional Convention, 1856">
+    <span class="lesson-num"><small>Lesson</small>3</span></figure>
+  <div class="lesson-main">
+    <h3>Constitution and the Contested Early Republic</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-1/lesson-3/reading-check-3-constitution-and-the-contested-early-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-1/lesson-3/thinking-like-a-historian-3-early-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Two Debates About the Founders</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-1/lesson-3/escape-room-3-early-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-1/lesson-3/cause-and-effect-dominos-3-early-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-1/lesson-3/caption-this-3-early-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-1/lesson-3/two-truths-and-a-lie-3-early-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-1/lesson-3/would-you-rather-3-early-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-1-a-government-that-struggled.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 3.1</span><span class="d">A Government That Struggled</span></span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-2-we-the-people.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 3.2</span><span class="d">We the People</span></span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-3-parties-collide.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 3.3</span><span class="d">Parties Collide</span></span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-4-ratification-to-expansion.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 3.4</span><span class="d">From Ratification to Expansion</span></span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-5-embargo.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 3.5</span><span class="d">Embargo!</span></span></a></li><li><a href="unit-1/lesson-3/warm-ups/warm-up-3-6-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 3.6</span><span class="d">Who Said It?</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article></div>
 </section>
-<section class="unit" id="unit-2"><h2><span class="tag">Unit 2</span> An Expanding Nation</h2>
-<div class="unitres"><h3>Unit Review</h3><ul class="links"><li><a href="unit-2/republic-or-ruin-unit-2.html"><span class="l">Republic or Ruin: Decision Game</span></a></li><li><a href="unit-2/unit-2-exam-study-guide-lessons-4-6.html"><span class="l">Unit Exam Study Guide</span><span class="d">An Expanding Nation</span></a></li></ul></div>
-<article class="lesson" id="lesson-4"><h3><span class="num">Lesson 4</span> The Market Revolution and Sectional Change</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-2/lesson-4/reading-check-4-the-market-revolution-and-sectional-change.html"><span class="l">Reading Check</span></a></li><li><a href="unit-2/lesson-4/thinking-like-a-historian-4-market-revolution.html"><span class="l">Thinking Like a Historian</span><span class="d">Who Gained? What Was the Aim?</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-2/lesson-4/escape-room-4-market-revolution.html"><span class="l">Escape Room</span></a></li><li><a href="unit-2/lesson-4/cause-and-effect-dominos-4-market-revolution.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-2/lesson-4/caption-this-4-market-revolution.html"><span class="l">Caption This</span></a></li><li><a href="unit-2/lesson-4/two-truths-and-a-lie-4-market-revolution.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-2/lesson-4/would-you-rather-4-market-revolution.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-1-moving-goods-and-ideas.html"><span class="l">Warm-Up 4.1</span><span class="d">Moving Goods and Ideas</span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-2-mills-workers-and-women.html"><span class="l">Warm-Up 4.2</span><span class="d">Mills, Workers, and Women</span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-3-a-nation-in-motion.html"><span class="l">Warm-Up 4.3</span><span class="d">A Nation in Motion</span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-4-clays-american-system.html"><span class="l">Warm-Up 4.4</span><span class="d">Clay&#x27;s American System</span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-5-a-growing-divided-nation.html"><span class="l">Warm-Up 4.5</span><span class="d">A Growing, Divided Nation</span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-6-who-said-it.html"><span class="l">Warm-Up 4.6</span><span class="d">Who Said It?</span></a></li></ul></div>
-</div></article>
-<article class="lesson" id="lesson-5"><h3><span class="num">Lesson 5</span> Jacksonian Democracy and the Limits of White Male Citizenship</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-2/lesson-5/Lecture-5-Jacksonian-Democracy-and-the-Limits-of-White-Male-Citizenship.html"><span class="l">Lecture</span></a></li><li><a href="unit-2/lesson-5/reading-check-5-jacksonian-democracy-and-the-limits-of-white-male-citizenship.html"><span class="l">Reading Check</span></a></li><li><a href="unit-2/lesson-5/thinking-like-a-historian-5-jacksonian-democracy.html"><span class="l">Thinking Like a Historian</span><span class="d">Hostility, Humanity, or Abuse of Power?</span></a></li><li><a href="unit-2/lesson-5/source-detective-5-jacksonian-democracy.html"><span class="l">Source Detective</span><span class="d">Who Counts as “the People”?</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-2/lesson-5/escape-room-5-jacksonian-democracy.html"><span class="l">Escape Room</span></a></li><li><a href="unit-2/lesson-5/cause-and-effect-dominos-5-jacksonian-democracy.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-2/lesson-5/caption-this-5-jacksonian-democracy.html"><span class="l">Caption This</span></a></li><li><a href="unit-2/lesson-5/two-truths-and-a-lie-5-jacksonian-democracy.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-2/lesson-5/would-you-rather-5-jacksonian-democracy.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-1-king-andrew.html"><span class="l">Warm-Up 5.1</span><span class="d">King Andrew?</span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-2-union-or-nullification.html"><span class="l">Warm-Up 5.2</span><span class="d">Union or Nullification?</span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-3-removal-and-the-trail-of-tears.html"><span class="l">Warm-Up 5.3</span><span class="d">Removal and the Trail of Tears</span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-4-bank-war-to-whig-party.html"><span class="l">Warm-Up 5.4</span><span class="d">Bank War to Whig Party</span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-5-weighing-jackson.html"><span class="l">Warm-Up 5.5</span><span class="d">Weighing Jackson</span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-6-who-said-it.html"><span class="l">Warm-Up 5.6</span><span class="d">Who Said It?</span></a></li></ul></div>
-</div></article>
-<article class="lesson" id="lesson-6"><h3><span class="num">Lesson 6</span> Slavery and Reform in an Expanding Republic</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-2/lesson-6/reading-check-6-slavery-and-reform-in-an-expanding-republic.html"><span class="l">Reading Check</span></a></li><li><a href="unit-2/lesson-6/thinking-like-a-historian-6-slavery-and-reform.html"><span class="l">Thinking Like a Historian</span><span class="d">Whose Experience Counts?</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-2/lesson-6/escape-room-6-slavery-and-reform.html"><span class="l">Escape Room</span></a></li><li><a href="unit-2/lesson-6/cause-and-effect-dominos-6-slavery-and-reform.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-2/lesson-6/caption-this-6-slavery-and-reform.html"><span class="l">Caption This</span></a></li><li><a href="unit-2/lesson-6/two-truths-and-a-lie-6-slavery-and-reform.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-2/lesson-6/would-you-rather-6-slavery-and-reform.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-1-the-cotton-kingdom.html"><span class="l">Warm-Up 6.1</span><span class="d">The Cotton Kingdom</span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-2-enslavers-and-plain-white-folk.html"><span class="l">Warm-Up 6.2</span><span class="d">Enslavers and Plain White Folk</span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-3-resisting-slavery.html"><span class="l">Warm-Up 6.3</span><span class="d">Resisting Slavery</span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-4-the-reform-impulse.html"><span class="l">Warm-Up 6.4</span><span class="d">The Reform Impulse</span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-5-abolitionism-and-the-underground-railroad.html"><span class="l">Warm-Up 6.5</span><span class="d">Abolitionism and the Underground Railroad</span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-6-who-said-it.html"><span class="l">Warm-Up 6.6</span><span class="d">Who Said It?</span></a></li></ul></div>
-</div></article>
+<section class="unit" id="unit-2" style="--deep:#521F15;--navy:#7A2E1F;--blue:#A8412B;--gold:#D9A15C;--hi:#EAC896;--parch:#FBF2E7;--paper:#FEFBF8;--rule:#E9D7CB;--mut:#8A5333">
+  <header class="banner" style="background-image:linear-gradient(90deg,var(--deep) 0%,color-mix(in srgb,var(--deep) 88%,transparent) 38%,color-mix(in srgb,var(--deep) 25%,transparent) 100%),url('assets/img/unit2.jpg')">
+    <div class="banner-in">
+      <p class="kicker"><span class="pill">Unit 2</span> Lessons 4–6 · c. 1815 – 1860</p>
+      <h2>An Expanding Nation</h2>
+      <p class="blurb">The market revolution, Jacksonian democracy, and the struggles over slavery and reform in a growing republic.</p>
+      <div class="review"><a class="btn btn-solid" href="unit-2/unit-2-exam-study-guide-lessons-4-6.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Unit Exam Study Guide</a><a class="btn btn-ghost" href="unit-2/republic-or-ruin-unit-2.html"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>Republic or Ruin: Decision Game</a></div>
+    </div>
+    <span class="cap">Bingham, The County Election (1852)</span>
+  </header>
+  <div class="lessons"><article class="lesson" id="lesson-4" style="--lc:#7A2E1F;--la:#D9A15C">
+  <figure class="lesson-fig"><img src="assets/img/lesson4.jpg" alt="The steamboat Clermont landing at Cornwall on the Hudson River" loading="lazy" title="The Clermont Making a Landing at Cornwall on the Hudson, 19th-century print">
+    <span class="lesson-num"><small>Lesson</small>4</span></figure>
+  <div class="lesson-main">
+    <h3>The Market Revolution and Sectional Change</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-2/lesson-4/reading-check-4-the-market-revolution-and-sectional-change.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-2/lesson-4/thinking-like-a-historian-4-market-revolution.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Who Gained? What Was the Aim?</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-2/lesson-4/escape-room-4-market-revolution.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-2/lesson-4/cause-and-effect-dominos-4-market-revolution.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-2/lesson-4/caption-this-4-market-revolution.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-2/lesson-4/two-truths-and-a-lie-4-market-revolution.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-2/lesson-4/would-you-rather-4-market-revolution.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-1-moving-goods-and-ideas.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 4.1</span><span class="d">Moving Goods and Ideas</span></span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-2-mills-workers-and-women.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 4.2</span><span class="d">Mills, Workers, and Women</span></span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-3-a-nation-in-motion.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 4.3</span><span class="d">A Nation in Motion</span></span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-4-clays-american-system.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 4.4</span><span class="d">Clay&#x27;s American System</span></span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-5-a-growing-divided-nation.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 4.5</span><span class="d">A Growing, Divided Nation</span></span></a></li><li><a href="unit-2/lesson-4/warm-ups/warm-up-4-6-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 4.6</span><span class="d">Who Said It?</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article><article class="lesson" id="lesson-5" style="--lc:#6F2A2A;--la:#C98A4A">
+  <figure class="lesson-fig"><img src="assets/img/lesson5.jpg" alt="Political cartoon of Andrew Jackson as a king trampling the Constitution" loading="lazy" title="King Andrew the First, political cartoon, c. 1833">
+    <span class="lesson-num"><small>Lesson</small>5</span></figure>
+  <div class="lesson-main">
+    <h3>Jacksonian Democracy and the Limits of White Male Citizenship</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-2/lesson-5/Lecture-5-Jacksonian-Democracy-and-the-Limits-of-White-Male-Citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-lecture"/></svg><span class="t"><span class="l">Lecture</span></span></a></li><li><a href="unit-2/lesson-5/reading-check-5-jacksonian-democracy-and-the-limits-of-white-male-citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-2/lesson-5/thinking-like-a-historian-5-jacksonian-democracy.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Hostility, Humanity, or Abuse of Power?</span></span></a></li><li><a href="unit-2/lesson-5/source-detective-5-jacksonian-democracy.html"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><span class="t"><span class="l">Source Detective</span><span class="d">Who Counts as “the People”?</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-2/lesson-5/escape-room-5-jacksonian-democracy.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-2/lesson-5/cause-and-effect-dominos-5-jacksonian-democracy.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-2/lesson-5/caption-this-5-jacksonian-democracy.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-2/lesson-5/two-truths-and-a-lie-5-jacksonian-democracy.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-2/lesson-5/would-you-rather-5-jacksonian-democracy.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-1-king-andrew.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 5.1</span><span class="d">King Andrew?</span></span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-2-union-or-nullification.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 5.2</span><span class="d">Union or Nullification?</span></span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-3-removal-and-the-trail-of-tears.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 5.3</span><span class="d">Removal and the Trail of Tears</span></span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-4-bank-war-to-whig-party.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 5.4</span><span class="d">Bank War to Whig Party</span></span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-5-weighing-jackson.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 5.5</span><span class="d">Weighing Jackson</span></span></a></li><li><a href="unit-2/lesson-5/warm-ups/warm-up-5-6-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 5.6</span><span class="d">Who Said It?</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article><article class="lesson" id="lesson-6" style="--lc:#5E2830;--la:#D29A4A">
+  <figure class="lesson-fig"><img src="assets/img/lesson6.jpg" alt="Daguerreotype portrait of Frederick Douglass" loading="lazy" title="Samuel J. Miller, Frederick Douglass, daguerreotype, c. 1847–52">
+    <span class="lesson-num"><small>Lesson</small>6</span></figure>
+  <div class="lesson-main">
+    <h3>Slavery and Reform in an Expanding Republic</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-2/lesson-6/reading-check-6-slavery-and-reform-in-an-expanding-republic.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-2/lesson-6/thinking-like-a-historian-6-slavery-and-reform.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Whose Experience Counts?</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-2/lesson-6/escape-room-6-slavery-and-reform.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-2/lesson-6/cause-and-effect-dominos-6-slavery-and-reform.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-2/lesson-6/caption-this-6-slavery-and-reform.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-2/lesson-6/two-truths-and-a-lie-6-slavery-and-reform.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-2/lesson-6/would-you-rather-6-slavery-and-reform.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-1-the-cotton-kingdom.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 6.1</span><span class="d">The Cotton Kingdom</span></span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-2-enslavers-and-plain-white-folk.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 6.2</span><span class="d">Enslavers and Plain White Folk</span></span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-3-resisting-slavery.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 6.3</span><span class="d">Resisting Slavery</span></span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-4-the-reform-impulse.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 6.4</span><span class="d">The Reform Impulse</span></span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-5-abolitionism-and-the-underground-railroad.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 6.5</span><span class="d">Abolitionism and the Underground Railroad</span></span></a></li><li><a href="unit-2/lesson-6/warm-ups/warm-up-6-6-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 6.6</span><span class="d">Who Said It?</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article></div>
 </section>
-<section class="unit" id="unit-3"><h2><span class="tag">Unit 3</span> A House Divided and Rebuilt</h2>
-<div class="unitres"><h3>Unit Review</h3><ul class="links"><li><a href="unit-3/republic-or-ruin-unit-3.html"><span class="l">Republic or Ruin: Decision Game</span></a></li><li><a href="unit-3/unit-3-exam-study-guide-lessons-7-9.html"><span class="l">Unit Exam Study Guide</span><span class="d">A House Divided and Rebuilt</span></a></li></ul></div>
-<article class="lesson" id="lesson-7"><h3><span class="num">Lesson 7</span> Expansion Slavery and the Road to Disunion</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-3/lesson-7/reading-check-7-expansion-slavery-and-the-road-to-disunion.html"><span class="l">Reading Check</span></a></li><li><a href="unit-3/lesson-7/thinking-like-a-historian-7-road-to-disunion.html"><span class="l">Thinking Like a Historian</span><span class="d">Why Did Texas Revolt?</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-3/lesson-7/escape-room-7-expansion-slavery-and-disunion.html"><span class="l">Escape Room</span></a></li><li><a href="unit-3/lesson-7/cause-and-effect-dominos-7-expansion-slavery-and-disunion.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-3/lesson-7/caption-this-7-expansion-slavery-and-disunion.html"><span class="l">Caption This</span></a></li><li><a href="unit-3/lesson-7/two-truths-and-a-lie-7-expansion-slavery-and-disunion.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-3/lesson-7/would-you-rather-7-expansion-slavery-and-disunion.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-1-land-won-land-contested.html"><span class="l">Warm-Up 7.1</span><span class="d">The Mexican Cession and the Wilmot Proviso</span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-2-compromise-or-collapse.html"><span class="l">Warm-Up 7.2</span><span class="d">Compromise or Collapse?</span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-3-kansas-ignites.html"><span class="l">Warm-Up 7.3</span><span class="d">Kansas Ignites</span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-4-the-dred-scott-decision.html"><span class="l">Warm-Up 7.4</span><span class="d">The Dred Scott Decision</span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-5-who-said-it.html"><span class="l">Warm-Up 7.5</span><span class="d">Who Said It?</span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-6-lincoln-wins-the-south-leaves.html"><span class="l">Warm-Up 7.6</span><span class="d">Lincoln Wins, the South Leaves</span></a></li></ul></div>
-</div></article>
-<article class="lesson" id="lesson-8"><h3><span class="num">Lesson 8</span> Civil War and Emancipation</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-3/lesson-8/reading-check-8-civil-war-and-emancipation.html"><span class="l">Reading Check</span></a></li><li><a href="unit-3/lesson-8/thinking-like-a-historian-8-civil-war-and-emancipation.html"><span class="l">Thinking Like a Historian</span><span class="d">Slavery or States’ Rights?</span></a></li><li><a href="unit-3/lesson-8/viewing-guide-8-turning-points-of-the-civil-war.html"><span class="l">Viewing Guide</span><span class="d">Turning Points of the Civil War</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-3/lesson-8/escape-room-8-civil-war-and-emancipation.html"><span class="l">Escape Room</span></a></li><li><a href="unit-3/lesson-8/cause-and-effect-dominos-8-civil-war-and-emancipation.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-3/lesson-8/caption-this-8-civil-war-and-emancipation.html"><span class="l">Caption This</span></a></li><li><a href="unit-3/lesson-8/two-truths-and-a-lie-8-civil-war-and-emancipation.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-3/lesson-8/would-you-rather-8-civil-war-and-emancipation.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-1-two-sides-unequal-resources.html"><span class="l">Warm-Up 8.1</span><span class="d">Two Sides, Unequal Resources</span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-2-lincoln-and-emancipation.html"><span class="l">Warm-Up 8.2</span><span class="d">Lincoln and Emancipation</span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-3-turning-the-tide.html"><span class="l">Warm-Up 8.3</span><span class="d">Turning the Tide</span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-4-a-new-birth-of-freedom.html"><span class="l">Warm-Up 8.4</span><span class="d">A New Birth of Freedom</span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-5-who-said-it.html"><span class="l">Warm-Up 8.5</span><span class="d">Who Said It?</span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-6-the-war-changes-the-nation.html"><span class="l">Warm-Up 8.6</span><span class="d">The War Changes the Nation</span></a></li></ul></div>
-</div></article>
-<article class="lesson" id="lesson-9"><h3><span class="num">Lesson 9</span> Reconstruction and Contested Citizenship</h3><div class="cols">
-<div><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-3/lesson-9/reading-check-9-reconstruction-and-contested-citizenship.html"><span class="l">Reading Check</span></a></li><li><a href="unit-3/lesson-9/thinking-like-a-historian-9-reconstruction.html"><span class="l">Thinking Like a Historian</span><span class="d">Failed or Overthrown?</span></a></li></ul></div>
-<div><h4>Review Activities</h4><ul class="links"><li><a href="unit-3/lesson-9/escape-room-9-reconstruction-and-citizenship.html"><span class="l">Escape Room</span></a></li><li><a href="unit-3/lesson-9/cause-and-effect-dominos-9-reconstruction-and-citizenship.html"><span class="l">Cause-and-Effect Dominos</span></a></li><li><a href="unit-3/lesson-9/caption-this-9-reconstruction-and-citizenship.html"><span class="l">Caption This</span></a></li><li><a href="unit-3/lesson-9/two-truths-and-a-lie-9-reconstruction-and-citizenship.html"><span class="l">Two Truths and a Lie</span></a></li><li><a href="unit-3/lesson-9/would-you-rather-9-reconstruction-and-citizenship.html"><span class="l">Would You Rather</span></a></li></ul></div>
-<div><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-1-rebuilding-the-south.html"><span class="l">Warm-Up 9.1</span><span class="d">Rebuilding the South</span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-2-congress-takes-charge.html"><span class="l">Warm-Up 9.2</span><span class="d">Congress Takes Charge</span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-3-black-political-power.html"><span class="l">Warm-Up 9.3</span><span class="d">Black Political Power</span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-4-terror-and-resistance.html"><span class="l">Warm-Up 9.4</span><span class="d">Terror and Resistance</span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-5-why-reconstruction-ended.html"><span class="l">Warm-Up 9.5</span><span class="d">Why Reconstruction Ended</span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-6-the-compromise-of-1877.html"><span class="l">Warm-Up 9.6</span><span class="d">The Compromise of 1877</span></a></li></ul></div>
-</div></article>
+<section class="unit" id="unit-3" style="--deep:#13243A;--navy:#1D3557;--blue:#427697;--gold:#A33A3A;--hi:#E8A6A6;--parch:#EDF2F7;--paper:#FAFBFD;--rule:#D0D8E1;--mut:#4A5568">
+  <header class="banner" style="background-image:linear-gradient(90deg,var(--deep) 0%,color-mix(in srgb,var(--deep) 88%,transparent) 38%,color-mix(in srgb,var(--deep) 25%,transparent) 100%),url('assets/img/unit3.jpg')">
+    <div class="banner-in">
+      <p class="kicker"><span class="pill">Unit 3</span> Lessons 7–9 · c. 1846 – 1877</p>
+      <h2>A House Divided and Rebuilt</h2>
+      <p class="blurb">Expansion and the road to disunion, the Civil War and emancipation, and the promise and overthrow of Reconstruction.</p>
+      <div class="review"><a class="btn btn-solid" href="unit-3/unit-3-exam-study-guide-lessons-7-9.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Unit Exam Study Guide</a><a class="btn btn-ghost" href="unit-3/republic-or-ruin-unit-3.html"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>Republic or Ruin: Decision Game</a></div>
+    </div>
+    <span class="cap">Thulstrup, Battle of Gettysburg (1887)</span>
+  </header>
+  <div class="lessons"><article class="lesson" id="lesson-7" style="--lc:#1D3557;--la:#A33A3A">
+  <figure class="lesson-fig"><img src="assets/img/lesson7.jpg" alt="Photograph of Dred Scott" loading="lazy" title="Dred Scott, photograph, c. 1857">
+    <span class="lesson-num"><small>Lesson</small>7</span></figure>
+  <div class="lesson-main">
+    <h3>Expansion, Slavery, and the Road to Disunion</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-3/lesson-7/reading-check-7-expansion-slavery-and-the-road-to-disunion.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-3/lesson-7/thinking-like-a-historian-7-road-to-disunion.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Why Did Texas Revolt?</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-3/lesson-7/escape-room-7-expansion-slavery-and-disunion.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-3/lesson-7/cause-and-effect-dominos-7-expansion-slavery-and-disunion.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-3/lesson-7/caption-this-7-expansion-slavery-and-disunion.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-3/lesson-7/two-truths-and-a-lie-7-expansion-slavery-and-disunion.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-3/lesson-7/would-you-rather-7-expansion-slavery-and-disunion.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-1-land-won-land-contested.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 7.1</span><span class="d">The Mexican Cession and the Wilmot Proviso</span></span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-2-compromise-or-collapse.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 7.2</span><span class="d">Compromise or Collapse?</span></span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-3-kansas-ignites.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 7.3</span><span class="d">Kansas Ignites</span></span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-4-the-dred-scott-decision.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 7.4</span><span class="d">The Dred Scott Decision</span></span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-5-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 7.5</span><span class="d">Who Said It?</span></span></a></li><li><a href="unit-3/lesson-7/warm-ups/warm-up-7-6-lincoln-wins-the-south-leaves.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 7.6</span><span class="d">Lincoln Wins, the South Leaves</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article><article class="lesson" id="lesson-8" style="--lc:#162A45;--la:#9B2C2C">
+  <figure class="lesson-fig"><img src="assets/img/lesson8.jpg" alt="Portrait photograph of Abraham Lincoln" loading="lazy" title="Alexander Gardner, Abraham Lincoln, 1863">
+    <span class="lesson-num"><small>Lesson</small>8</span></figure>
+  <div class="lesson-main">
+    <h3>Civil War and Emancipation</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-3/lesson-8/reading-check-8-civil-war-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-3/lesson-8/thinking-like-a-historian-8-civil-war-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Slavery or States’ Rights?</span></span></a></li><li><a href="unit-3/lesson-8/viewing-guide-8-turning-points-of-the-civil-war.html"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span class="t"><span class="l">Viewing Guide</span><span class="d">Turning Points of the Civil War</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-3/lesson-8/escape-room-8-civil-war-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-3/lesson-8/cause-and-effect-dominos-8-civil-war-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-3/lesson-8/caption-this-8-civil-war-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-3/lesson-8/two-truths-and-a-lie-8-civil-war-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-3/lesson-8/would-you-rather-8-civil-war-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-1-two-sides-unequal-resources.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 8.1</span><span class="d">Two Sides, Unequal Resources</span></span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-2-lincoln-and-emancipation.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 8.2</span><span class="d">Lincoln and Emancipation</span></span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-3-turning-the-tide.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 8.3</span><span class="d">Turning the Tide</span></span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-4-a-new-birth-of-freedom.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 8.4</span><span class="d">A New Birth of Freedom</span></span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-5-who-said-it.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 8.5</span><span class="d">Who Said It?</span></span></a></li><li><a href="unit-3/lesson-8/warm-ups/warm-up-8-6-the-war-changes-the-nation.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 8.6</span><span class="d">The War Changes the Nation</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article><article class="lesson" id="lesson-9" style="--lc:#283747;--la:#B56A3A">
+  <figure class="lesson-fig"><img src="assets/img/lesson9.jpg" alt="Hiram Revels and the first Black members of Congress" loading="lazy" title="Currier &amp; Ives, The First Colored Senator and Representatives, 1872">
+    <span class="lesson-num"><small>Lesson</small>9</span></figure>
+  <div class="lesson-main">
+    <h3>Reconstruction and Contested Citizenship</h3>
+    <div class="cols">
+      <div class="grp"><h4>Readings &amp; Analysis</h4><ul class="links"><li><a href="unit-3/lesson-9/reading-check-9-reconstruction-and-contested-citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span class="t"><span class="l">Reading Check</span></span></a></li><li><a href="unit-3/lesson-9/thinking-like-a-historian-9-reconstruction.html"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><span class="t"><span class="l">Thinking Like a Historian</span><span class="d">Failed or Overthrown?</span></span></a></li></ul></div>
+      <div class="grp"><h4>Review Activities</h4><ul class="links"><li><a href="unit-3/lesson-9/escape-room-9-reconstruction-and-citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span class="t"><span class="l">Escape Room</span></span></a></li><li><a href="unit-3/lesson-9/cause-and-effect-dominos-9-reconstruction-and-citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-domino"/></svg><span class="t"><span class="l">Cause-and-Effect Dominos</span></span></a></li><li><a href="unit-3/lesson-9/caption-this-9-reconstruction-and-citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span class="t"><span class="l">Caption This</span></span></a></li><li><a href="unit-3/lesson-9/two-truths-and-a-lie-9-reconstruction-and-citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span class="t"><span class="l">Two Truths and a Lie</span></span></a></li><li><a href="unit-3/lesson-9/would-you-rather-9-reconstruction-and-citizenship.html"><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg><span class="t"><span class="l">Would You Rather</span></span></a></li></ul></div>
+      <div class="grp"><h4>Warm-Ups</h4><ul class="links"><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-1-rebuilding-the-south.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 9.1</span><span class="d">Rebuilding the South</span></span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-2-congress-takes-charge.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 9.2</span><span class="d">Congress Takes Charge</span></span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-3-black-political-power.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 9.3</span><span class="d">Black Political Power</span></span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-4-terror-and-resistance.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 9.4</span><span class="d">Terror and Resistance</span></span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-5-why-reconstruction-ended.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 9.5</span><span class="d">Why Reconstruction Ended</span></span></a></li><li><a href="unit-3/lesson-9/warm-ups/warm-up-9-6-the-compromise-of-1877.html"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span class="t"><span class="l">Warm-Up 9.6</span><span class="d">The Compromise of 1877</span></span></a></li></ul></div>
+    </div>
+  </div>
+</article></div>
 </section>
-<section class="unit" id="final"><h2><span class="tag">Final</span> Final Exam</h2><div class="unitres"><ul class="links"><li><a href="Final/final-exam-review-units-1-3.html"><span class="l">Final Exam Review</span><span class="d">Units 1–3 Final Exam Review</span></a></li></ul></div></section>
+<section class="final" id="final">
+  <div class="final-in">
+    <div class="final-stars" aria-hidden="true">★ ★ ★</div>
+    <p class="kicker light">Cumulative Review · Units 1–3</p>
+    <h2>Final Exam</h2>
+    <p class="blurb">One review covering all three units, from the first English colonies to the end of Reconstruction.</p>
+    <div class="review"><a class="btn btn-solid" href="Final/final-exam-review-units-1-3.html"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Units 1–3 Final Exam Review</a></div>
+  </div>
+</section>
 <p id="none" class="hide">No resources match your search.</p>
 </main>
-<footer>127 resources · Lessons 1–9 · Lesson numbering continues in HIST C1002 (Lessons 10–20).</footer>
-</div>
+
+<footer>
+  <div class="wrap fgrid">
+    <div>
+      <h5>HIST C1001</h5>
+      <p>United States History to 1877 · Daniel Garza, M.A.</p>
+      <p>Lessons 1–9. Lesson numbering continues in HIST C1002 (Lessons 10–20).</p>
+    </div>
+    <div>
+      <h5>Image Credits</h5>
+      <ul><li><a href="https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg">Emanuel Leutze, Washington Crossing the Delaware, 1851</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg">John Trumbull, Declaration of Independence, 1819</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:George_Caleb_Bingham_-_The_County_Election.jpg">George Caleb Bingham, The County Election, 1852</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg">Thure de Thulstrup, Battle of Gettysburg, 1887 (L. Prang &amp; Co.)</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg">Nathaniel Currier, The Destruction of Tea at Boston Harbor, 1846</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Surrender_of_general_burgoyne_at_saratoga.jpg">Surrender of General Burgoyne at Saratoga, engraving after John Trumbull</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Washington_Constitutional_Convention_1787.jpg">Junius Brutus Stearns, Washington as Statesman at the Constitutional Convention, 1856</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:(The_Clermont_making_a_landing_at_Cornwall_on_the_Hudson_181_-_(3990001103).jpg">The Clermont Making a Landing at Cornwall on the Hudson, 19th-century print</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:King_Andrew_the_First_(political_cartoon_of_President_Andrew_Jackson).jpg">King Andrew the First, political cartoon, c. 1833</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Frederick_Douglass_by_Samuel_J_Miller,_1847-52.png">Samuel J. Miller, Frederick Douglass, daguerreotype, c. 1847–52</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Dred_Scott_photograph_(circa_1857).jpg">Dred Scott, photograph, c. 1857</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_by_Gardner,_1863.jpg">Alexander Gardner, Abraham Lincoln, 1863</a> <span>Public domain</span></li><li><a href="https://commons.wikimedia.org/wiki/File:First_Colored_Senator_and_Representatives.jpg">Currier &amp; Ives, The First Colored Senator and Representatives, 1872</a> <span>Public domain</span></li></ul>
+    </div>
+  </div>
+</footer>
+
 <script>
 (function(){
   var q=document.getElementById('q'), none=document.getElementById('none');
+  var finalSec=document.getElementById('final');
   q.addEventListener('input',function(){
     var v=q.value.trim().toLowerCase(), any=false;
     document.querySelectorAll('ul.links li').forEach(function(li){
-      var host=li.closest('article,section');
-      var hit=!v||(li.textContent+' '+(host.querySelector('h2,h3')||{}).textContent).toLowerCase().indexOf(v)>-1;
+      var art=li.closest('article');
+      var ctx=art?art.querySelector('h3').textContent:'';
+      var hit=!v||(li.textContent+' '+ctx).toLowerCase().indexOf(v)>-1;
       li.classList.toggle('hide',!hit); if(hit)any=true;
     });
-    document.querySelectorAll('ul.links').forEach(function(ul){
-      var box=ul.parentElement; box.classList.toggle('hide',!ul.querySelector('li:not(.hide)'));
+    document.querySelectorAll('.grp').forEach(function(g){g.classList.toggle('hide',!!v&&!g.querySelector('li:not(.hide)'));});
+    document.querySelectorAll('article.lesson').forEach(function(a){a.classList.toggle('hide',!!v&&!a.querySelector('li:not(.hide)'));});
+    document.querySelectorAll('section.unit').forEach(function(s){
+      var hit=!v||s.querySelector('article:not(.hide)')||s.querySelector('.banner').textContent.toLowerCase().indexOf(v)>-1;
+      s.classList.toggle('hide',!hit); if(hit&&v)any=true;
     });
-    document.querySelectorAll('article.lesson').forEach(function(a){a.classList.toggle('hide',!a.querySelector('li:not(.hide)'));});
-    document.querySelectorAll('section.unit').forEach(function(s){s.classList.toggle('hide',!s.querySelector('li:not(.hide)'));});
-    none.classList.toggle('hide',any);
+    var fHit=!v||finalSec.textContent.toLowerCase().indexOf(v)>-1;
+    finalSec.classList.toggle('hide',!fHit); if(fHit&&v)any=true;
+    none.classList.toggle('hide',any||!v);
   });
+  // highlight current unit chip
+  var chips={}; document.querySelectorAll('.nav a.chip').forEach(function(a){chips[a.getAttribute('href').slice(1)]=a;});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){Object.values(chips).forEach(function(c){c.classList.remove('on')});chips[e.target.id]&&chips[e.target.id].classList.add('on');}
+    });},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('section.unit,section.final').forEach(function(s){io.observe(s);});
+  }
 })();
 </script>
 </body>
